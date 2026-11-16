@@ -75,6 +75,9 @@ An **AI assistant** is like a capable office aide who drafts, explains, and revi
 1. Open [git-scm.com/download/win](https://git-scm.com/download/win) and download the installer for your computer. It starts automatically.
 2. Run the installer. Click **Next** on every screen to keep the default settings, then click **Install** and **Finish**. If the laptop asks for an administrator password, ask your office's IT contact.
 3. **Check:** open the Start menu and type **Git Bash**. If it appears in the list, Git is installed.
+
+   > ![Windows Start menu with Git Bash typed in the search box; Git Bash appears as the best match](../assets/images/pre-workshop-kit/02-git-bash-start-menu.png)
+
 4. If Antigravity is open, close it completely and open it again.
 
 ## Step 4: Install GitHub Desktop (5 minutes)
@@ -85,6 +88,8 @@ An **AI assistant** is like a capable office aide who drafts, explains, and revi
 2. Run the installer. It installs by itself and opens the program.
 3. Click **Sign in to GitHub.com**. Your browser opens; sign in with the GitHub account from Step 1 and click **Authorize**.
 4. **Check:** GitHub Desktop shows your GitHub username after you sign in. You can leave the rest of the setup screens as they are, then close the program.
+
+   > ![GitHub Desktop Options, Accounts page: a signed-in sample account with the name Juan Dela Cruz and the username juandelacruz-vsu](../assets/images/pre-workshop-kit/03-github-desktop-signed-in.png)
 
 ## Optional tips
 
