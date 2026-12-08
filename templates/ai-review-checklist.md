@@ -1,6 +1,6 @@
 # ✅ AI Output Review Checklist
 
-**Workshop:** AI Agents & Automation — VSU Capacity Building
+**Workshop:** Capacity Building in Using AI Agents and Workflows in the University (VSU)
 
 > [!IMPORTANT]
 > Use this checklist **every time** you keep or submit AI-generated content. Skipping this step is the most common source of errors, privacy breaches, and low-quality output.
