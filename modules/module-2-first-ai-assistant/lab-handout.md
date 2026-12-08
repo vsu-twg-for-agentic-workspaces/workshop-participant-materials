@@ -89,8 +89,8 @@ Show your partner or the coach when every box is ticked:
 
 ## If you get stuck
 
-- **Help cards:** put the 🟢 **green card** on your laptop when you finish a part, the 🟡 **yellow card** when you have a question, and the 🔴 **red card** when you are stuck.
-- **Partner first:** ask your partner, then the floating coach: Graeme Xyber N. Pastoril walks the room and goes to red cards first.
+- **Raise your hand** when you have a question or are stuck; a coach will come to you. When you finish a part, help your neighbor or try the Stretch task.
+- **Partner first:** ask your partner, then the floating coach: Graeme Xyber N. Pastoril walks the room and comes to raised hands.
 - **Catch-up shortcut:** if you are behind at 3:05, skip question 2, do the sorting cards at the break, and go straight to Part C.
 
 | What you see | What to do |
@@ -102,5 +102,5 @@ Show your partner or the coach when every box is ticked:
 | The agent changed or moved a file you did not ask for | Ask the agent: "Undo your change to that file." |
 | The answer has names, rooms, or dates you did not give | The assistant guessed. Fix it in the file, or ask again with the real detail. |
 | There is no **Review** button under the agent's reply | Antigravity is in the simplified layout. Click **Settings** (bottom left) → **General** → **Interface Layout** → **Software Engineering**, then close Settings. The **Review** button appears. |
-| There is no **Commit** button, or **Commit** says there is nothing to commit | No button: Git is missing, or Antigravity was open while Git was installed. Close Antigravity completely and open it again; if it is still missing, raise the 🔴 red card. Nothing to commit: the agent has not changed any file yet. |
-| **Push** asks you to sign in, or says it failed | Sign in with your browser when asked, then click **Push** again. If it still fails, raise the 🔴 red card. |
+| There is no **Commit** button, or **Commit** says there is nothing to commit | No button: Git is missing, or Antigravity was open while Git was installed. Close Antigravity completely and open it again; if it is still missing, raise your hand. Nothing to commit: the agent has not changed any file yet. |
+| **Push** asks you to sign in, or says it failed | Sign in with your browser when asked, then click **Push** again. If it still fails, raise your hand. |

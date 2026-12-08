@@ -11,7 +11,7 @@ By the end of this lab you will have your own **private** repository with **4 fo
 
 ## Before you start
 
-- [ ] You are signed in to GitHub. If you do not have an account yet, raise your 🔴 red card; a coach will help you set one up using the Pre-Workshop Kit (from your office's memorandum or the public workshop repository).
+- [ ] You are signed in to GitHub. If you do not have an account yet, raise your hand; a coach will help you set one up using the Pre-Workshop Kit (from your office's memorandum or the public workshop repository).
 - [ ] You use Chrome, Edge, or Firefox on a laptop.
 - [ ] You know your office's name and two or three things it does.
 
@@ -156,9 +156,9 @@ Show your screen to your seat buddy or the coach when every box is ticked:
 
 ## If you get stuck
 
-- **Help cards:** put the 🟢 **green card** on your laptop when you finish a part, the 🟡 **yellow card** when you have a question, and the 🔴 **red card** when you are stuck.
+- **Raise your hand** when you have a question or are stuck; a coach will come to you. When you finish a part, help your neighbor or try the Stretch task.
 - **Seat buddy:** ask the person next to you first; you are a team for this lab.
-- **Floating coach:** Graeme Xyber N. Pastoril walks the room and goes to red cards first.
+- **Floating coach:** Graeme Xyber N. Pastoril walks the room and comes to raised hands.
 - **Catch-up shortcut:** if you are behind after 45 minutes, do Part A, then Part B (the `data/` folder and its file), then Part D (the README) without the guide link. Finish Part C during the M1.3 buffer, then add the link to your README.
 
 | What you see | What to do |

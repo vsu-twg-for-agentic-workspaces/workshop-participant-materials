@@ -1,142 +1,188 @@
-# Mini-capstone guide: Event announcement template
+# Mini-capstone guide: Your office's real task list
 
 **Workshop:** Capacity Building in Using AI Agents and Workflows in the University  
-**Module:** Module 4 — Mini-capstone · **Time:** Day 2, 3:25–3:50 (25 minutes) plus a 2-minute show-and-tell · **You need:** your laptop with Antigravity and GitHub Desktop, and your partner
+**Module:** Module 4 — Mini-capstone · **Time:** Day 2, 3:25–3:50 (25 minutes) plus a 2-minute show-and-tell · **You need:** your laptop with Antigravity and GitHub Desktop, your office's records repository on the laptop, and your Issue
 
-In the capstone you run the whole workflow once, like a small office project from request to filing:
+In the capstone you run the whole workflow once, on a real task from your own office, from request to filing:
 
-**Issue** (the request) → **Branch** (a safe copy) → **C-R-I-S-P prompt** (your instructions to the assistant) → **AI draft** → **5-point review** → **Commit and Pull Request** → **Partner review and merge**.
+**Issue** (the request) → **Branch** (a safe copy) → **C-R-I-S-P prompt** (your instructions to the assistant) → **AI draft** → **5-point review** → **Commit and Pull Request** → **Review and merge**.
 
-> **Scenario:** Your office needs a reusable **event announcement template** plus a short **guide for staff** on how to use it.
+> **Scenario:** Your office now keeps its records in its own **GitHub organization**, a shared office space on GitHub, inside one **private records repository**. Before today, your office's **clerk** wrote **one Issue for each of you**: a real task such as a notice of meeting, a documentation summary, an activity report or your updated CV. Each Issue names who does the task and who checks it.
 
-Your coach scores the **process**, not the polish. A plain template that you reviewed carefully scores higher than a fancy one nobody checked.
+These are the six steps on the slides: Lab 4.2 practiced the Issue, branch, Pull Request and merge, and Modules 2–3 the prompt and the review. Only two things change: the work happens in **your office's repository**, and **the clerk writes the Issue**.
+
+Your coach scores the **process**, not the polish. A plain notice that you reviewed carefully scores higher than a fancy one nobody checked.
 
 > [!CAUTION]
-> **Use sample information only.** Invent the event, the date, and the contact. Never type real names, ID numbers, or other personal data into a prompt or a file. This is a requirement under the Data Privacy Act of 2012 (RA 10173).
+> **Real task, placeholders in the prompt.** The repository is private, but **every member of your office can open every file**, **Git keeps every version** even after you delete something, and **Antigravity sends the files it reads to Google**. So:
+>
+> - The assistant drafts with **`[PLACEHOLDER]`s**. You type the real names, dates and venues into the file yourself, **after** the 5-point review, never into the prompt.
+> - A **CV** holds professional content only: education, positions, trainings, publications. No home address, personal phone number, birthdate, civil status, photo, signature or ID numbers.
+> - **Photos** go in only with the consent of the people in them, and you **never ask the assistant to open them**. Describe the event in your own words.
+> - **Never** put student records, grades or other sensitive personal information in the repository. This is a requirement under the Data Privacy Act of 2012 (RA 10173). See the [data privacy one-pager](../../templates/data-privacy-one-pager.md).
 
 ## Roles
 
-You work in **one repository**: Partner A's. Partner A creates and drafts; Partner B reviews and merges. If the coach says there is time, swap roles in Partner B's repository for a second round.
+Every Issue names an **assignee** and a **reviewer**. The clerk pairs you, and you sit beside your pair on Day 2: **you review your seatmate's Issue, and your seatmate reviews yours** (or, in a group of three, the next person's). So each of you does both jobs: first your own task, then your seatmate's review.
 
-| Partner A (owner of the repository) | Partner B (collaborator) |
-|---|---|
-| Creates the Issue and the branch | Watches the Issue and the project board |
-| Drafts with Antigravity and commits | Reviews the draft with the 5-point checklist |
-| Opens the Pull Request | Reviews and approves the Pull Request |
-| Answers the review comments | Merges and checks that the Issue closed |
+| Assignee (does the task) | Reviewer (checks the task) | Clerk (keeps the list) |
+|---|---|---|
+| Reads the Issue, comments "Starting now", moves the card | Watches the Issue for questions | Wrote the Issues before the workshop |
+| Makes the branch from the Issue | Opens the Pull Request when asked | Answers questions in Issue comments |
+| Drafts with Antigravity, reviews, fills in real details | Checks the work against the Issue's **done criteria** | Keeps the `Office tasks` board current |
+| Commits and opens the Pull Request | Comments, requests changes or approves | Names a new reviewer if one is absent |
+| Answers review comments | Merges; checks the Issue closed | Also does their own Issue as an assignee |
+
+**House rules** (many people work in one repository at the same time):
+
+- **Write only the files and folder your Issue names.** Never edit `README.md`, `AGENTS.md`, `MEMORY.md`, anything in `templates/`, or another person's folder.
+- **Never commit to `master`.** Always work on the branch made from your Issue.
 
 ## Before you start
 
-- [ ] Partner B is already a **collaborator** on Partner A's repository and accepted the invitation (Lab 4.2).
-- [ ] Partner A has the repository **on the laptop and open in Antigravity** (Labs 2.2 and 3.2).
+**Before Day 2:**
+
+- [ ] You **accepted the invitation** to your office's organization. GitHub emails it, and it also shows at [github.com/settings/organizations](https://github.com/settings/organizations). Invitations **expire after 7 days**; if yours did, tell your office's focal person.
+
+**During the 3:10–3:25 break** (a coach can help):
+
+- [ ] You are sitting beside **the reviewer named in your Issue**. If not, move now.
+
+- [ ] **Clone your office's repository** with GitHub Desktop, as in [Lab 2.2, Part A](../module-2-first-ai-assistant/lab-handout.md) (Antigravity cannot clone by itself): on github.com, open your organization, then the records repository, click the green **Code** button → **Open with GitHub Desktop** → **Clone**.
+- [ ] **Open it in Antigravity:** **Create New Project** (the folder icon with a plus) → pick the folder named after the office repository → **Select Folder** → **Create**. The office repository's name shows above the message box, next to **master**.
 - [ ] Antigravity's **approval mode** says **Default**, not **Turbo**.
 - [ ] Antigravity's **Interface Layout** is **Software Engineering** (**Settings** → **General**). The simpler **Knowledge Work** layout hides the **Review** and **Commit** buttons.
-- [ ] Partner A has the **project board** `Office tasks` from Module 4, linked to the repository and shared with Partner B. If not, Partner A creates it now with the steps below (about 2 minutes).
+- [ ] The **office board** opens: on github.com, open your organization, click **Projects** → `Office tasks`, then the board tab. Your Issue's card is in **Todo**.
 
 > [!NOTE]
-> **Using a different AI assistant?** If you already use another capable assistant (for example Claude, ChatGPT or Copilot), you may use it instead of Antigravity. Use the same C-R-I-S-P prompt and the same 5-point review. Save both files in the `docs` folder of your repository while your branch is open in GitHub Desktop. Then commit in **GitHub Desktop**: type the message in the **Summary** box, click **Commit to** your branch, then **Push origin**. Tell the coach which assistant you use.
+> **Using a different AI assistant?** If you already use another capable assistant (for example Claude, ChatGPT or Copilot), you may use it instead of Antigravity. Use the same C-R-I-S-P prompt and the same 5-point review. Save the file in the folder your Issue names while your branch is open in GitHub Desktop. Then commit in **GitHub Desktop**: type the message in the **Summary** box, click **Commit to** your branch, then **Push origin**. Tell the coach which assistant you use.
 
-## Set up the board (Module 4, with the coach)
+## Step 1: Read your Issue (2 minutes) — Assignee
 
-A project board is like a whiteboard with three columns of sticky notes: **Todo**, **In Progress**, **Done**. Each card is one Issue. Everyone creates one in Module 4; in the capstone you use Partner A's.
+1. On github.com, open your office's repository and click **Issues**. Click your Issue: it is the one with your username under **Assignees**.
+2. Read the four things you need, and find each one in the Issue:
 
-1. On github.com, click your profile picture → **Your profile** → **Projects** tab → **New project**. GitHub opens a new, untitled project as a table.
-2. Click **+ New view** → **Board**. A tab named **View 2** opens with the columns **Todo**, **In Progress** and **Done**. This tab is your board: open it whenever this guide says "the board".
-3. Click **⋯** (top right) → **Settings**. Under **Project name**, type `Office tasks` and click **Save changes**.
-4. Still in **Settings**, click **Manage access** (1). Under **Invite collaborators**, type your partner's GitHub username and choose it from the list (2). Keep **Role: Write** (3) and click **Invite** (4). GitHub adds your partner right away. A board is private until you share it, even with a repository collaborator.
+   | In the Issue | What it tells you |
+   |---|---|
+   | **Assignee** | You. You do this task. |
+   | **Reviewer** | The person who checks your work and merges it. You choose them in Step 5. |
+   | **Deliverable files and folder** | The exact folder and file names to create. You write **only** these. |
+   | **Done criteria** | What the reviewer checks. Your draft must meet every line. |
 
-   > [!NOTE]
-   > **Your partner may get an email from GitHub** saying they were added to `Office tasks`. They can open the board from the link in that email, or from the **Projects** tab of your repository. They do not need to accept anything.
+3. In the comment box at the bottom of the Issue, type `Starting now` and click **Comment**. If something in the Issue is unclear, ask here: the clerk answers in the comments.
+4. Open the office board and drag your card from **Todo** to **In Progress**.
 
-   ![Manage access: 1 Manage access, 2 the partner's username, 3 Role: Write, 4 Invite](../../assets/images/capstone/05-board-manage-access.png)
+## Step 2: Create the branch (2 minutes) — Assignee
 
-5. Open your repository, click the **Projects** tab, then **Link a project**. Tick `Office tasks` and click **Save**.
-
-## Step 1: Create the Issue (3 minutes) — Partner A
-
-1. On github.com, open your repository, click **Issues** → **New issue**.
-2. Type the title `Create event announcement template` (1). In the description (2), say what you need, for whom, and what counts as done (for example, "A template with blanks for the event name, date, time, place and contact, plus a one-page guide for staff").
-3. On the right, click **assign yourself** under **Assignees** (3). Click **Labels** and tick **documentation** (4). Click **Create** (5).
-
-   ![New issue form: 1 title, 2 description, 3 assignee, 4 documentation label, 5 Create](../../assets/images/capstone/04-new-issue.png)
-
-4. Add the Issue to the board. Open the board, point at the **Todo** column, and click **+ Add item** (1). A box opens at the bottom of the page: type `#`, choose your repository (2), then choose the Issue (3).
-
-   ![Adding the Issue to the board: 1 + Add item, 2 the repository, 3 the Issue](../../assets/images/capstone/06-board-add-item.png)
-
-   The Issue's card appears in **Todo** on the **View 2** board:
-
-   ![The Office tasks board: 1 the View 2 board tab, 2 the Issue card in Todo](../../assets/images/capstone/07-board-card-in-todo.png)
-
-## Step 2: Create the branch (2 minutes) — Partner A
-
-1. Open the Issue. On the right, under **Development**, click **Create a branch** (1). Keep the suggested name and the source **master** (2). Under **What's next?**, choose **Open branch with GitHub Desktop** (3), and click **Create branch** (4).
+1. On your Issue, on the right, under **Development**, click **Create a branch** (1). Keep the suggested name and the source **master** (2). Under **What's next?**, choose **Open branch with GitHub Desktop** (3), and click **Create branch** (4).
 
    ![Creating the branch from the Issue: 1 Create a branch, 2 source master, 3 Open branch with GitHub Desktop, 4 Create branch](../../assets/images/capstone/08-create-branch.png)
 
-2. Your browser asks to open **GitHub Desktop**: click **Open**. GitHub Desktop opens your repository and switches to the new branch by itself. A branch is a safe copy: working on it means your changes will not touch the official copy, called **master**. Check that **Current branch** shows your branch's name instead of **master**:
+2. Your browser asks to open **GitHub Desktop**: click **Open**. GitHub Desktop switches to the new branch by itself. Check that **Current repository** is your **office's** repository and **Current branch** shows your branch's name instead of **master**:
 
    ![GitHub Desktop showing the Issue branch as the current branch](../../assets/images/capstone/03-github-desktop-on-issue-branch.png)
 
-   If nothing opens, switch by hand in GitHub Desktop: click **Fetch origin** (1), then **Current branch** (2), and under **Other branches** click your branch (3). It shows as `origin/` followed by the Issue number and title.
+   If nothing opens, switch by hand in GitHub Desktop: check **Current repository**, click **Fetch origin**, then **Current branch**, and under **Other branches** click your branch. It shows as `origin/` followed by the Issue number and title.
 
-   ![GitHub Desktop with the branch list open: 1 Fetch origin, 2 Current branch, 3 the Issue branch under Other branches](../../assets/images/capstone/02-github-desktop-choose-branch.png)
+## Step 3: Prompt the assistant (7 minutes) — Assignee
 
-3. On the board, drag the card to **In Progress**.
-
-> [!NOTE]
-> Partner B does not need the branch on their laptop: they review on github.com. To open a branch in GitHub Desktop later, go to the repository's **Code** tab, choose the branch in the branch menu, then click the green **Code** button → **Open with GitHub Desktop**.
-
-## Step 3: Prompt the assistant (7 minutes) — Partner A, with Partner B reading along
-
-1. In **Antigravity**, look at the branch name next to your project name, above the message box. It must show your branch's name, the same one as **Current branch** in GitHub Desktop. If it still says `master`, stop and raise the 🟡 **yellow card**.
+1. In **Antigravity**, look at the branch name next to your project name, above the message box. It must show your branch's name, the same one as **Current branch** in GitHub Desktop. If it still says `master`, stop and raise your hand.
 2. Start a **new conversation** (one conversation per task keeps the assistant focused).
-3. Write your prompt in the **C-R-I-S-P** parts: **C**ontext, **R**ole, **I**nstruction, **S**pecifics, **P**arameters. Type it as separate lines, using **Shift+Enter** for a new line. Use this sample, and change the wording to fit your office:
+3. Write your prompt in the **C-R-I-S-P** parts: **C**ontext, **R**ole, **I**nstruction, **S**pecifics, **P**arameters ([prompt cheat sheet](../../templates/prompt-cheatsheet.md)). Type it as separate lines, using **Shift+Enter** for a new line. Pick the **starter for your task type** below and replace each `<…>` with the details from your Issue. Keep the **Parameters** line as it is. The forms are in your office repository's `templates/` folder; the same files are in the [office-records template](https://github.com/vsu-twg-for-agentic-workspaces/office-records-template/tree/master/templates).
+
+   **Notice of meeting** (FM-VSU-05):
 
    ```text
-   Context: I work in a university department office. This folder holds our office records, templates and guides.
-   Role: Act as an office assistant who writes clear, friendly notices.
-   Instruction: Create docs/event-announcement-template.md, a fill-in template for announcing a department event, and docs/event-announcement-guide.md, a short guide for staff on how to use it.
-   Specifics: Use plain language, mark every blank as [PLACEHOLDER], and keep each file under one page.
-   Parameters: Write only these two files. Do not edit any other file. Use only sample details, never real personal data.
+   Context: I work in <office> at Visayas State University. This repository holds our office records; templates/notice-of-meeting.md is our working copy of the FM-VSU-05 Notice of Meeting.
+   Role: Act as an office secretary who writes clear, formal notices.
+   Instruction: Copy templates/notice-of-meeting.md to <folder from the Issue>/notice-of-meeting.md and fill it in for <the meeting named in the Issue>.
+   Specifics: The proposed agenda is: <agenda items from the Issue>. Keep the form's layout and form code. Formal but friendly, one page.
+   Parameters: Use [PLACEHOLDER] for real names, dates and venues; write only in <folder from the Issue>; do not edit any other file.
    ```
 
-4. Send it once. When the agent says it is done, it lists the two files it created. If it asks to allow a step, read what it will do and allow that one step only.
-5. If something is missing or too long, send **one** follow-up that names the problem, for example: `Shorten the guide to five steps and add a line about accessibility support.` Prompts that you improve once or twice score higher than a one-shot prompt.
+   **Documentation summary or activity report** (FM-VSU-14):
 
-## Step 4: Review the draft (5 minutes) — Partner B leads, Partner A edits
+   ```text
+   Context: I work in <office> at Visayas State University. This repository holds our office records; templates/activity-report.md is our working copy of the FM-VSU-14 Activity Report.
+   Role: Act as an office staff member who writes short, factual activity reports.
+   Instruction: Copy templates/activity-report.md to <folder from the Issue>/activity-report.md and draft it for this activity: <in your own words: what it was, who it was for, what happened>.
+   Specifics: Three objectives as a, b, c; a narrative of three short paragraphs. Do not open, read or describe any photos.
+   Parameters: Use [PLACEHOLDER] for real names, dates and venues; write only in <folder from the Issue>; do not edit any other file.
+   ```
 
-An AI draft is like a first draft from a new staff member: useful, but you sign it, so you check it. Click **Review** under the agent's reply to read both files, then go through the **5-point checklist** from `templates/ai-review-checklist.md`:
+   For a **documentation summary**, use `templates/documentation-summary.md` and the file name `documentation-summary.md` instead.
 
-- ✅ **Facts** — Are names, dates, and figures correct? Is the sample event clearly a sample?
-- ✅ **Sources** — Is anything cited that cannot be verified?
-- ✅ **Tone** — Does it fit our office and audience?
-- ✅ **Privacy** — Does it expose or request sensitive data?
-- ✅ **Ownership** — Have I read and edited it as *my* work?
+   **Updated CV:**
 
-Partner A fixes at least **one thing** by editing the file or by asking the assistant. Press **Ctrl+S** after editing.
+   ```text
+   Context: I work in <office> at Visayas State University. This repository holds our office records; templates/cv-template.md is our professional CV layout.
+   Role: Act as a records officer who formats CVs consistently.
+   Instruction: Copy templates/cv-template.md to <folder from the Issue>/cv-<year>.md and arrange these items under its headings: <your degrees, positions, trainings and publications as short lines, with no personal details>.
+   Specifics: Newest items first in each table. Leave a section empty with one [PLACEHOLDER] row if I gave no items for it. Professional content only.
+   Parameters: Use [PLACEHOLDER] for real names, dates and venues; write only in <folder from the Issue>; do not edit any other file.
+   ```
 
-## Step 5: Commit and open the Pull Request (5 minutes) — Partner A
+   **Any other task** (attendance sheet, minutes, accomplishment report and others):
 
-1. In the **Review** panel, click the blue **Commit** button. Keep **Include unstaged changes** ticked. Check that the window says it will commit to **your branch**, not `master`.
-2. Type a clear message such as `Add event announcement template and staff guide` and click **Commit**. When the button changes to **Push**, click it. To check, open your repository on github.com, click the **Code** tab, open the branch menu (it says **master**), and choose your branch. The `docs` folder shows the two new files.
-3. On github.com, open your repository's **Pull requests** tab and click **Compare & pull request**. In the description, say what you added and what you checked, then add `Closes #` followed by the Issue number. Choose Partner B as **Reviewer** and click **Create pull request**.
+   ```text
+   Context: I work in <office> at Visayas State University. This repository holds our office records; <the template the Issue names> is our starting form.
+   Role: Act as <the office role that usually writes this record>.
+   Instruction: <the Task line of the Issue>. Start from <the template> and save the result as <file and folder from the Issue>.
+   Specifics: <the Done criteria from the Issue, one per sentence>.
+   Parameters: Use [PLACEHOLDER] for real names, dates and venues; write only in <folder from the Issue>; do not edit any other file.
+   ```
+
+   The slide shows the notice of meeting starter, shortened to fit the screen. Copy your starter from this guide.
+
+4. Send it once. When the agent says it is done, it lists the file it created. If it asks to allow a step, read what it will do and allow that one step only.
+5. If something is missing or too long, send **one** follow-up that names the problem, for example: `Add "Approval of the previous minutes" as the first agenda item and keep the notice to one page.` Prompts that you improve once or twice score higher than a one-shot prompt.
+
+## Step 4: Review, then fill in the real details (5 minutes) — Assignee
+
+An AI draft is like a first draft from a new staff member: useful, but you sign it, so you check it.
+
+1. Click **Review** under the agent's reply to read the file. Go through the [5-point checklist](../../templates/ai-review-checklist.md):
+
+   - ✅ **Facts** — Are names, dates, and figures correct? Does it match the Issue's done criteria?
+   - ✅ **Sources** — Is anything cited that cannot be verified?
+   - ✅ **Tone** — Does it fit our office and audience?
+   - ✅ **Privacy** — Does it expose or request sensitive data?
+   - ✅ **Ownership** — Have I read and edited it as *my* work?
+
+2. Fix at least **one thing**, by editing the file or by asking the assistant.
+3. **Now** replace the `[PLACEHOLDER]`s with the real names, dates and venues. Type them into the file yourself, in the editor, not in the chat. Press **Ctrl+S**.
+
+## Step 5: Commit and open the Pull Request (5 minutes) — Assignee
+
+1. In the **Review** panel, click the blue **Commit** button. Keep **Include unstaged changes** ticked. Check that the window says it will commit to **your branch**, not `master`, and that it lists only the file your Issue names.
+2. Type a clear message that says what you did, such as `Add notice of meeting for the January faculty meeting`, and click **Commit**. When the button changes to **Push**, click it.
+3. On github.com, open your office's repository and click **Compare & pull request** on the yellow bar. The description already holds the office's checklist:
+   - Replace the comment after `Closes #` with your Issue number, for example `Closes #4`.
+   - Under **What I did**, say which file you added.
+   - Under **What I checked**, tick the five boxes you really checked.
+4. On the right, click **Reviewers** and choose **the reviewer named in your Issue**. Click **Create pull request**.
 
 ![A Pull Request whose description says Closes #3, linked to the Issue under Development](../../assets/images/capstone/01-pull-request-closes-issue.png)
 
-## Step 6: Review, merge, and update the board (3 minutes) — Partner B
+## Step 6: Review and merge your seatmate's work (3 minutes) — Reviewer
 
-1. Open the Pull Request and click **Files changed**. Read both files. Leave at least one **useful** comment: say what works or what to change, not only "looks good".
-2. Click **Review changes**, choose **Approve** (or **Request changes** if you found a problem; Partner A fixes it and commits again), and click **Submit review**.
-3. Click **Merge pull request** and **Confirm merge**. Check that the Issue closed by itself and that its card moved to **Done** on the board. If the card did not move, drag it.
+When your seatmate's Pull Request asks for your review, switch roles.
+
+1. Open the Pull Request (it is under **Pull requests**, with **Review requested**). Open the linked Issue in a second tab so you can see its **done criteria**.
+2. Click **Files changed** and read the file. Check it against **each line of the done criteria**, and check that it changes only the files the Issue names.
+3. Leave at least one **useful** comment: say which done criterion is met or what is missing, not only "looks good".
+4. Click **Review changes**:
+   - Something missing? Choose **Request changes**, say exactly what to fix, and click **Submit review**. Add the `needs-revision` label to the Pull Request. Your seatmate fixes it, commits and pushes again, and you review again.
+   - Everything done? Choose **Approve** and click **Submit review**.
+5. Click **Merge pull request** and **Confirm merge**. Check that the Issue closed by itself and that its card moved to **Done** on the board. If the card did not move, drag it.
 
 ## Show-and-tell (2 minutes)
 
-Each pair says, in one minute: what was the Issue, what did you improve after the first draft, and what did your partner's review catch?
+The coach calls on two or three people. In one minute: what was your Issue, what did you improve after the first draft, and what did your reviewer catch?
 
 ## How the coach scores your work
 
-The coach scores each pair from the Issue, the prompt, the Pull Request and its review. Scoring is on **process**, not on polish.
+The coach scores each person from their Issue, their prompt, their Pull Request, and the review they gave. Scoring is on **process**, not on polish.
 
 | Criterion | 1: Beginning | 2: Developing | 3: Proficient | 4: Strong |
 |---|---|---|---|---|
@@ -148,31 +194,59 @@ The coach scores each pair from the Issue, the prompt, the Pull Request and its 
 
 > **Completion standard:** Score of **3 or higher** on at least 4 of 5 criteria to receive the certificate of completion; otherwise, a certificate of participation plus a follow-up coaching slot.
 
+The wording is the same as on the slide. Because the clerk writes the Issues, the coach reads the evidence by role:
+
+| Criterion | What the coach looks for |
+|---|---|
+| **Issue & planning** | **Assignee:** the branch was made from the Issue, you commented on the Issue, and the card moved to **In Progress**. **Clerk:** the Issues you wrote are clear, labeled and assigned, with a reviewer, a due date and done criteria. |
+| **Prompt quality** | A C-R-I-S-P prompt built from the Issue's details, with at least one follow-up prompt |
+| **Review of AI output** | The 5-point check, at least one edit, and the real details filled in after the review |
+| **Commit & PR** | A clear commit message; a Pull Request description saying what you did and checked; `Closes #N`; the reviewer from the Issue requested |
+| **Collaboration** | **As the reviewer:** a useful comment that checks the work against the done criteria; **Request changes** when needed; the merge. **Clerk:** also your replies in Issue comments. |
+
 ## Checkpoint ✅
 
 Show the coach when every box is ticked:
 
-- [ ] The **Issue** has a clear title, a description, a label, and an assignee
+- [ ] You commented on your **Issue** and moved its card to **In Progress**
 - [ ] The **branch** was made from the Issue
 - [ ] The prompt used the **C-R-I-S-P** parts, and you improved the draft at least once
-- [ ] The draft passed the **5-point review**, with at least one edit
-- [ ] The **Pull Request** has a clear message and `Closes #…`, was approved by your partner, and is **merged**
-- [ ] The Issue closed and its card is in **Done**
+- [ ] The draft passed the **5-point review**, with at least one edit, and the real details were typed in after it
+- [ ] Your **Pull Request** has a clear message, `Closes #…`, and the reviewer from your Issue, and it is **merged**
+- [ ] You **reviewed** your seatmate's Pull Request with a useful comment and merged it
+- [ ] Both Issues are closed and their cards are in **Done**
 
 ## If you get stuck
 
-- **Help cards:** 🟢 green when you finish a step, 🟡 yellow for a question, 🔴 red when you are stuck. Ask your partner first, then the coach.
-- **Catch-up shortcut:** if you are behind at 3:40, skip the second prompt and the swap round, and go to Step 5 with the first draft after one fix.
+- **Raise your hand** when you have a question or are stuck. Ask your seatmate first, then the coach. Questions about the task itself go in an Issue comment for the clerk.
+- **Catch-up shortcut:** if you are behind at 3:40, skip the second prompt and go to Step 5 with the first draft after one fix and the real details.
+
+**Access and setup:**
 
 | What you see | What to do |
 |---|---|
+| You cannot see the office organization or repository, or the invitation **expired** | Tell the coach. The focal person or the facilitator co-owner re-sends the invitation; accept it at [github.com/settings/organizations](https://github.com/settings/organizations). Meanwhile, follow your seatmate's screen. |
+| GitHub Desktop shows **your own** Lab repository instead of the office's, or the office repository is not on your laptop | Click **Current repository** and choose the office repository. If it is not listed, clone it now (see **Before you start**). |
 | **Current branch** in GitHub Desktop does not list your new branch | Click **Fetch origin** again and wait until it says **Last fetched just now**, then open **Current branch** again. |
-| GitHub Desktop or Antigravity still says `master`, or Antigravity shows an old project with **Missing Folder** | Stop and raise the 🟡 **yellow card**. The coach opens the right folder with you. |
-| There is no **Review** button under the agent's reply | Antigravity is in the simplified layout. Click **Settings** (bottom left) → **General** → **Interface Layout** → **Software Engineering**, then close Settings. The **Review** button appears. |
-| Partner B cannot open the board | Partner A checks **⋯** → **Settings** → **Manage access** on the board. Meanwhile, Partner B follows the board on Partner A's screen. |
-| The agent changed files you did not ask for | Ask: "Undo your change to the other files and keep only the two new ones." |
+| GitHub Desktop or Antigravity still says `master`, or Antigravity shows an old project with **Missing Folder** | Stop and raise your hand. The coach opens the right folder with you. |
+| **Push** is refused with a permission message, or you cannot create a branch | Your account may have **Read** instead of **Write** access. Tell the coach; the focal person or facilitator co-owner fixes the organization's member permission. |
+
+**During the steps:**
+
+| What you see | What to do |
+|---|---|
+| Someone **committed straight to `master`** | Raise your hand. A free private repository cannot block this, so the coach undoes the commit with you (in GitHub Desktop, **History** → right-click the commit → **Revert changes in commit**, then **Push origin**) and you redo the work on your branch. |
+| GitHub says your branch **has conflicts** | Someone else changed the same file. Check that you wrote only the file your Issue names. Raise your hand; the coach helps you resolve it. |
+| Your **reviewer is absent** or busy | Comment on the Issue. The clerk names a new reviewer in the Issue; choose that person under **Reviewers** on your Pull Request. |
+| There is no **Review** button under the agent's reply | Antigravity is in the simplified layout. Click **Settings** (bottom left) → **General** → **Interface Layout** → **Software Engineering**, then close Settings. |
+| The agent changed files you did not ask for | Ask: "Undo your change to every file except `<your file>`." |
 | **Commit** says it will commit to `master` | Stop. Switch to your branch in GitHub Desktop first, then commit. |
 | **Push** asks you to sign in | Choose **Sign in with your browser**, approve, then click **Push** again. |
-| There is no **Compare & pull request** bar | Click **New pull request**, choose your branch next to **compare**, and click **Create pull request**. |
-| **Approve** is greyed out | Only Partner B can approve Partner A's Pull Request. |
-| Antigravity is not working | Copy the draft text into the file on github.com instead: open the branch, click **Add file** → **Create new file**, type `docs/event-announcement-template.md`, paste, and commit to the branch. Do the same for `docs/event-announcement-guide.md`. Tell the coach. |
+| There is no **Compare & pull request** bar | Click **Pull requests** → **New pull request**, choose your branch next to **compare**, and click **Create pull request**. |
+| **Approve** is greyed out | You cannot approve your own Pull Request. The reviewer named in the Issue approves it. |
+| You cannot move cards on the board | Tell the clerk; they move it for you. The rubric does not score the board. |
+| Antigravity is not working | Open your branch on github.com, click **Add file** → **Create new file**, type the path from your Issue, paste the draft from another assistant, and commit to your branch. Tell the coach. |
+
+## Appendix: Pair capstone (fallback)
+
+When the cohort comes from several offices, when the office organization or its invitations were not ready two days before the workshop, or when the office prefers not to use an organization, the coach runs the earlier **pair** version instead: an event announcement template in Partner A's own repository. Its steps are in the [pair capstone appendix](capstone-pair-fallback.md). The rubric is the same.

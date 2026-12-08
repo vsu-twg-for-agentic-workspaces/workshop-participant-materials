@@ -202,9 +202,9 @@ Show your partner or the coach when every box is ticked:
 
 ## If you get stuck
 
-- **Help cards:** put the 🟢 **green card** on your laptop when you finish a part, the 🟡 **yellow card** when you have a question, and the 🔴 **red card** when you are stuck.
+- **Raise your hand** when you have a question or are stuck; a coach will come to you. When you finish a part, help your neighbor or try the Stretch task.
 - **Partner first:** ask your partner; you share the runs in this lab.
-- **Floating coach:** Graeme Xyber N. Pastoril walks the room and goes to red cards first.
+- **Floating coach:** Graeme Xyber N. Pastoril walks the room and comes to raised hands.
 - **Catch-up shortcut:** if you are behind at 11:00, rewrite Tasks 1 and 3 only, run Task 1 with your partner, fix the agent's file, and save those prompts. Rewrite the other tasks on paper during the 11:50–12:00 open Q&A or at home.
 
 | What you see | What to do |
@@ -214,5 +214,5 @@ Show your partner or the coach when every box is ticked:
 | The agent created a file even though you wrote "Answer in the chat only" | Ask: "Delete the file you just created and answer in the chat only." Then check the **Review** panel shows no changes before you continue. |
 | The answer has names, rooms, or fees you did not give | The assistant guessed. Mark them under **Facts to check** and add the real detail in **Specifics**. |
 | There is no **Review** button under the agent's reply | Antigravity is in the simplified layout. Click **Settings** (bottom left) → **General** → **Interface Layout** → **Software Engineering**, then close Settings. The **Review** button appears. |
-| There is no **Commit** button, or **Commit** says there is nothing to commit | No button: Git is missing, or Antigravity was open while Git was installed. Close Antigravity completely and open it again; if it is still missing, raise the 🔴 red card. Nothing to commit: the agent has not changed any file yet. |
+| There is no **Commit** button, or **Commit** says there is nothing to commit | No button: Git is missing, or Antigravity was open while Git was installed. Close Antigravity completely and open it again; if it is still missing, raise your hand. Nothing to commit: the agent has not changed any file yet. |
 | You cannot find **Push** | It appears only after a successful commit. If it asks for GitHub sign-in, follow the steps from Lab 2.2, then click **Push** again. |

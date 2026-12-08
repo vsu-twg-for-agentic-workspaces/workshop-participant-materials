@@ -25,7 +25,7 @@ By the end of this lab you will have created **3 Issues** with a label and an as
 - [ ] Your partner is already a **collaborator** on your repository. A repository is private, so only people you invite can open it. Your coach gives you time for this at the start of Module 4 (2:00), or you can do it earlier: open your repository, click **Settings** → **Collaborators** → **Add people**, type your partner's GitHub username, and click **Add**. GitHub sends your partner an invitation.
 
 > [!NOTE]
-> **GitHub may show a Confirm access screen** when you open **Collaborators** or click **Add people**. It is a safety check, like showing your ID before changing who may enter the office. Approve it with the method on the screen (a passkey, your password, or a code). If you sign in to GitHub with **Google**, you may not have a GitHub password; the screen can then ask for another method and the steps may not work smoothly. Raise the 🟡 **yellow card**, and the coach will add your partner for you.
+> **GitHub may show a Confirm access screen** when you open **Collaborators** or click **Add people**. It is a safety check, like showing your ID before changing who may enter the office. Approve it with the method on the screen (a passkey, your password, or a code). If you sign in to GitHub with **Google**, you may not have a GitHub password; the screen can then ask for another method and the steps may not work smoothly. Raise your hand, and the coach will add your partner for you.
 
 > [!CAUTION]
 > **Use sample information only.** Never type student names, ID numbers, grades, home addresses, or other personal data into an Issue, a branch, or a Pull Request. This is a requirement under the Data Privacy Act of 2012 (RA 10173).
@@ -98,16 +98,16 @@ Show your partner or the coach when every box is ticked:
 
 ## If you get stuck
 
-- **Help cards:** put the 🟢 **green card** on your laptop when you finish a part, the 🟡 **yellow card** when you have a question, and the 🔴 **red card** when you are stuck.
-- **Partner first:** ask your partner, then the floating coach: Graeme Xyber N. Pastoril walks the room and goes to red cards first.
+- **Raise your hand** when you have a question or are stuck; a coach will come to you. When you finish a part, help your neighbor or try the Stretch task.
+- **Partner first:** ask your partner, then the floating coach: Graeme Xyber N. Pastoril walks the room and comes to raised hands.
 - **Catch-up shortcut:** if you are behind at 2:55, skip the third Issue and go straight to Part C.
 
 | What you see | What to do |
 |---|---|
 | You cannot find the invitation email | Open `https://github.com/OWNER/REPOSITORY/invitations` while signed in, or ask the coach to send it again. Invitations are sent to the email on your GitHub account, so check that inbox and your Spam folder. |
-| **Confirm access** asks for a password, passkey or code you do not have | Raise the 🟡 **yellow card**. The coach adds your partner for you. |
+| **Confirm access** asks for a password, passkey or code you do not have | Raise your hand. The coach adds your partner for you. |
 | There is no **Create a branch** link under **Development** | Check that you opened the Issue itself, not the list. If it is still missing, create the branch from the branch menu on the **Code** tab: type the new name and choose **Create branch**. |
 | The editor shows **master** instead of your branch | Do not commit. Click the branch menu on the **Code** tab, choose your branch, open `README.md` again and edit it there. |
 | **Compare & pull request** does not appear | Click **New pull request**, choose your branch next to **compare**, and click **Create pull request**. |
 | **Approve** is greyed out | You are reviewing your own Pull Request. Ask your partner to approve it. |
-| The Issue did not close after the merge | Check that the description says `Closes #` followed by the Issue number. If it does not, close the Issue yourself and raise the 🟡 **yellow card**. |
+| The Issue did not close after the merge | Check that the description says `Closes #` followed by the Issue number. If it does not, close the Issue yourself and raise your hand. |
