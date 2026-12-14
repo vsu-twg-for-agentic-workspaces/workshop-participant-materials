@@ -74,7 +74,7 @@ Not graded. Answer with your partner.
 1. A repository is like a ___ that remembers every change.
 2. What does a **commit** save?
 3. What does **Push** do?
-4. Which approval mode do we keep: **Default** or **Turbo**?
+4. Which approval mode do we keep: **Request Review** or **Turbo**?
 5. Safe to paste: real names with grades, or "Student A, Student B"?
 
 <!--
@@ -90,7 +90,7 @@ Not graded. Answer with your partner.
 1. A **shared folder** that remembers every change
 2. A saved version of your files, with a message
 3. Sends your commits to GitHub
-4. **Default:** the agent asks before sensitive steps
+4. **Request Review:** the agent asks before sensitive steps
 5. **"Student A, Student B":** never paste real records
 
 > Missed one? That is what review is for. Ask now.
@@ -144,19 +144,19 @@ Ask: "Which tasks in your office would you hand to the one who acts?"
 
 <!-- _header: M3.1 · Tools and permissions -->
 
-![bg right:42% contain The Antigravity approval mode picker with Default selected](../../../assets/images/lab-3-2/03-approval-mode-picker.png)
+![bg right:42% contain The Antigravity Local Permissions menu under the message box, with Request Review selected alongside Auto and Turbo](../../../assets/images/module-2/local-permissions-picker.png)
 
 # An agent works with your permission
 
 - Like a new staff member with an office key
 - It can read files, edit files, and run commands
-- **Default** mode asks before sensitive steps
+- **Request Review** mode asks before sensitive steps
 - Allow one step at a time
 
 > You stay the author. The agent is your assistant.
 
 <!--
-9:28–9:31. Point at the picker: this is the Default mode participants chose in Lab 2.2. Keep Default, not Turbo. Permissions decide which tools the agent may use; give it the least it needs for the task. If a pop-up asks to allow a step, read it and allow that one step only.
+9:28–9:31. Point at the picker: this is the Request Review mode participants chose in Lab 2.2. Keep Request Review, not Turbo. Permissions decide which tools the agent may use; give it the least it needs for the task. If a pop-up asks to allow a step, read it and allow that one step only.
 -->
 
 ---
@@ -388,7 +388,7 @@ Hand out the printed Lab 3.2 handout (6 pages). Participants already have the Pr
 Raise your hand if you have a question or get stuck.
 
 <!--
-Before you start (handout): Antigravity open, repository open as a project, approval mode on Default, Commit button working.
+Before you start (handout): Antigravity open, repository open as a project, approval mode on Request Review, Commit button working.
 Catch-up shortcut (handout): if someone is behind at 11:00, they rewrite Tasks 1 and 3 only, run Task 1 with a partner, fix the agent's file and save those prompts.
 -->
 
@@ -423,7 +423,7 @@ Catch-up shortcut (handout): if someone is behind at 11:00, they rewrite Tasks 1
 > Each of you sends **one** message per task.
 
 <!--
-10:50–11:05. Order: Task 1, then Task 3 with roles swapped, then Task 2 if time allows; Tasks 4 and 5 stay on paper. Remind them: Shift+Enter for a new line if Enter sends. Default mode only; allow one step at a time.
+10:50–11:05. Order: Task 1, then Task 3 with roles swapped, then Task 2 if time allows; Tasks 4 and 5 stay on paper. Remind them: Shift+Enter for a new line if Enter sends. Request Review mode only; allow one step at a time.
 Last 3 minutes: compare rewrites with the cheat sheet (Tasks 1–5 = cheat-sheet prompts 1, 2, 3, 4 and 8).
 -->
 
