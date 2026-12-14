@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 560" width="560" height="560" role="img" aria-labelledby="t d" font-family="Roboto, Inter, 'Segoe UI', sans-serif">
+  <title id="t">AI on a website versus Antigravity installed on your laptop</title>
+  <desc id="d">Top card, AI on a website in a browser tab: you ask Revise README in the chat, separated by a dashed barrier from your laptop folder with README.md, MEMORY.md, and docs, so you must copy, paste, and save yourself. Bottom card, Antigravity installed on your laptop: connected directly by two-way arrows to your laptop folder, where it reads and edits README.md for you to review.</desc>
+  <defs>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 0L10 5L0 10z" fill="#146939"/>
+    </marker>
+    <clipPath id="app-top-clip">
+      <rect x="28" y="356" width="230" height="144" rx="10"/>
+    </clipPath>
+  </defs>
+
+  <!-- ===== Top card: Website AI (browser tab) ===== -->
+  <rect x="8" y="8" width="544" height="256" rx="14" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
+  <text x="28" y="44" font-size="20" font-weight="700" fill="#1E293B">AI on a website</text>
+  <rect x="396" y="22" width="136" height="28" rx="14" fill="#E2E8F0"/>
+  <text x="464" y="41" font-size="14" font-weight="700" fill="#475569" text-anchor="middle">Browser tab</text>
+
+  <!-- Browser window -->
+  <rect x="28" y="68" width="230" height="144" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <line x1="28" y1="94" x2="258" y2="94" stroke="#E2E8F0" stroke-width="1.5"/>
+  <circle cx="44" cy="81" r="3.5" fill="#CBD5E1"/>
+  <circle cx="56" cy="81" r="3.5" fill="#CBD5E1"/>
+  <circle cx="68" cy="81" r="3.5" fill="#CBD5E1"/>
+  <rect x="82" y="74" width="162" height="14" rx="7" fill="#F1F5F9"/>
+
+  <!-- User prompt + chat-only reply -->
+  <rect x="98" y="106" width="146" height="30" rx="10" fill="#123F8C"/>
+  <text x="171" y="126" font-size="14" fill="#FFFFFF" text-anchor="middle">Revise README</text>
+
+  <rect x="42" y="146" width="184" height="52" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="54" y="159" width="132" height="6" rx="3" fill="#94A3B8"/>
+  <rect x="54" y="171" width="154" height="5" rx="2.5" fill="#CBD5E1"/>
+  <rect x="54" y="182" width="112" height="5" rx="2.5" fill="#CBD5E1"/>
+
+  <!-- Barrier between browser and laptop files -->
+  <line x1="288" y1="74" x2="288" y2="206" stroke="#94A3B8" stroke-width="2" stroke-dasharray="6 5"/>
+  <circle cx="288" cy="140" r="15" fill="#FFFFFF" stroke="#DC2626" stroke-width="2"/>
+  <path d="M282 134 L294 146 M294 134 L282 146" stroke="#DC2626" stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- Laptop folder (separated) -->
+  <rect x="318" y="68" width="214" height="144" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <text x="336" y="94" font-size="15" font-weight="700" fill="#64748B">Your laptop</text>
+  <rect x="336" y="106" width="178" height="90" rx="8" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.5"/>
+  <text x="352" y="133" font-size="15" fill="#64748B">README.md</text>
+  <text x="352" y="158" font-size="15" fill="#64748B">MEMORY.md</text>
+  <text x="352" y="183" font-size="15" fill="#64748B">docs/</text>
+
+  <text x="28" y="244" font-size="16" fill="#64748B">Stays in a tab — you copy, paste, and save.</text>
+
+  <!-- ===== Bottom card: Antigravity (installed app) ===== -->
+  <rect x="8" y="296" width="544" height="256" rx="14" fill="#F0FDF4" stroke="#146939" stroke-width="2"/>
+  <text x="28" y="332" font-size="20" font-weight="700" fill="#146939">Antigravity</text>
+  <rect x="396" y="310" width="136" height="28" rx="14" fill="#146939"/>
+  <text x="464" y="329" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">Installed app</text>
+
+  <!-- Antigravity window -->
+  <rect x="28" y="356" width="230" height="144" rx="10" fill="#FFFFFF" stroke="#146939" stroke-width="2"/>
+  <rect x="28" y="356" width="230" height="26" fill="#17321A" clip-path="url(#app-top-clip)"/>
+  <text x="42" y="374" font-size="13" font-weight="700" fill="#FFFFFF">Antigravity</text>
+
+  <!-- User prompt + agent reply -->
+  <rect x="98" y="394" width="146" height="30" rx="10" fill="#123F8C"/>
+  <text x="171" y="414" font-size="14" fill="#FFFFFF" text-anchor="middle">Revise README</text>
+
+  <rect x="42" y="434" width="202" height="52" rx="10" fill="#F0FDF4" stroke="#146939" stroke-width="1.5"/>
+  <text x="54" y="456" font-size="14" font-weight="700" fill="#17321A">Edited README.md.</text>
+  <text x="54" y="476" font-size="13" fill="#146939">Ready for your review.</text>
+
+  <!-- Direct two-way arrows -->
+  <line x1="266" y1="418" x2="306" y2="418" stroke="#146939" stroke-width="3" marker-end="url(#arr-green)"/>
+  <line x1="310" y1="438" x2="270" y2="438" stroke="#146939" stroke-width="3" marker-end="url(#arr-green)"/>
+
+  <!-- Laptop folder (connected) -->
+  <rect x="318" y="356" width="214" height="144" rx="10" fill="#FFFFFF" stroke="#146939" stroke-width="2"/>
+  <text x="336" y="382" font-size="15" font-weight="700" fill="#146939">Your laptop</text>
+  <rect x="336" y="394" width="178" height="90" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="344" y="403" width="162" height="24" rx="5" fill="#FDC530" opacity="0.45"/>
+  <text x="352" y="420" font-size="15" font-weight="700" fill="#1E293B">README.md</text>
+  <circle cx="494" cy="415" r="7" fill="#146939"/>
+  <path d="M490 415 L493 418 L498 412" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="352" y="446" font-size="15" fill="#1E293B">MEMORY.md</text>
+  <text x="352" y="471" font-size="15" fill="#1E293B">docs/</text>
+
+  <text x="28" y="532" font-size="16" font-weight="600" fill="#17321A">Reads and edits your files — you review.</text>
+</svg>

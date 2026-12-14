@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-36 -56 552 720" width="552" height="720" role="img" aria-labelledby="t d" font-family="Roboto, Inter, 'Segoe UI', sans-serif">
+  <title id="t">An office Pull Request ready for review</title>
+  <desc id="d">A sample Pull Request in the office repository, titled Add notice of meeting for the January faculty meeting. 1, the description says Closes #4, names the file added in the meeting's folder, and ticks the five review checks. 2, the reviewer is the seatmate named in Issue 4, and the Issue is linked under Development. 3, the reviewer either requests changes and adds the needs-revision label, or approves and merges.</desc>
+
+  <!-- frame -->
+  <rect x="1" y="1" width="478" height="598" rx="14" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
+
+  <!-- title -->
+  <text x="22" y="40" font-size="19" font-weight="700" fill="#1E293B">Add notice of meeting for the</text>
+  <text x="22" y="64" font-size="19" font-weight="700" fill="#1E293B">January faculty meeting <tspan font-weight="400" fill="#64748B">#5</tspan></text>
+  <rect x="22" y="78" width="62" height="24" rx="12" fill="#146939"/>
+  <text x="53" y="95" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">Open</text>
+  <text x="94" y="95" font-size="13" fill="#64748B">office-records · 1 commit into master</text>
+
+  <!-- 1 description -->
+  <rect x="22" y="116" width="436" height="196" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <circle cx="458" cy="116" r="14" fill="#123F8C"/><text x="458" y="121" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+  <text x="40" y="146" font-size="16" font-family="'Roboto Mono', Consolas, monospace" fill="#146939" font-weight="700">Closes #4</text>
+  <text x="40" y="178" font-size="15" font-weight="700" fill="#1E293B">What I did</text>
+  <text x="40" y="199" font-size="14" fill="#1E293B">Added notice-of-meeting.md in</text>
+  <text x="40" y="218" font-size="13" font-family="'Roboto Mono', Consolas, monospace" fill="#475569">meetings/2027-01-15-faculty-meeting/</text>
+  <text x="40" y="248" font-size="15" font-weight="700" fill="#1E293B">What I checked (5-point review)</text>
+  <g font-size="14" fill="#1E293B">
+    <text x="40" y="272"><tspan fill="#146939" font-weight="700">☑</tspan> Facts  <tspan fill="#146939" font-weight="700">☑</tspan> Sources  <tspan fill="#146939" font-weight="700">☑</tspan> Tone</text>
+    <text x="40" y="294"><tspan fill="#146939" font-weight="700">☑</tspan> Privacy  <tspan fill="#146939" font-weight="700">☑</tspan> Ownership</text>
+  </g>
+
+  <!-- 2 reviewer and linked Issue -->
+  <rect x="22" y="330" width="436" height="124" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <circle cx="458" cy="330" r="14" fill="#123F8C"/><text x="458" y="335" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+  <text x="40" y="358" font-size="13" font-weight="700" fill="#64748B">REVIEWERS</text>
+  <circle cx="52" cy="380" r="12" fill="#123F8C"/><text x="52" y="385" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">R</text>
+  <text x="72" y="385" font-size="15" fill="#1E293B">Your seatmate, named in Issue #4</text>
+  <text x="40" y="414" font-size="13" font-weight="700" fill="#64748B">DEVELOPMENT</text>
+  <text x="40" y="438" font-size="15" fill="#1E293B"><tspan fill="#146939" font-weight="700">●</tspan> Issue #4: Notice of meeting, January</text>
+
+  <!-- 3 the reviewer's choice -->
+  <circle cx="458" cy="472" r="14" fill="#123F8C"/><text x="458" y="477" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+  <rect x="22" y="472" width="208" height="106" rx="12" fill="#FEF0C3" stroke="#B45309" stroke-width="2"/>
+  <text x="126" y="502" font-size="15" font-weight="700" fill="#B42318" text-anchor="middle">Missing something?</text>
+  <text x="126" y="528" font-size="14" fill="#1E293B" text-anchor="middle">Request changes</text>
+  <rect x="62" y="540" width="128" height="24" rx="12" fill="#FFFFFF" stroke="#B45309" stroke-width="1.5"/>
+  <text x="126" y="557" font-size="13" font-family="'Roboto Mono', Consolas, monospace" fill="#B45309" text-anchor="middle">needs-revision</text>
+  <rect x="250" y="472" width="208" height="106" rx="12" fill="#F0FDF4" stroke="#146939" stroke-width="2"/>
+  <text x="354" y="502" font-size="15" font-weight="700" fill="#146939" text-anchor="middle">Every criterion met?</text>
+  <text x="354" y="528" font-size="14" fill="#1E293B" text-anchor="middle">Approve</text>
+  <rect x="274" y="540" width="160" height="26" rx="6" fill="#146939"/>
+  <text x="354" y="558" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">Merge pull request</text>
+</svg>

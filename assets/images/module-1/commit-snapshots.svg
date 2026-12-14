@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 350" width="1100" height="350" role="img" aria-labelledby="t d" font-family="Roboto, Inter, 'Segoe UI', sans-serif">
+  <title id="t">Three commits on a timeline</title>
+  <desc id="d">Three snapshot cards on a timeline, the same three commits made in Lab 1.2. Each card shows what changed, the note (the commit message), and who saved it and when. Commit 1 adds the data folder, note: Add data folder with sample contact list. Commit 2 adds docs/office-hours.md, note: Add office hours guide. Commit 3 edits README.md, note: Update README for department office records, and is the latest.</desc>
+
+  <!-- timeline -->
+  <line x1="40" y1="312" x2="1040" y2="312" stroke="#123F8C" stroke-width="5" stroke-linecap="round"/>
+  <path d="M1040 312l-14-9v18z" fill="#123F8C"/>
+  <text x="1060" y="318" font-size="16" fill="#64748B" text-anchor="end" dx="40">time</text>
+
+  <!-- ===== card template values: width 320, height 250, y 20 ===== -->
+  <!-- Card 1 -->
+  <g>
+    <line x1="180" y1="270" x2="180" y2="312" stroke="#123F8C" stroke-width="3"/>
+    <circle cx="180" cy="312" r="12" fill="#FFFFFF" stroke="#123F8C" stroke-width="5"/>
+    <rect x="20" y="20" width="320" height="250" rx="12" fill="#FFFFFF" stroke="#123F8C" stroke-width="2"/>
+    <path d="M20 32a12 12 0 0 1 12-12h296a12 12 0 0 1 12 12v24H20z" fill="#123F8C"/>
+    <text x="40" y="46" font-size="18" font-weight="700" fill="#FFFFFF">Commit 1</text>
+    <g font-size="12" font-weight="700" fill="#64748B" letter-spacing="1">
+      <text x="40" y="82">WHAT CHANGED</text>
+      <text x="40" y="142">NOTE (COMMIT MESSAGE)</text>
+      <text x="40" y="222">WHO · WHEN</text>
+    </g>
+    <text x="40" y="108" font-size="18" fill="#1E293B"><tspan fill="#146939" font-weight="700">+ </tspan>data/ folder and sample list</text>
+    <text x="40" y="168" font-size="18" font-weight="700" fill="#1E293B">Add data folder with</text>
+    <text x="40" y="192" font-size="18" font-weight="700" fill="#1E293B">sample contact list</text>
+    <text x="40" y="248" font-size="16" fill="#1E293B">Department Secretary · 10:40</text>
+  </g>
+
+  <!-- Card 2 -->
+  <g>
+    <line x1="550" y1="270" x2="550" y2="312" stroke="#123F8C" stroke-width="3"/>
+    <circle cx="550" cy="312" r="12" fill="#FFFFFF" stroke="#123F8C" stroke-width="5"/>
+    <rect x="390" y="20" width="320" height="250" rx="12" fill="#FFFFFF" stroke="#123F8C" stroke-width="2"/>
+    <path d="M390 32a12 12 0 0 1 12-12h296a12 12 0 0 1 12 12v24H390z" fill="#123F8C"/>
+    <text x="410" y="46" font-size="18" font-weight="700" fill="#FFFFFF">Commit 2</text>
+    <g font-size="12" font-weight="700" fill="#64748B" letter-spacing="1">
+      <text x="410" y="82">WHAT CHANGED</text>
+      <text x="410" y="142">NOTE (COMMIT MESSAGE)</text>
+      <text x="410" y="222">WHO · WHEN</text>
+    </g>
+    <text x="410" y="108" font-size="18" fill="#1E293B"><tspan fill="#146939" font-weight="700">+ </tspan>docs/office-hours.md</text>
+    <text x="410" y="168" font-size="18" font-weight="700" fill="#1E293B">Add office hours guide</text>
+    <text x="410" y="248" font-size="16" fill="#1E293B">Department Secretary · 10:55</text>
+  </g>
+
+  <!-- Card 3 (latest) -->
+  <g>
+    <line x1="920" y1="270" x2="920" y2="312" stroke="#146939" stroke-width="3"/>
+    <circle cx="920" cy="312" r="14" fill="#FDC530" stroke="#146939" stroke-width="5"/>
+    <rect x="760" y="20" width="320" height="250" rx="12" fill="#FFFFFF" stroke="#146939" stroke-width="3"/>
+    <path d="M760 32a12 12 0 0 1 12-12h296a12 12 0 0 1 12 12v24H760z" fill="#146939"/>
+    <text x="780" y="46" font-size="18" font-weight="700" fill="#FFFFFF">Commit 3</text>
+    <rect x="980" y="28" width="84" height="22" rx="11" fill="#FDC530"/>
+    <text x="1022" y="44" font-size="14" font-weight="700" fill="#1E293B" text-anchor="middle">latest</text>
+    <g font-size="12" font-weight="700" fill="#64748B" letter-spacing="1">
+      <text x="780" y="82">WHAT CHANGED</text>
+      <text x="780" y="142">NOTE (COMMIT MESSAGE)</text>
+      <text x="780" y="222">WHO · WHEN</text>
+    </g>
+    <text x="780" y="108" font-size="18" fill="#1E293B"><tspan fill="#123F8C" font-weight="700">✎ </tspan>README.md edited</text>
+    <text x="780" y="168" font-size="18" font-weight="700" fill="#1E293B">Update README for</text>
+    <text x="780" y="192" font-size="18" font-weight="700" fill="#1E293B">department office records</text>
+    <text x="780" y="248" font-size="16" fill="#1E293B">Department Secretary · 11:10</text>
+  </g>
+</svg>

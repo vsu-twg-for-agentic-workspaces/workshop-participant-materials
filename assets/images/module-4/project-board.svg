@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 360" width="1100" height="360" role="img" aria-labelledby="t d" font-family="Roboto, Inter, 'Segoe UI', sans-serif">
+  <title id="t">A project board with Todo, In Progress, and Done columns</title>
+  <desc id="d">A board named Office tasks with three columns. Todo holds two Issue cards: number 2, Add a contact line to the README, and number 3, Create a sample event announcement template. In Progress holds number 1, Add office hours to the README, assigned to Partner A. Done holds one finished card, Set up the office repository. An arrow shows a card moving to Done when its Issue closes. Each card is one piece of work with a documentation label.</desc>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#146939"/></marker>
+  </defs>
+
+  <!-- columns: width 340, x = 10 / 380 / 750 -->
+  <g font-size="20" font-weight="700" fill="#1E293B">
+    <rect x="10" y="10" width="340" height="300" rx="14" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="2"/>
+    <circle cx="36" cy="40" r="8" fill="#64748B"/><text x="54" y="47">Todo</text>
+    <text x="330" y="47" font-size="16" fill="#64748B" text-anchor="end">2</text>
+    <rect x="380" y="10" width="340" height="300" rx="14" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="2"/>
+    <circle cx="406" cy="40" r="8" fill="#C99A0E"/><text x="424" y="47">In Progress</text>
+    <text x="700" y="47" font-size="16" fill="#64748B" text-anchor="end">1</text>
+    <rect x="750" y="10" width="340" height="300" rx="14" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="2"/>
+    <circle cx="776" cy="40" r="8" fill="#146939"/><text x="794" y="47">Done</text>
+    <text x="1070" y="47" font-size="16" fill="#64748B" text-anchor="end">1</text>
+  </g>
+
+  <!-- card template: width 308, height 96 -->
+  <g font-size="17" fill="#1E293B">
+    <!-- Todo -->
+    <rect x="26" y="70" width="308" height="96" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+    <text x="42" y="98" font-size="14" fill="#64748B">● #2</text>
+    <text x="42" y="124" font-weight="700">Add a contact line to the README</text>
+    <rect x="42" y="136" width="116" height="22" rx="11" fill="#DCE5F4"/><text x="100" y="152" font-size="13" fill="#123F8C" text-anchor="middle">documentation</text>
+
+    <rect x="26" y="180" width="308" height="112" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+    <text x="42" y="208" font-size="14" fill="#64748B">● #3</text>
+    <text x="42" y="234" font-weight="700">Create a sample event</text>
+    <text x="42" y="256" font-weight="700">announcement template</text>
+    <rect x="42" y="266" width="116" height="22" rx="11" fill="#DCE5F4"/><text x="100" y="282" font-size="13" fill="#123F8C" text-anchor="middle">documentation</text>
+
+    <!-- In Progress -->
+    <rect x="396" y="70" width="308" height="96" rx="10" fill="#FFFFFF" stroke="#C99A0E" stroke-width="2.5"/>
+    <text x="412" y="98" font-size="14" fill="#64748B">● #1</text>
+    <circle cx="680" cy="93" r="13" fill="#123F8C"/><text x="680" y="98" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">A</text>
+    <text x="412" y="124" font-weight="700">Add office hours to the README</text>
+    <rect x="412" y="136" width="116" height="22" rx="11" fill="#DCE5F4"/><text x="470" y="152" font-size="13" fill="#123F8C" text-anchor="middle">documentation</text>
+
+    <!-- Done -->
+    <rect x="766" y="70" width="308" height="96" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+    <text x="782" y="98" font-size="14" fill="#146939" font-weight="700">✓ Closed</text>
+    <text x="782" y="124" font-weight="700" fill="#64748B">Set up the office repository</text>
+    <rect x="782" y="136" width="116" height="22" rx="11" fill="#DCE5F4"/><text x="840" y="152" font-size="13" fill="#123F8C" text-anchor="middle">documentation</text>
+  </g>
+
+  <!-- move arrow -->
+  <path d="M560 176 C 600 250, 760 250, 900 190" fill="none" stroke="#146939" stroke-width="3" stroke-dasharray="8 6" marker-end="url(#arr)"/>
+  <text x="730" y="276" font-size="16" font-weight="700" fill="#146939" text-anchor="middle">Issue closes → card moves to Done</text>
+
+  <text x="10" y="346" font-size="17" fill="#1E293B">One <tspan font-weight="700">card</tspan> = one Issue = one piece of work. The board shows who is doing what, at a glance.</text>
+</svg>
