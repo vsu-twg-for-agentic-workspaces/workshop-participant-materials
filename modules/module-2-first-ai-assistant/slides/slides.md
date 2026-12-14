@@ -485,7 +485,7 @@ Matches the Data Privacy Card (templates/data-privacy-one-pager.md) and covers a
 > Not done yet? Raise your hand. Coaches come to you.
 
 <!--
-3:15. Walk the room and confirm. The module checkpoint: each participant has asked at least three different kinds of questions and saved one result in their repo. Anyone not finished completes it at the break or gets help in tomorrow's open clinic.
+3:15. Walk the room and confirm. The module checkpoint: each participant has asked at least three different kinds of questions and saved one result in their repo. Anyone not finished completes it at the break or gets help from a coach before the Day 2 recap quiz.
 -->
 
 ---
