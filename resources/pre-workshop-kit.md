@@ -17,7 +17,7 @@ Welcome! This kit helps you set up four free tools before the workshop, so that 
 | By | What to do | Steps |
 |---|---|---|
 | **Now** | Register on the workshop website, if you have not yet | — |
-| **[T−7 date]** | Create your GitHub account, install Antigravity, Git for Windows and GitHub Desktop | 1–4 |
+| **[T−7 date]** | Create your GitHub account, install Antigravity, Git for Windows and GitHub CLI | 1–4 |
 | **[T−5 date]** | Join the online clinic if anything is stuck | — |
 | **Day 1, 8:30** | Arrive for check-in and the Wi-Fi check | — |
 
@@ -29,7 +29,7 @@ Tick each box as you finish. Have this checklist ready on Day 1, on your phone o
 - [ ] I have a GitHub account with a professional username (Step 1)
 - [ ] Antigravity is installed on my laptop, I can sign in, and its layout is **Software Engineering** (Step 2)
 - [ ] Git for Windows is installed (Step 3)
-- [ ] GitHub Desktop is installed, and I am signed in (Step 4)
+- [ ] GitHub CLI is installed, and `gh auth status` says I am logged in (Step 4)
 - [ ] My laptop charger and a mobile hotspot are ready for Day 1
 
 > [!CAUTION]
@@ -80,16 +80,20 @@ An **AI assistant** is like a capable office aide who drafts, explains, and revi
 
 4. If Antigravity is open, close it completely and open it again.
 
-## Step 4: Install GitHub Desktop (5 minutes)
+## Step 4: Install GitHub CLI and sign in (5 minutes)
 
-**GitHub Desktop** is a point-and-click program that copies a repository from github.com onto your laptop (this is called a **clone**), like downloading a shared folder that stays linked to the online copy. In Lab 2.2 you use it once to put your repository on your laptop.
+**GitHub CLI** is a small helper that lets Antigravity work with GitHub for you: you ask in plain words, and the agent does it. In Lab 2.2 the agent uses it to copy your repository onto your laptop (a **clone**, like downloading a shared folder that stays linked to the online copy). GitHub CLI has no window: you sign in once by typing two **commands** (typed instructions, like a line you dictate to the laptop instead of clicking a button), and after that the agent uses it.
 
-1. Open [desktop.github.com/download](https://desktop.github.com/download/) and download **GitHub Desktop for Windows**.
-2. Run the installer. It installs by itself and opens the program.
-3. Click **Sign in to GitHub.com**. Your browser opens; sign in with the GitHub account from Step 1 and click **Authorize**.
-4. **Check:** GitHub Desktop shows your GitHub username after you sign in. You can leave the rest of the setup screens as they are, then close the program.
+1. Open [cli.github.com](https://cli.github.com) and click **Download for Windows**. Run the installer and keep the default settings. If the laptop asks for an administrator password, ask your office's IT contact.
+2. Open the Start menu, type **PowerShell**, and open **Windows PowerShell** (a window with a blinking cursor). Type `gh auth login` and press **Enter**. Answer its four questions with the arrow keys and **Enter**: **GitHub.com**, then **HTTPS**, then **Yes** to *Authenticate Git with your GitHub credentials?*, then **Login with a web browser**.
+3. It shows a **one-time code** such as `ABCD-1234`. Press **Enter**: your browser opens. Sign in with the GitHub account from Step 1, type the code, and click **Authorize GitHub**. Back in PowerShell, it says **Logged in as** your username.
+4. **Check:** type the command below and press **Enter**. It should say **Logged in to github.com account** followed by your username.
 
-   > ![GitHub Desktop Options, Accounts page: a signed-in sample account with the name Juan Dela Cruz and the username juandelacruz-vsu](../assets/images/pre-workshop-kit/03-github-desktop-signed-in.png)
+   ```text
+   gh auth status
+   ```
+
+5. Close PowerShell. If Antigravity is open, close it completely and open it again.
 
 ## Optional tips
 
@@ -119,8 +123,11 @@ Teaching faculty can apply after the workshop. Ask us and we will walk you throu
 
 ## Frequently asked questions
 
-**Why do I need Git and GitHub Desktop?**  
-Antigravity cannot copy your repository onto the laptop by itself, so GitHub Desktop does that once in Lab 2.2. Antigravity then uses Git to save your work (**Commit**) and send it to GitHub (**Push**).
+**Why do I need Git and GitHub CLI?**  
+Git saves your work (**Commit**) and sends it to GitHub (**Push**). GitHub CLI lets Antigravity reach your GitHub account, so the agent can copy your repository onto your laptop and switch to your task's branch for you.
+
+**Do I have to type commands in the workshop?**  
+Only the two in Step 4, once. In the labs, Antigravity types the commands and asks your permission first.
 
 **Do I need to know how to code?**  
 No. The workshop is for non-technical faculty and staff. If you can use Word or Google Docs, you are ready.
