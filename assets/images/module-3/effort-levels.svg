@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 380" width="1100" height="380" role="img" aria-labelledby="t d" font-family="Roboto, Inter, 'Segoe UI', sans-serif">
+  <title id="t">Effort levels: walk, jog, or sprint</title>
+  <desc id="d">Three cards for the same task, estimated at 2,000 tokens at Medium effort. Low effort is a walk: times 0.5, about 1,000 tokens, best for formatting and proofreading. Medium effort is a jog: times 1, about 2,000 tokens, best for drafting and summarizing. High effort is a sprint: times 3, about 6,000 tokens, best for complex reasoning and curriculum design. Same model, same trip; higher effort thinks longer and uses more tokens. Round teaching numbers.</desc>
+
+  <!-- ===== card template: width 340, x = 10 / 380 / 750 ===== -->
+  <!-- LOW -->
+  <g>
+    <rect x="10" y="10" width="340" height="300" rx="14" fill="#FFFFFF" stroke="#146939" stroke-width="2"/>
+    <path d="M10 24a14 14 0 0 1 14-14h312a14 14 0 0 1 14 14v40H10z" fill="#146939"/>
+    <text x="32" y="47" font-size="22" font-weight="700" fill="#FFFFFF">Low · walk</text>
+    <text x="328" y="47" font-size="22" font-weight="700" fill="#FFFFFF" text-anchor="end">× 0.5</text>
+    <g fill="#146939"><path d="M36 92l16 14-16 14z"/></g>
+    <g fill="#CBD5E1"><path d="M60 92l16 14-16 14z"/><path d="M84 92l16 14-16 14z"/></g>
+    <text x="32" y="160" font-size="12" font-weight="700" fill="#64748B" letter-spacing="1">TOKENS USED</text>
+    <rect x="32" y="172" width="296" height="22" rx="11" fill="#F1F5F9"/>
+    <rect x="32" y="172" width="49" height="22" rx="11" fill="#146939"/>
+    <text x="32" y="222" font-size="22" font-weight="700" fill="#1E293B">≈ 1,000</text>
+    <text x="32" y="258" font-size="12" font-weight="700" fill="#64748B" letter-spacing="1">BEST FOR</text>
+    <text x="32" y="284" font-size="16" fill="#1E293B">Formatting, proofreading</text>
+  </g>
+  <!-- MEDIUM -->
+  <g>
+    <rect x="380" y="10" width="340" height="300" rx="14" fill="#FFFFFF" stroke="#123F8C" stroke-width="2"/>
+    <path d="M380 24a14 14 0 0 1 14-14h312a14 14 0 0 1 14 14v40H380z" fill="#123F8C"/>
+    <text x="402" y="47" font-size="22" font-weight="700" fill="#FFFFFF">Medium · jog</text>
+    <text x="698" y="47" font-size="22" font-weight="700" fill="#FFFFFF" text-anchor="end">× 1</text>
+    <g fill="#123F8C"><path d="M406 92l16 14-16 14z"/><path d="M430 92l16 14-16 14z"/></g>
+    <g fill="#CBD5E1"><path d="M454 92l16 14-16 14z"/></g>
+    <text x="402" y="160" font-size="12" font-weight="700" fill="#64748B" letter-spacing="1">TOKENS USED</text>
+    <rect x="402" y="172" width="296" height="22" rx="11" fill="#F1F5F9"/>
+    <rect x="402" y="172" width="99" height="22" rx="11" fill="#123F8C"/>
+    <text x="402" y="222" font-size="22" font-weight="700" fill="#1E293B">≈ 2,000</text>
+    <text x="402" y="258" font-size="12" font-weight="700" fill="#64748B" letter-spacing="1">BEST FOR</text>
+    <text x="402" y="284" font-size="16" fill="#1E293B">Drafting, summarizing</text>
+  </g>
+  <!-- HIGH -->
+  <g>
+    <rect x="750" y="10" width="340" height="300" rx="14" fill="#FFFFFF" stroke="#B42318" stroke-width="2"/>
+    <path d="M750 24a14 14 0 0 1 14-14h312a14 14 0 0 1 14 14v40H750z" fill="#B42318"/>
+    <text x="772" y="47" font-size="22" font-weight="700" fill="#FFFFFF">High · sprint</text>
+    <text x="1068" y="47" font-size="22" font-weight="700" fill="#FFFFFF" text-anchor="end">× 3</text>
+    <g fill="#B42318"><path d="M776 92l16 14-16 14z"/><path d="M800 92l16 14-16 14z"/><path d="M824 92l16 14-16 14z"/></g>
+    <text x="772" y="160" font-size="12" font-weight="700" fill="#64748B" letter-spacing="1">TOKENS USED</text>
+    <rect x="772" y="172" width="296" height="22" rx="11" fill="#F1F5F9"/>
+    <rect x="772" y="172" width="296" height="22" rx="11" fill="#B42318"/>
+    <text x="772" y="222" font-size="22" font-weight="700" fill="#1E293B">≈ 6,000</text>
+    <text x="772" y="258" font-size="12" font-weight="700" fill="#64748B" letter-spacing="1">BEST FOR</text>
+    <text x="772" y="284" font-size="16" fill="#1E293B">Complex reasoning, curriculum design</text>
+  </g>
+
+  <text x="10" y="350" font-size="17" fill="#1E293B">Same task, estimated at <tspan font-weight="700">2,000 tokens</tspan> on Medium. Same model, same trip: higher effort thinks longer.</text>
+  <text x="10" y="374" font-size="15" fill="#64748B">Round teaching numbers; real use at High can be higher.</text>
+</svg>

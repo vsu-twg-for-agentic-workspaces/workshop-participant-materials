@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 480" width="1100" height="480" role="img" aria-labelledby="t d" font-family="Roboto, Inter, 'Segoe UI', sans-serif">
+  <title id="t">The traditional way compared with Git and GitHub</title>
+  <desc id="d">Left, the traditional way: one memo saved as memo.docx, memo-final.docx, memo-final-v2.docx and memo-FINAL-revised.docx, plus an emailed attachment, so nobody knows which copy is the latest, who changed what, or why. Right, with Git and GitHub: one file, memo.md, with a history of three saved changes, newest on top, each showing what changed, when, and by whom, kept in one shared copy online.</desc>
+  <defs>
+    <symbol id="doc" viewBox="0 0 32 40">
+      <path d="M3 3h18l8 8v26H3z" fill="#FFFFFF" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+      <path d="M21 3v8h8" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+      <path d="M9 19h14M9 25h14M9 31h10" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="mail" viewBox="0 0 40 30">
+      <rect x="2" y="2" width="36" height="26" rx="3" fill="#FFFFFF" stroke="currentColor" stroke-width="2.5"/>
+      <path d="M3 4l17 13L37 4" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+    </symbol>
+  </defs>
+
+  <!-- ===== Left panel: the traditional way ===== -->
+  <rect x="1" y="1" width="528" height="478" rx="14" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
+  <path d="M1 15a14 14 0 0 1 14-14h500a14 14 0 0 1 14 14v43H1z" fill="#64748B"/>
+  <text x="265" y="38" font-size="24" font-weight="700" fill="#FFFFFF" text-anchor="middle">The traditional way</text>
+
+  <g font-size="20" fill="#1E293B">
+    <use href="#doc" x="34" y="78" width="26" height="32" color="#64748B"/>
+    <text x="74" y="102">memo.docx</text>
+    <use href="#doc" x="54" y="124" width="26" height="32" color="#64748B"/>
+    <text x="94" y="148">memo-final.docx</text>
+    <use href="#doc" x="40" y="170" width="26" height="32" color="#64748B"/>
+    <text x="80" y="194">memo-final-v2.docx</text>
+    <use href="#doc" x="62" y="216" width="26" height="32" color="#64748B"/>
+    <text x="102" y="240">memo-FINAL-revised.docx</text>
+    <use href="#mail" x="36" y="266" width="32" height="24" color="#64748B"/>
+    <text x="80" y="286">Re: Fwd: Re: memo (attachment)</text>
+  </g>
+
+  <line x1="30" y1="322" x2="500" y2="322" stroke="#CBD5E1" stroke-width="2"/>
+  <g font-size="20" fill="#1E293B">
+    <text x="34" y="362"><tspan fill="#B42318" font-weight="700">✗</tspan>  Which copy is the latest?</text>
+    <text x="34" y="404"><tspan fill="#B42318" font-weight="700">✗</tspan>  Who changed what, and why?</text>
+    <text x="34" y="446"><tspan fill="#B42318" font-weight="700">✗</tspan>  Old versions get lost in inboxes</text>
+  </g>
+
+  <!-- ===== Arrow between panels ===== -->
+  <circle cx="550" cy="200" r="20" fill="#FDC530"/>
+  <path d="M541 200h16M551 193l7 7-7 7" fill="none" stroke="#1E293B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- ===== Right panel: with Git and GitHub ===== -->
+  <rect x="571" y="1" width="528" height="478" rx="14" fill="#FFFFFF" stroke="#146939" stroke-width="2"/>
+  <path d="M571 15a14 14 0 0 1 14-14h500a14 14 0 0 1 14 14v43H571z" fill="#146939"/>
+  <text x="835" y="38" font-size="24" font-weight="700" fill="#FFFFFF" text-anchor="middle">With Git and GitHub</text>
+
+  <!-- one file -->
+  <use href="#doc" x="604" y="76" width="26" height="32" color="#123F8C"/>
+  <text x="644" y="100" font-size="20" font-weight="700" fill="#1E293B">memo.md</text>
+  <text x="756" y="100" font-size="17" fill="#64748B">one file, with its history:</text>
+
+  <!-- history timeline (newest on top) -->
+  <line x1="618" y1="140" x2="618" y2="272" stroke="#123F8C" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="618" cy="140" r="11" fill="#FDC530" stroke="#123F8C" stroke-width="4"/>
+  <circle cx="618" cy="206" r="10" fill="#FFFFFF" stroke="#123F8C" stroke-width="4"/>
+  <circle cx="618" cy="272" r="10" fill="#FFFFFF" stroke="#123F8C" stroke-width="4"/>
+  <g font-size="19" fill="#1E293B">
+    <text x="644" y="140" font-weight="700">Update tone for students</text>
+    <text x="644" y="163" font-size="16" fill="#64748B">Wed 10:30 · Department Secretary · latest</text>
+    <text x="644" y="206" font-weight="700">Fix date and venue</text>
+    <text x="644" y="229" font-size="16" fill="#64748B">Tue 2:15 · Department Head</text>
+    <text x="644" y="272" font-weight="700">Add office memo draft</text>
+    <text x="644" y="295" font-size="16" fill="#64748B">Mon 9:00 · Department Secretary</text>
+  </g>
+
+  <line x1="600" y1="322" x2="1070" y2="322" stroke="#CBD5E1" stroke-width="2"/>
+  <g font-size="20" fill="#1E293B">
+    <text x="604" y="362"><tspan fill="#146939" font-weight="700">✓</tspan>  One copy, shared online <tspan fill="#64748B">(GitHub)</tspan></text>
+    <text x="604" y="404"><tspan fill="#146939" font-weight="700">✓</tspan>  Each change says who, when, why <tspan fill="#64748B">(Git)</tspan></text>
+    <text x="604" y="446"><tspan fill="#146939" font-weight="700">✓</tspan>  Open any older version again</text>
+  </g>
+</svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 350" width="1100" height="350" role="img" aria-labelledby="t d" font-family="Roboto, Inter, 'Segoe UI', sans-serif">
+  <title id="t">How text is cut into tokens</title>
+  <desc id="d">Three examples, each piece shown as a coloured chip. One: the English sentence "Please draft a memo for the Records Section." is 8 words and about 9 tokens. Two: one long word, accreditation, splits into about 3 tokens. Three: the Waray greeting "Maupay nga aga" is 3 words and about 6 tokens, because English-trained tools cut Philippine languages into smaller pieces. The splits are illustrative; each tool cuts text a little differently.</desc>
+
+  <g font-size="12" font-weight="700" fill="#64748B" letter-spacing="1">
+    <text x="20" y="26">AN ENGLISH SENTENCE</text>
+    <text x="20" y="136">ONE LONG WORD</text>
+    <text x="20" y="246">WARAY: "GOOD MORNING"</text>
+  </g>
+
+  <!-- Row 1 : alternate navy-tint / gold-tint chips -->
+  <g font-size="20" fill="#1E293B" text-anchor="middle">
+    <rect x="20" y="40" width="86" height="46" rx="8" fill="#DCE5F4" stroke="#123F8C" stroke-width="1.5"/><text x="63" y="70">Please</text>
+    <rect x="112" y="40" width="74" height="46" rx="8" fill="#FEF0C3" stroke="#C99A0E" stroke-width="1.5"/><text x="149" y="70">draft</text>
+    <rect x="192" y="40" width="36" height="46" rx="8" fill="#DCE5F4" stroke="#123F8C" stroke-width="1.5"/><text x="210" y="70">a</text>
+    <rect x="234" y="40" width="80" height="46" rx="8" fill="#FEF0C3" stroke="#C99A0E" stroke-width="1.5"/><text x="274" y="70">memo</text>
+    <rect x="320" y="40" width="54" height="46" rx="8" fill="#DCE5F4" stroke="#123F8C" stroke-width="1.5"/><text x="347" y="70">for</text>
+    <rect x="380" y="40" width="54" height="46" rx="8" fill="#FEF0C3" stroke="#C99A0E" stroke-width="1.5"/><text x="407" y="70">the</text>
+    <rect x="440" y="40" width="98" height="46" rx="8" fill="#DCE5F4" stroke="#123F8C" stroke-width="1.5"/><text x="489" y="70">Records</text>
+    <rect x="544" y="40" width="94" height="46" rx="8" fill="#FEF0C3" stroke="#C99A0E" stroke-width="1.5"/><text x="591" y="70">Section</text>
+    <rect x="644" y="40" width="30" height="46" rx="8" fill="#DCE5F4" stroke="#123F8C" stroke-width="1.5"/><text x="659" y="70">.</text>
+  </g>
+  <text x="720" y="70" font-size="20" fill="#1E293B">8 words → <tspan font-weight="700" fill="#123F8C">about 9 tokens</tspan></text>
+
+  <!-- Row 2 -->
+  <g font-size="20" fill="#1E293B" text-anchor="middle">
+    <rect x="20" y="150" width="70" height="46" rx="8" fill="#DCE5F4" stroke="#123F8C" stroke-width="1.5"/><text x="55" y="180">accr</text>
+    <rect x="96" y="150" width="62" height="46" rx="8" fill="#FEF0C3" stroke="#C99A0E" stroke-width="1.5"/><text x="127" y="180">edit</text>
+    <rect x="164" y="150" width="70" height="46" rx="8" fill="#DCE5F4" stroke="#123F8C" stroke-width="1.5"/><text x="199" y="180">ation</text>
+  </g>
+  <text x="720" y="180" font-size="20" fill="#1E293B">1 word → <tspan font-weight="700" fill="#123F8C">about 3 tokens</tspan></text>
+
+  <!-- Row 3 -->
+  <g font-size="20" fill="#1E293B" text-anchor="middle">
+    <rect x="20" y="260" width="46" height="46" rx="8" fill="#DCE5F4" stroke="#123F8C" stroke-width="1.5"/><text x="43" y="290">Ma</text>
+    <rect x="72" y="260" width="44" height="46" rx="8" fill="#FEF0C3" stroke="#C99A0E" stroke-width="1.5"/><text x="94" y="290">up</text>
+    <rect x="122" y="260" width="44" height="46" rx="8" fill="#DCE5F4" stroke="#123F8C" stroke-width="1.5"/><text x="144" y="290">ay</text>
+    <rect x="172" y="260" width="58" height="46" rx="8" fill="#FEF0C3" stroke="#C99A0E" stroke-width="1.5"/><text x="201" y="290">nga</text>
+    <rect x="236" y="260" width="44" height="46" rx="8" fill="#DCE5F4" stroke="#123F8C" stroke-width="1.5"/><text x="258" y="290">ag</text>
+    <rect x="286" y="260" width="34" height="46" rx="8" fill="#FEF0C3" stroke="#C99A0E" stroke-width="1.5"/><text x="303" y="290">a</text>
+  </g>
+  <text x="720" y="290" font-size="20" fill="#1E293B">3 words → <tspan font-weight="700" fill="#B42318">about 6 tokens</tspan></text>
+
+  <text x="20" y="340" font-size="15" fill="#64748B">Illustrative splits. Each tool cuts text a little differently.</text>
+</svg>

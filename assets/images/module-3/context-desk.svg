@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 370" width="1100" height="370" role="img" aria-labelledby="t d" font-family="Roboto, Inter, 'Segoe UI', sans-serif">
+  <title id="t">The context window is a working desk of fixed size</title>
+  <desc id="d">A desk holds the papers the AI can see at once: your first instructions, an attached file README.md, reply 1, your message 2, and reply 2. A new message arrives from the right. The desk is full, so the oldest paper, your first instructions, slides off the left edge and the AI no longer sees it.</desc>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#146939"/></marker>
+    <marker id="arrR" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#B42318"/></marker>
+    <g id="lines">
+      <rect x="14" y="44" width="92" height="6" rx="3" fill="#CBD5E1"/>
+      <rect x="14" y="60" width="80" height="6" rx="3" fill="#CBD5E1"/>
+      <rect x="14" y="76" width="92" height="6" rx="3" fill="#CBD5E1"/>
+      <rect x="14" y="92" width="64" height="6" rx="3" fill="#CBD5E1"/>
+      <rect x="14" y="108" width="86" height="6" rx="3" fill="#CBD5E1"/>
+    </g>
+  </defs>
+
+  <!-- desk -->
+  <rect x="170" y="70" width="760" height="230" rx="16" fill="#F1F5F9" stroke="#64748B" stroke-width="3"/>
+  <text x="550" y="54" font-size="13" font-weight="700" fill="#64748B" letter-spacing="1" text-anchor="middle">THE DESK = THE CONTEXT WINDOW (WHAT THE AI CAN SEE AT ONCE)</text>
+  <rect x="200" y="300" width="22" height="50" fill="#64748B"/>
+  <rect x="878" y="300" width="22" height="50" fill="#64748B"/>
+
+  <!-- falling paper -->
+  <g transform="translate(4 196) rotate(-28) scale(0.85)" opacity="0.6">
+    <rect width="120" height="140" rx="6" fill="#FFFFFF" stroke="#B42318" stroke-width="2" stroke-dasharray="6 4"/>
+    <text x="14" y="28" font-size="15" font-weight="700" fill="#B42318">First</text>
+    <use href="#lines"/>
+  </g>
+  <line x1="186" y1="214" x2="150" y2="214" stroke="#B42318" stroke-width="3" marker-end="url(#arrR)"/>
+  <text x="20" y="342" font-size="17" font-weight="700" fill="#B42318">Your first instructions</text>
+  <text x="20" y="364" font-size="15" fill="#B42318">fall off the desk</text>
+
+  <!-- papers on desk -->
+  <g font-size="15" font-weight="700" fill="#1E293B">
+    <g transform="translate(190 110)"><rect width="120" height="140" rx="6" fill="#FFFFFF" stroke="#123F8C" stroke-width="2"/><text x="14" y="28">README.md</text><use href="#lines"/></g>
+    <g transform="translate(336 110)"><rect width="120" height="140" rx="6" fill="#FFFFFF" stroke="#123F8C" stroke-width="2"/><text x="14" y="28">Reply 1</text><use href="#lines"/></g>
+    <g transform="translate(482 110)"><rect width="120" height="140" rx="6" fill="#FFFFFF" stroke="#123F8C" stroke-width="2"/><text x="14" y="28">Message 2</text><use href="#lines"/></g>
+    <g transform="translate(628 110)"><rect width="120" height="140" rx="6" fill="#FFFFFF" stroke="#123F8C" stroke-width="2"/><text x="14" y="28">Reply 2</text><use href="#lines"/></g>
+    <g transform="translate(774 110)"><rect width="120" height="140" rx="6" fill="#FFFFFF" stroke="#123F8C" stroke-width="2"/><text x="14" y="28">Message 3</text><use href="#lines"/></g>
+  </g>
+
+  <!-- incoming paper -->
+  <g transform="translate(968 110)">
+    <rect width="120" height="140" rx="6" fill="#F0FDF4" stroke="#146939" stroke-width="2"/>
+    <text x="14" y="28" font-size="15" font-weight="700" fill="#146939">Message 4</text>
+    <use href="#lines"/>
+  </g>
+  <text x="1028" y="282" font-size="15" font-weight="700" fill="#146939" text-anchor="middle">new</text>
+  <path d="M960 180 L 940 180" stroke="#146939" stroke-width="3" marker-end="url(#arr)"/>
+
+  <text x="550" y="342" font-size="17" fill="#1E293B" text-anchor="middle">Long chat → full desk → <tspan font-weight="700">early details are forgotten</tspan></text>
+</svg>

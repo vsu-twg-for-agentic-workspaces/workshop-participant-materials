@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 380" width="1100" height="380" role="img" aria-labelledby="t d" font-family="Roboto, Inter, 'Segoe UI', sans-serif">
+  <title id="t">A chat assistant answers; an agent acts</title>
+  <desc id="d">Both receive the same request: draft a memo on office hours. Left, the chat assistant replies with a memo in the chat, and you copy it, paste it, and save the file yourself. Right, the agent plans by reading README.md and MEMORY.md, acts by writing docs/office-hours-memo.md, checks its work by re-reading the file, and the file is saved in your folder for you to review.</desc>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#64748B"/></marker>
+  </defs>
+
+  <!-- ===== Left: chat assistant ===== -->
+  <rect x="1" y="1" width="528" height="378" rx="14" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
+  <text x="28" y="44" font-size="22" font-weight="700" fill="#1E293B">A chat assistant <tspan fill="#123F8C">answers</tspan></text>
+
+  <rect x="190" y="66" width="314" height="46" rx="16" fill="#123F8C"/>
+  <text x="347" y="96" font-size="17" fill="#FFFFFF" text-anchor="middle">Draft a memo on office hours.</text>
+
+  <rect x="28" y="128" width="400" height="124" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <text x="48" y="158" font-size="17" fill="#1E293B">Here is a memo you can use:</text>
+  <rect x="48" y="176" width="300" height="9" rx="4" fill="#1E293B"/>
+  <rect x="48" y="198" width="340" height="7" rx="3" fill="#CBD5E1"/>
+  <rect x="48" y="214" width="320" height="7" rx="3" fill="#CBD5E1"/>
+  <rect x="48" y="230" width="260" height="7" rx="3" fill="#CBD5E1"/>
+
+  <g font-size="17" font-weight="700" fill="#1E293B" text-anchor="middle">
+    <rect x="28" y="276" width="120" height="44" rx="10" fill="#FFFFFF" stroke="#64748B" stroke-width="2"/>
+    <text x="88" y="304">You copy</text>
+    <rect x="198" y="276" width="120" height="44" rx="10" fill="#FFFFFF" stroke="#64748B" stroke-width="2"/>
+    <text x="258" y="304">You paste</text>
+    <rect x="368" y="276" width="120" height="44" rx="10" fill="#FFFFFF" stroke="#64748B" stroke-width="2"/>
+    <text x="428" y="304">You save</text>
+  </g>
+  <line x1="152" y1="298" x2="192" y2="298" stroke="#64748B" stroke-width="3" marker-end="url(#arr)"/>
+  <line x1="322" y1="298" x2="362" y2="298" stroke="#64748B" stroke-width="3" marker-end="url(#arr)"/>
+  <text x="28" y="356" font-size="16" fill="#64748B">The filing still lands on your desk.</text>
+
+  <!-- ===== Right: agent ===== -->
+  <rect x="571" y="1" width="528" height="378" rx="14" fill="#F0FDF4" stroke="#146939" stroke-width="2"/>
+  <text x="598" y="44" font-size="22" font-weight="700" fill="#1E293B">An agent <tspan fill="#146939">acts</tspan></text>
+
+  <rect x="760" y="66" width="314" height="46" rx="16" fill="#123F8C"/>
+  <text x="917" y="96" font-size="17" fill="#FFFFFF" text-anchor="middle">Draft a memo on office hours.</text>
+
+  <g font-size="17" fill="#1E293B">
+    <rect x="598" y="128" width="476" height="40" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+    <circle cx="620" cy="148" r="13" fill="#146939"/>
+    <text x="620" y="154" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+    <text x="644" y="154"><tspan font-weight="700">Plan:</tspan> read README.md and MEMORY.md</text>
+
+    <rect x="598" y="176" width="476" height="40" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+    <circle cx="620" cy="196" r="13" fill="#146939"/>
+    <text x="620" y="202" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+    <text x="644" y="202"><tspan font-weight="700">Act:</tspan> write docs/office-hours-memo.md</text>
+
+    <rect x="598" y="224" width="476" height="40" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+    <circle cx="620" cy="244" r="13" fill="#146939"/>
+    <text x="620" y="250" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+    <text x="644" y="250"><tspan font-weight="700">Check:</tspan> re-read the file for mistakes</text>
+  </g>
+
+  <!-- saved file -->
+  <path d="M600 282h34l14 14v44h-48z" fill="#FFFFFF" stroke="#146939" stroke-width="2"/>
+  <path d="M634 282v14h14" fill="none" stroke="#146939" stroke-width="2"/>
+  <rect x="607" y="306" width="30" height="5" rx="2" fill="#CBD5E1"/>
+  <rect x="607" y="318" width="34" height="5" rx="2" fill="#CBD5E1"/>
+  <text x="664" y="306" font-size="17" font-weight="700" fill="#1E293B">docs/office-hours-memo.md</text>
+  <rect x="664" y="316" width="76" height="24" rx="12" fill="#146939"/>
+  <text x="702" y="333" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">saved</text>
+  <text x="598" y="366" font-size="16" fill="#64748B">It asks before sensitive steps. You review the file.</text>
+</svg>

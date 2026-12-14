@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 370" width="1100" height="370" role="img" aria-labelledby="t d" font-family="Roboto, Inter, 'Segoe UI', sans-serif">
+  <title id="t">A large language model is a very well-read autocomplete</title>
+  <desc id="d">Left, a phone keyboard: after typing "Please find attached the", it suggests file, document, and report. Right, an LLM does the same, one piece at a time: it picks a likely next piece, adds it, and predicts again, building "Please find attached the signed memo." It predicts likely text; it does not look things up.</desc>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#123F8C"/></marker>
+  </defs>
+
+  <!-- ===== Phone ===== -->
+  <rect x="40" y="6" width="300" height="358" rx="34" fill="#1E293B"/>
+  <rect x="54" y="30" width="272" height="310" rx="18" fill="#F8FAFC"/>
+  <rect x="160" y="16" width="60" height="6" rx="3" fill="#475569"/>
+  <!-- message box -->
+  <rect x="68" y="56" width="244" height="96" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <text x="84" y="90" font-size="19" fill="#1E293B">Please find attached</text>
+  <text x="84" y="120" font-size="19" fill="#1E293B">the <tspan fill="#123F8C">|</tspan></text>
+  <!-- suggestion bar -->
+  <rect x="54" y="180" width="272" height="52" fill="#E2E8F0"/>
+  <g font-size="17" text-anchor="middle">
+    <rect x="62" y="188" width="78" height="36" rx="8" fill="#FDC530"/>
+    <text x="101" y="212" font-weight="700" fill="#1E293B">file</text>
+    <text x="196" y="212" fill="#1E293B">document</text>
+    <text x="284" y="212" fill="#1E293B">report</text>
+  </g>
+  <line x1="146" y1="194" x2="146" y2="218" stroke="#94A3B8" stroke-width="2"/>
+  <line x1="248" y1="194" x2="248" y2="218" stroke="#94A3B8" stroke-width="2"/>
+  <!-- keys -->
+  <g fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5">
+    <rect x="66" y="246" width="40" height="36" rx="6"/><rect x="112" y="246" width="40" height="36" rx="6"/><rect x="158" y="246" width="40" height="36" rx="6"/><rect x="204" y="246" width="40" height="36" rx="6"/><rect x="250" y="246" width="40" height="36" rx="6"/>
+    <rect x="88" y="290" width="204" height="36" rx="6"/>
+  </g>
+  <text x="190" y="355" font-size="15" fill="#CBD5E1" text-anchor="middle">Your phone guesses the next word</text>
+
+  <!-- ===== Arrow ===== -->
+  <line x1="368" y1="185" x2="440" y2="185" stroke="#123F8C" stroke-width="4" marker-end="url(#arr)"/>
+
+  <!-- ===== LLM panel ===== -->
+  <rect x="460" y="6" width="638" height="358" rx="14" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
+  <text x="486" y="46" font-size="22" font-weight="700" fill="#1E293B">An LLM does the same, one piece at a time</text>
+
+  <g font-size="12" font-weight="700" fill="#64748B" letter-spacing="1">
+    <text x="486" y="86">ROUND 1</text>
+    <text x="486" y="166">ROUND 2</text>
+    <text x="486" y="246">ROUND 3</text>
+  </g>
+  <!-- chip rows: fixed chips navy outline; new chip gold -->
+  <g font-size="18" fill="#1E293B">
+    <!-- round 1 -->
+    <rect x="486" y="96" width="232" height="38" rx="8" fill="#FFFFFF" stroke="#123F8C" stroke-width="2"/>
+    <text x="500" y="121">Please find attached the</text>
+    <rect x="728" y="96" width="80" height="38" rx="8" fill="#FDC530"/>
+    <text x="768" y="121" text-anchor="middle" font-weight="700">signed</text>
+    <!-- round 2 -->
+    <rect x="486" y="176" width="232" height="38" rx="8" fill="#FFFFFF" stroke="#123F8C" stroke-width="2"/>
+    <text x="500" y="201">Please find attached the</text>
+    <rect x="728" y="176" width="80" height="38" rx="8" fill="#FFFFFF" stroke="#123F8C" stroke-width="2"/>
+    <text x="768" y="201" text-anchor="middle">signed</text>
+    <rect x="818" y="176" width="74" height="38" rx="8" fill="#FDC530"/>
+    <text x="855" y="201" text-anchor="middle" font-weight="700">memo</text>
+    <!-- round 3 -->
+    <rect x="486" y="256" width="232" height="38" rx="8" fill="#FFFFFF" stroke="#123F8C" stroke-width="2"/>
+    <text x="500" y="281">Please find attached the</text>
+    <rect x="728" y="256" width="80" height="38" rx="8" fill="#FFFFFF" stroke="#123F8C" stroke-width="2"/>
+    <text x="768" y="281" text-anchor="middle">signed</text>
+    <rect x="818" y="256" width="74" height="38" rx="8" fill="#FFFFFF" stroke="#123F8C" stroke-width="2"/>
+    <text x="855" y="281" text-anchor="middle">memo</text>
+    <rect x="902" y="256" width="36" height="38" rx="8" fill="#FDC530"/>
+    <text x="920" y="281" text-anchor="middle" font-weight="700">.</text>
+  </g>
+  <text x="954" y="281" font-size="16" fill="#64748B">done</text>
+
+  <text x="486" y="336" font-size="17" fill="#1E293B"><tspan font-weight="700" fill="#B42318">It predicts likely text.</tspan> It does not look things up.</text>
+</svg>

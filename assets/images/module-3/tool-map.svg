@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 420" width="1100" height="420" role="img" aria-labelledby="t d" font-family="Roboto, Inter, 'Segoe UI', sans-serif">
+  <title id="t">A map of AI tools: what they do and what they cost</title>
+  <desc id="d">A two-by-two map. Columns: free with limits, and paid. Rows: agents that edit your files, and chat in the browser. Agents, free with limits: Antigravity, today's default; GitHub Copilot Free; free Copilot Pro for verified teachers. Agents, paid: Claude Code; Copilot paid plans; OpenAI Codex, check the current plan. Chat, free with limits: Claude, ChatGPT, Gemini, Microsoft Copilot. Chat, paid: Pro or Plus plans for one person who uses AI every day; Team or Business plans for an office with a shared bill and admin controls. Browser chats answer; they do not edit your repository.</desc>
+
+  <!-- column headers -->
+  <g font-size="20" font-weight="700" text-anchor="middle">
+    <rect x="250" y="6" width="414" height="44" rx="10" fill="#146939"/>
+    <text x="457" y="35" fill="#FFFFFF">Free, with limits</text>
+    <rect x="676" y="6" width="414" height="44" rx="10" fill="#123F8C"/>
+    <text x="883" y="35" fill="#FFFFFF">Paid</text>
+  </g>
+  <!-- row headers -->
+  <g font-size="19" font-weight="700" fill="#1E293B">
+    <rect x="10" y="62" width="228" height="170" rx="10" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="2"/>
+    <text x="28" y="132">Agents that</text>
+    <text x="28" y="158">edit your files</text>
+    <rect x="10" y="244" width="228" height="170" rx="10" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="2"/>
+    <text x="28" y="314">Chat in the</text>
+    <text x="28" y="340">browser</text>
+  </g>
+  <text x="28" y="186" font-size="15" fill="#64748B">They open, write, save</text>
+  <text x="28" y="368" font-size="15" fill="#64748B">They answer; you paste</text>
+
+  <!-- cells -->
+  <rect x="250" y="62" width="414" height="170" rx="10" fill="#F0FDF4" stroke="#146939" stroke-width="2"/>
+  <rect x="676" y="62" width="414" height="170" rx="10" fill="#FFFFFF" stroke="#123F8C" stroke-width="2"/>
+  <rect x="250" y="244" width="414" height="170" rx="10" fill="#F0FDF4" stroke="#146939" stroke-width="2"/>
+  <rect x="676" y="244" width="414" height="170" rx="10" fill="#FFFFFF" stroke="#123F8C" stroke-width="2"/>
+
+  <g font-size="19" fill="#1E293B">
+    <!-- agents free -->
+    <rect x="270" y="80" width="140" height="28" rx="14" fill="#FDC530"/>
+    <text x="340" y="100" font-size="15" font-weight="700" text-anchor="middle">today's default</text>
+    <text x="420" y="101" font-weight="700">Antigravity</text>
+    <text x="270" y="144">• GitHub Copilot Free</text>
+    <text x="270" y="178">• Free Copilot Pro for</text>
+    <text x="290" y="202">verified teachers</text>
+    <!-- agents paid -->
+    <text x="696" y="101">• Claude Code</text>
+    <text x="696" y="140">• GitHub Copilot paid plans</text>
+    <text x="696" y="179">• OpenAI Codex <tspan fill="#64748B" font-size="16">(check the plan)</tspan></text>
+    <!-- chat free -->
+    <text x="270" y="283">• Claude</text>
+    <text x="270" y="317">• ChatGPT</text>
+    <text x="270" y="351">• Gemini</text>
+    <text x="270" y="385">• Microsoft Copilot</text>
+    <!-- chat paid -->
+    <text x="696" y="283" font-weight="700">Pro / Plus</text>
+    <text x="696" y="309" font-size="17" fill="#475569">one person, every day</text>
+    <text x="696" y="353" font-weight="700">Team / Business</text>
+    <text x="696" y="379" font-size="17" fill="#475569">an office: shared bill, admin controls</text>
+  </g>
+</svg>
