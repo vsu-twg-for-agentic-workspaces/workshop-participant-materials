@@ -424,7 +424,7 @@ Catch-up shortcut: if someone is behind at 2:55, they skip the third Issue and g
 Sit beside the reviewer named in your Issue. Clone your office's repository. Your Issue tells you your role.
 
 <!--
-3:10–3:25. Before people stand up: "You are the assignee on your own Issue and the reviewer on your seatmate's." Seats follow the clerk's list of reviewer pairs. During the break, each participant (capstone guide, "Before you start"): makes an empty folder in Documents named after the office repository, opens it in Antigravity (Create New Project), asks the agent to clone the office repository into it with GitHub CLI (gh repo clone organization/repository .), checks the approval mode says Default and the Interface Layout is Software Engineering, and opens the office board (organization > Projects > Office tasks). Coaches help anyone who cannot see the organization or whose invitation expired (the focal person or the facilitator co-owner re-sends it).
+3:10–3:25. Before people stand up: "You are the assignee on your own Issue and the reviewer on your seatmate's." Seats follow the clerk's list of reviewer pairs. During the break, each participant (capstone guide, "Before you start"): makes an empty folder in Documents named after the office repository, opens it in Antigravity (Create New Project), asks the agent to clone the office repository into it with GitHub CLI (gh repo clone organization/repository .), checks the approval mode says Request Review and the Interface Layout is Software Engineering, and opens the office board (organization > Projects > Office tasks). Coaches help anyone who cannot see the organization or whose invitation expired (the focal person or the facilitator co-owner re-sends it).
 Pair fallback: say instead "Choose Partner A now: the capstone uses that person's repository", and present the appendix slides after the closing.
 -->
 
@@ -721,7 +721,7 @@ Fallback only. An event announcement template, from Issue to merge, in Partner A
 
 <!--
 Use these slides only for the pair fallback (capstone-pair-fallback.md): when the cohort spans several offices, when the office organization or its invitations were not ready at T−2, or when the office declined. Then skip the office capstone slides and present this appendix from 3:25, and return to "Closing" at 3:50.
-At the 3:10 break, say instead: "Choose Partner A now: the capstone uses that person's repository. Partner A opens it in Antigravity before 3:25." (In Lab 4.2 everyone was both.) During the break, Partner A opens the Lab 1.2 repository in Antigravity and checks the approval mode says Default and the Interface Layout is Software Engineering. Coaches help anyone whose board is not set up yet.
+At the 3:10 break, say instead: "Choose Partner A now: the capstone uses that person's repository. Partner A opens it in Antigravity before 3:25." (In Lab 4.2 everyone was both.) During the break, Partner A opens the Lab 1.2 repository in Antigravity and checks the approval mode says Request Review and the Interface Layout is Software Engineering. Coaches help anyone whose board is not set up yet.
 3:25: hand out the printed pair fallback (7 pages). The rubric and the "How we score" slide are the same as for the office capstone: show that slide, then continue here.
 -->
 

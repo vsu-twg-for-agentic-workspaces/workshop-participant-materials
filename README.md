@@ -16,7 +16,7 @@ Welcome! This is the participants' shelf for the workshop: every handout, worksh
 
 ## 1. Before Day 1: the Pre-Workshop Kit
 
-Start here. The kit walks you through four free tools, about 30 minutes in all: a GitHub account, Antigravity (your AI assistant), Git for Windows, and GitHub Desktop.
+Start here. The kit walks you through four free tools, about 30 minutes in all: a GitHub account, Antigravity (your AI assistant), Git for Windows, and GitHub CLI.
 
 | Read on GitHub | Printable |
 |---|---|

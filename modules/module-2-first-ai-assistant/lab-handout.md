@@ -1,7 +1,7 @@
 # Lab 2.2: First AI assistant chat in your repository
 
 **Workshop:** Capacity Building in Using AI Agents and Workflows in the University  
-**Module:** Module 2 — First AI assistant hands-on · **Time:** Day 1, 2:45–3:15 (30 minutes) · **You need:** your laptop with Antigravity, Git for Windows and GitHub Desktop installed (Pre-Workshop Kit), and your partner
+**Module:** Module 2 — First AI assistant hands-on · **Time:** Day 1, 2:45–3:15 (30 minutes) · **You need:** your laptop with Antigravity, Git for Windows and GitHub CLI installed (Pre-Workshop Kit), and your partner
 
 An **AI assistant** is like a capable office aide: you ask in plain words, and it explains, drafts, or revises. **Antigravity** is an editor with an assistant built in. This assistant is also an **agent**: it can read and change the files in your repository, like an aide who not only advises you but also edits the document and files it, asking your approval along the way.
 
@@ -14,33 +14,37 @@ By the end of this lab you will have your Lab 1.2 repository **on your laptop an
 ## Before you start
 
 - [ ] You finished Lab 1.2: you have your own **private** repository on github.com with a `README.md` and a `docs/` folder.
-- [ ] You finished the Pre-Workshop Kit: **Antigravity**, **Git for Windows** and **GitHub Desktop** are installed, and you are signed in to Antigravity and GitHub Desktop. If you installed Git while Antigravity was open, close Antigravity and open it again.
+- [ ] You finished the Pre-Workshop Kit: **Antigravity**, **Git for Windows** and **GitHub CLI** are installed, you are signed in to Antigravity, and `gh auth status` says you are logged in to GitHub. If you installed Git or GitHub CLI while Antigravity was open, close Antigravity and open it again.
 - [ ] You know your partner for today.
 - [ ] Antigravity's **Interface Layout** is **Software Engineering** (**Settings** → **General**). The simpler **Knowledge Work** layout hides the **Review** and **Commit** buttons.
-- [ ] Antigravity's **approval mode** (the lock icon next to the message box) says **Default**, not **Turbo**. Turbo lets the agent take every step, such as running commands on your laptop, without asking you. Click it and choose **Default**.
+- [ ] Antigravity's **approval mode** (the **Local Permissions** menu, with a lock icon, under the message box) says **Request Review**, not **Turbo**. Turbo lets the agent take every step, such as running commands on your laptop, without asking you. Click it and choose **Request Review**.
 
-![The approval-mode list under the message box, with Default and Turbo](../../assets/images/lab-3-2/03-approval-mode-picker.png)
+![The Local Permissions menu under the message box, with Request Review selected alongside Auto and Turbo](../../assets/images/module-2/local-permissions-picker.png)
 
 > [!CAUTION]
 > **Use sample information only.** Use the sample details in this handout. Never type student names, ID numbers, grades, home addresses, or other personal data into a prompt. This is a requirement under the Data Privacy Act of 2012 (RA 10173).
 
 ## Part A: Put your repository on your laptop (8 minutes)
 
-Your repository lives on github.com. Antigravity works on files that are on your laptop, and it cannot copy a repository by itself. To **clone** is to make a copy on your laptop that stays linked to the online one, like downloading a shared folder that remembers where it came from. **GitHub Desktop** does this for you.
+Your repository lives on github.com. Antigravity works on files that are on your laptop. To **clone** is to make a copy on your laptop that stays linked to the online one, like downloading a shared folder that remembers where it came from. You ask the agent to do it: it uses **GitHub CLI**, which you signed in to in the Pre-Workshop Kit.
 
-1. On github.com, open your repository. Click the green **Code** button, then **Open with GitHub Desktop**. When your browser asks **Open GitHub Desktop?**, click **Open**.
+1. On github.com, open your repository and note its full name at the top left: your **username**, a slash, and the **repository name**, for example `juandelacruz-vsu/dept-office-records`.
+2. Open **File Explorer** → **Documents**. Make a **new, empty folder** with the same name as your repository, for example `dept-office-records`.
+3. Open **Antigravity**. In the left panel, click the **Create New Project** button (the folder icon with a plus, beside **Projects**). A window titled **Open workspace** opens. Pick the empty folder from step 2, then click **Select Folder**. Antigravity asks for a **Project name**: keep the suggested name and click **Create**.
+4. In the agent panel, type the request below with **your** username and repository name, and send it:
 
-   ![The Code menu on github.com with Open with GitHub Desktop marked](../../assets/images/lab-2-2/00-code-open-with-github-desktop.png)
-2. The **Clone a repository** window already holds your repository's address and suggests a folder inside **Documents**. Keep the suggestion (or click **Choose…** to pick another folder you can find again), then click **Clone**.
+   `Clone my GitHub repository juandelacruz-vsu/dept-office-records into this folder with GitHub CLI. Put the files directly in this folder, not in a new subfolder. Then list the files.`
 
-   ![The Clone a repository window with the repository address, the local path, and the Clone button](../../assets/images/lab-2-2/01-clone-dialog.png)
+5. Before it runs a command, Antigravity shows it and asks you. Check that it looks like the line below (with your names), then allow it. A **dot** at the end means "into this folder".
 
-3. When the bar finishes, GitHub Desktop says **No local changes**. Click **Show in Explorer** to see the folder. Your files are there.
+   ```text
+   gh repo clone juandelacruz-vsu/dept-office-records .
+   ```
 
-   ![GitHub Desktop after the clone, with the Show in Explorer button](../../assets/images/lab-2-2/02-clone-done.png)
+6. The agent lists your files: `README.md`, `MEMORY.md` and your `docs/` folder. Check that your repository's name shows above the message box, next to **master**. If **master** does not show, close Antigravity completely and open it again. You are ready to type your first request.
 
-4. Open **Antigravity**. In the left panel, click the **Create New Project** button (the folder icon with a plus, beside **Projects**). A window titled **Open workspace** opens. Pick the folder named after your repository, then click **Select Folder**.
-5. Antigravity asks for a **Project name**. Keep the suggested name and click **Create**. Check that your repository's name shows above the message box, next to **master**. You are ready to type your first request.
+> [!TIP]
+> **The agent cannot run the command?** Run it yourself. In **File Explorer**, open your empty folder, click the address bar at the top, type `powershell` and press **Enter**. PowerShell opens inside that folder. Type the `gh repo clone` line from step 5 and press **Enter**, then go back to Antigravity.
 
 ## Part B: Ask three kinds of questions (10 minutes)
 
@@ -60,7 +64,7 @@ Type each request in the agent panel and send it. Press **Shift+Enter** for a ne
 
 3. **Revise a file.** Type: `Revise README.md so its first paragraph says in one sentence what this repository is for and who should use it. Keep the rest of the file the same.`
 
-In **Default** mode the agent may read your repository and edit the file without asking. If Antigravity asks you to allow a step, read what it will do, then allow that one step only. Do not switch to **Turbo**.
+In **Request Review** mode the agent may read your repository and edit the file without asking. If Antigravity asks you to allow a step, read what it will do, then allow that one step only. Do not switch to **Turbo**.
 
 > [!WARNING]
 > **Check the facts in every answer.** Assistants fill gaps with confident guesses (a name, a room, a date). Check each answer against your own file, and review it with the 5-point checklist: ✅ Facts · ✅ Sources · ✅ Tone · ✅ Privacy · ✅ Ownership.
@@ -69,7 +73,7 @@ Talk with your partner (2 minutes): which answer was most useful? Did either of 
 
 ## Part C: Save your result (7 minutes)
 
-1. When the agent says it is done, click the **Review** button under its reply. Read the change in `README.md`. Is the new first sentence true? Delete or fix anything you did not ask for, and press **Ctrl+S**.
+1. When the agent says it is done, click the **Review** button under its reply. Read the change in `README.md`. Is the new first sentence true? In this version of Antigravity the file view is read-only (you cannot type in it). If something is wrong, or the agent changed something you did not ask for, ask the agent to fix it in the same conversation, for example: `In README.md, undo every change except the new first paragraph.` Then click **Review** again to check: red lines were removed, green lines were added.
 2. In the **Review** panel, click the blue **Commit** button. Keep **Include unstaged changes** ticked, type `Revise README opening line with AI assistant` in the message box, and click **Commit**. A message says **Commit succeeded**.
 3. The blue button now reads **Push**. Click it to send your commit to GitHub. The first time, a window may ask you to sign in to GitHub: choose **Sign in with your browser**, approve in the browser, then click **Push** again.
 4. Open your repository on github.com, click **Commits**, and check that your message is at the top.
@@ -90,13 +94,16 @@ Show your partner or the coach when every box is ticked:
 ## If you get stuck
 
 - **Raise your hand** when you have a question or are stuck; a coach will come to you. When you finish a part, help your neighbor or try the Stretch task.
-- **Partner first:** ask your partner, then the floating coach: Graeme Xyber N. Pastoril walks the room and comes to raised hands.
+- **Partner first:** ask your partner, then the floating coach, who walks the room and comes to raised hands.
 - **Catch-up shortcut:** if you are behind at 3:05, skip question 2, do the sorting cards at the break, and go straight to Part C.
 
 | What you see | What to do |
 |---|---|
-| Your browser does not open GitHub Desktop | Open GitHub Desktop yourself. Click **File** → **Clone repository**, pick your repository from the list, and continue from step 2. |
-| Antigravity opens an empty or wrong folder | Click **Create New Project** again and pick the folder named after your repository. Open it in **Show in Explorer** first if you are not sure which one it is. |
+| The clone fails with **not logged in** or **authentication** | GitHub CLI is not signed in. Open PowerShell, type `gh auth login`, and follow Step 4 of the Pre-Workshop Kit. Then ask the agent again. |
+| The clone fails with **Could not resolve to a Repository** | The username or repository name is misspelled. Copy the full name from the top of your repository on github.com and ask again. |
+| The clone says the folder **already exists and is not an empty directory** | Ask the agent to clone again **without** the dot at the end. Your files then land in a folder inside this one: click **Create New Project** and pick that inner folder. |
+| The files are inside a **second folder** with the same name | The agent cloned into a subfolder. Click **Create New Project** and pick that inner folder. |
+| Antigravity opens an empty or wrong folder | Click **Create New Project** again and pick the folder named after your repository, in **Documents**. The right folder holds `README.md` and `MEMORY.md`. |
 | **Set Project Name** says the name already exists | Add your initials to the name, for example `dept-office-records-jp`, then click **Create**. |
 | A message that you reached a usage or rate limit | Stop sending. Let your partner run the next request and read their screen. Tell the coach. |
 | The agent changed or moved a file you did not ask for | Ask the agent: "Undo your change to that file." |

@@ -99,7 +99,7 @@ Show your partner or the coach when every box is ticked:
 ## If you get stuck
 
 - **Raise your hand** when you have a question or are stuck; a coach will come to you. When you finish a part, help your neighbor or try the Stretch task.
-- **Partner first:** ask your partner, then the floating coach: Graeme Xyber N. Pastoril walks the room and comes to raised hands.
+- **Partner first:** ask your partner, then the floating coach, who walks the room and comes to raised hands.
 - **Catch-up shortcut:** if you are behind at 2:55, skip the third Issue and go straight to Part C.
 
 | What you see | What to do |

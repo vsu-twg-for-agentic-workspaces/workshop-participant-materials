@@ -158,7 +158,7 @@ Show your screen to your seat buddy or the coach when every box is ticked:
 
 - **Raise your hand** when you have a question or are stuck; a coach will come to you. When you finish a part, help your neighbor or try the Stretch task.
 - **Seat buddy:** ask the person next to you first; you are a team for this lab.
-- **Floating coach:** Graeme Xyber N. Pastoril walks the room and comes to raised hands.
+- **Floating coach:** a facilitator walks the room as the floating coach and comes to raised hands.
 - **Catch-up shortcut:** if you are behind after 45 minutes, do Part A, then Part B (the `data/` folder and its file), then Part D (the README) without the guide link. Finish Part C during the M1.3 buffer, then add the link to your README.
 
 | What you see | What to do |

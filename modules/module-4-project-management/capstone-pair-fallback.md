@@ -1,7 +1,7 @@
 # Mini-capstone guide, appendix: Pair capstone (fallback)
 
 **Workshop:** Capacity Building in Using AI Agents and Workflows in the University  
-**Module:** Module 4 — Mini-capstone · **Time:** Day 2, 3:25–3:50 (25 minutes) plus a 2-minute show-and-tell · **You need:** your laptop with Antigravity and GitHub Desktop, and your partner
+**Module:** Module 4 — Mini-capstone · **Time:** Day 2, 3:25–3:50 (25 minutes) plus a 2-minute show-and-tell · **You need:** your laptop with Antigravity and GitHub CLI, and your partner
 
 > [!NOTE]
 > **Use this appendix only when your coach says so.** The usual capstone runs in your office's own GitHub organization ([capstone guide](capstone-guide.md)). Coaches switch to this pair version when the cohort comes from several offices, when the office organization or its invitations were not ready two days before the workshop, or when the office prefers not to use an organization. The scoring rubric is the same.
@@ -32,12 +32,12 @@ You work in **one repository**: Partner A's. Partner A creates and drafts; Partn
 
 - [ ] Partner B is already a **collaborator** on Partner A's repository and accepted the invitation (Lab 4.2).
 - [ ] Partner A has the repository **on the laptop and open in Antigravity** (Labs 2.2 and 3.2).
-- [ ] Antigravity's **approval mode** says **Default**, not **Turbo**.
+- [ ] Antigravity's **approval mode** says **Request Review**, not **Turbo**.
 - [ ] Antigravity's **Interface Layout** is **Software Engineering** (**Settings** → **General**). The simpler **Knowledge Work** layout hides the **Review** and **Commit** buttons.
 - [ ] Partner A has the **project board** `Office tasks` from Module 4, linked to the repository and shared with Partner B. If not, Partner A creates it now with the steps below (about 2 minutes).
 
 > [!NOTE]
-> **Using a different AI assistant?** If you already use another capable assistant (for example Claude, ChatGPT or Copilot), you may use it instead of Antigravity. Use the same C-R-I-S-P prompt and the same 5-point review. Save both files in the `docs` folder of your repository while your branch is open in GitHub Desktop. Then commit in **GitHub Desktop**: type the message in the **Summary** box, click **Commit to** your branch, then **Push origin**. Tell the coach which assistant you use.
+> **Using a different AI assistant?** If you already use another capable assistant (for example Claude, ChatGPT or Copilot), you may use it instead of Antigravity. Use the same C-R-I-S-P prompt and the same 5-point review. Switch to your branch first (Step 2), then save both files in the `docs` folder of your repository. To commit, ask Antigravity: `Commit both files on my branch with the message "<your message>" and push it.` Check that the command names your branch, not `master`, before you allow it. Tell the coach which assistant you use.
 
 ## Set up the board (Module 4, with the coach)
 
@@ -73,26 +73,24 @@ A project board is like a whiteboard with three columns of sticky notes: **Todo*
 
 ## Step 2: Create the branch (2 minutes) — Partner A
 
-1. Open the Issue. On the right, under **Development**, click **Create a branch** (1). Keep the suggested name and the source **master** (2). Under **What's next?**, choose **Open branch with GitHub Desktop** (3), and click **Create branch** (4).
+1. Open the Issue. On the right, under **Development**, click **Create a branch** (1). Keep the suggested name and the source **master** (2). Under **What's next?**, keep **Checkout locally** (3). Click the copy icon beside the **Branch name** to copy it, then click **Create branch** (4).
 
-   ![Creating the branch from the Issue: 1 Create a branch, 2 source master, 3 Open branch with GitHub Desktop, 4 Create branch](../../assets/images/capstone/08-create-branch.png)
+   ![Creating the branch from the Issue: 1 Create a branch, 2 source master, 3 Checkout locally, 4 Create branch](../../assets/images/capstone/08-create-branch.png)
 
-2. Your browser asks to open **GitHub Desktop**: click **Open**. GitHub Desktop opens your repository and switches to the new branch by itself. A branch is a safe copy: working on it means your changes will not touch the official copy, called **master**. Check that **Current branch** shows your branch's name instead of **master**:
+2. A branch is a safe copy: working on it means your changes will not touch the official copy, called **master**. In **Antigravity**, ask the agent to switch to it. Paste your branch's name where it says `<branch name>`:
 
-   ![GitHub Desktop showing the Issue branch as the current branch](../../assets/images/capstone/03-github-desktop-on-issue-branch.png)
+   `Switch this repository to the branch <branch name> from GitHub. Fetch it first. Do not change any files.`
 
-   If nothing opens, switch by hand in GitHub Desktop: click **Fetch origin** (1), then **Current branch** (2), and under **Other branches** click your branch (3). It shows as `origin/` followed by the Issue number and title.
-
-   ![GitHub Desktop with the branch list open: 1 Fetch origin, 2 Current branch, 3 the Issue branch under Other branches](../../assets/images/capstone/02-github-desktop-choose-branch.png)
+   Antigravity shows each command before it runs it. Check them, then allow them: first `git fetch origin` (get the new branch from GitHub), then `git switch` or `git checkout` followed by your branch's name.
 
 3. On the board, drag the card to **In Progress**.
 
 > [!NOTE]
-> Partner B does not need the branch on their laptop: they review on github.com. To open a branch in GitHub Desktop later, go to the repository's **Code** tab, choose the branch in the branch menu, then click the green **Code** button → **Open with GitHub Desktop**.
+> Partner B does not need the branch on their laptop: they review on github.com. To work on a branch later, ask the agent the same way: "Switch this repository to the branch `<branch name>` from GitHub. Fetch it first."
 
 ## Step 3: Prompt the assistant (7 minutes) — Partner A, with Partner B reading along
 
-1. In **Antigravity**, look at the branch name next to your project name, above the message box. It must show your branch's name, the same one as **Current branch** in GitHub Desktop. If it still says `master`, stop and raise your hand.
+1. In **Antigravity**, look at the branch name next to your project name, above the message box. It must show your branch's name, the one you copied in Step 2. If it still says `master`, stop and raise your hand.
 2. Start a **new conversation** (one conversation per task keeps the assistant focused).
 3. Write your prompt in the **C-R-I-S-P** parts: **C**ontext, **R**ole, **I**nstruction, **S**pecifics, **P**arameters. Type it as separate lines, using **Shift+Enter** for a new line. Use this sample, and change the wording to fit your office:
 
@@ -117,7 +115,7 @@ An AI draft is like a first draft from a new staff member: useful, but you sign 
 - ✅ **Privacy** — Does it expose or request sensitive data?
 - ✅ **Ownership** — Have I read and edited it as *my* work?
 
-Partner A fixes at least **one thing** by editing the file or by asking the assistant. Press **Ctrl+S** after editing.
+Partner A fixes at least **one thing** by asking the assistant, because the file view is read-only (you cannot type in it). Name the fix in the same conversation, for example: `In docs/event-announcement-guide.md, replace the sample venue with [PLACEHOLDER].` Then click **Review** again to check: red lines were removed, green lines were added.
 
 ## Step 5: Commit and open the Pull Request (5 minutes) — Partner A
 
@@ -169,12 +167,12 @@ Show the coach when every box is ticked:
 
 | What you see | What to do |
 |---|---|
-| **Current branch** in GitHub Desktop does not list your new branch | Click **Fetch origin** again and wait until it says **Last fetched just now**, then open **Current branch** again. |
-| GitHub Desktop or Antigravity still says `master`, or Antigravity shows an old project with **Missing Folder** | Stop and raise your hand. The coach opens the right folder with you. |
+| The agent says your branch **does not exist** (for example `invalid reference`) | Check that you clicked **Create branch** on the Issue and copied the whole name. Ask the agent again: it must run `git fetch origin` before it switches. |
+| Antigravity still says `master`, or it shows an old project with **Missing Folder** | Stop and raise your hand. The coach opens the right folder with you. |
 | There is no **Review** button under the agent's reply | Antigravity is in the simplified layout. Click **Settings** (bottom left) → **General** → **Interface Layout** → **Software Engineering**, then close Settings. The **Review** button appears. |
 | Partner B cannot open the board | Partner A checks **⋯** → **Settings** → **Manage access** on the board. Meanwhile, Partner B follows the board on Partner A's screen. |
 | The agent changed files you did not ask for | Ask: "Undo your change to the other files and keep only the two new ones." |
-| **Commit** says it will commit to `master` | Stop. Switch to your branch in GitHub Desktop first, then commit. |
+| **Commit** says it will commit to `master` | Stop. Ask the agent to switch to your branch first (Step 2), then commit. Your draft comes with you. |
 | **Push** asks you to sign in | Choose **Sign in with your browser**, approve, then click **Push** again. |
 | There is no **Compare & pull request** bar | Click **New pull request**, choose your branch next to **compare**, and click **Create pull request**. |
 | **Approve** is greyed out | Only Partner B can approve Partner A's Pull Request. |

@@ -1,7 +1,7 @@
 # Lab 3.2: Prompt makeover with Antigravity
 
 **Workshop:** Capacity Building in Using AI Agents and Workflows in the University  
-**Module:** Module 3 — AI Agents & Token Management · **Time:** Day 2, 10:30–11:15 (45 minutes), then Part D in M3.3, 11:15–11:50 · **You need:** Antigravity, your partner, and the printed Prompt Cheat Sheet and Token-Budget Worksheet
+**Module:** Module 3 — AI Agents & Token Management · **Time:** Day 2, 10:30–11:15 (45 minutes), then Part D after M3.3, 11:35–11:50 · **You need:** Antigravity, your partner, and the printed Prompt Cheat Sheet and Token-Budget Worksheet
 
 A **prompt** is the request you type to an AI assistant, like the work request slip you hand to a new staff member. A vague slip gets vague work back. In this lab you take five vague slips, rewrite them with **C-R-I-S-P**, and hand one to an **agent**: an assistant that does the work itself, like a staff member who drafts the memo and files it, asking your approval along the way.
 
@@ -9,14 +9,14 @@ You use **Antigravity**, Google's free AI agent app, signed in with the Google a
 
 ## Objective
 
-By the end of this lab you will have rewritten **5 weak prompts** with C-R-I-S-P, compared a weak answer with an agent's work with your partner, reviewed and fixed the file the agent saved in your repository, saved your 5 prompts in your repository as `docs/my-prompts.md` with a clear commit, and completed the Token-Budget Worksheet.
+By the end of this lab you will have rewritten **5 weak prompts** with C-R-I-S-P, compared a weak answer with an agent's work with your partner, reviewed the file the agent saved in your repository and had the agent fix it, saved your Task 1 and Task 3 prompts in your repository as `docs/my-prompts.md` with a clear commit, and completed the Token-Budget Worksheet.
 
 ## Before you start
 
 - [ ] You finished Lab 2.2: Antigravity is open, you are signed in, and your repository is open as a **project**. Its name shows above the message box, next to **master**.
 - [ ] You know your partner for today.
 - [ ] You have the printed **Prompt Cheat Sheet** and **Token-Budget Worksheet**.
-- [ ] Antigravity's **approval mode** (the lock icon next to the message box) still says **Default**, not **Turbo**, as you set it in Lab 2.2. Turbo lets the agent act without asking you.
+- [ ] Antigravity's **approval mode** (the **Local Permissions** menu, with a lock icon, under the message box) still says **Request Review**, not **Turbo**, as you set it in Lab 2.2. Turbo lets the agent act without asking you.
 - [ ] Antigravity's **Interface Layout** is still **Software Engineering** (**Settings** → **General**), as you set it in Lab 2.2. The simpler **Knowledge Work** layout hides the **Review** and **Commit** buttons.
 - [ ] The **Commit** button works for you. It needs **Git for Windows** (Pre-Workshop Kit); you used it in Lab 2.2, Part C. If it is missing, see the table at the end.
 
@@ -145,7 +145,7 @@ Every message you send uses part of your Antigravity usage limit, like load on a
 
 1. **Weak prompt (chat only).** In Antigravity, click **New Conversation** (top of the left panel) to start a new one; a new one for each task keeps old messages from mixing into the answer. Check that your repository's name still shows above the message box. Keep the default model. Type the weak prompt and add this line, so the agent only answers: `Answer in the chat only. Do not create or change any files.` Send it.
 2. **Rewrite (agent).** Start another new conversation. Type your rewrite with its **Save as** line, pressing **Shift+Enter** for each new line if **Enter** sends the message. Send it.
-3. **Watch what the agent does.** In **Default** mode the agent may read your repository and write the file without asking. If Antigravity asks you to allow a step, read what it will do, then allow that one step only. Do not switch to **Turbo**.
+3. **Watch what the agent does.** In **Request Review** mode the agent may read your repository and write the file without asking. If Antigravity asks you to allow a step, read what it will do, then allow that one step only. Do not switch to **Turbo**.
 4. When the agent says it is done, click the **Review** button under its reply to see the new file, or click the **+** at the top of the right panel, choose **Open File**, and pick the file. Read it. Check every line: placeholders such as `[Name]`, and anything you did not give it.
 5. Put your screens side by side and fill in one row of the table. Then do **Task 3** with roles swapped, so each partner gets one agent-made file. If time allows, do **Task 2**; Tasks 4 and 5 stay on paper.
 
@@ -166,8 +166,8 @@ Every message you send uses part of your Antigravity usage limit, like load on a
 
 ## Part C: Fix the agent's file and save your prompts (10 minutes)
 
-1. Open the agent's file in **docs** (for example `travel-memo.md`). Replace each placeholder such as `[Name]` with a sample role, delete anything you did not ask for, and press **Ctrl+S**.
-2. Antigravity's file viewer cannot create a new file, so ask the agent to save your prompts. In the same conversation, type: `Create a new file docs/my-prompts.md. Save the five prompts below in it exactly as I wrote them.` Then paste your five rewrites under that line, one block per task, in this layout (the sample shows Task 1):
+1. **Fix the agent's file.** In this version of Antigravity the file view is read-only (you cannot type in it), so ask the agent to make the change. Go back to the conversation where the agent made your file and name each fix: the placeholders such as `[Name]` or `[Date]` with the sample value to put in (a sample role, never a real name), and anything you did not ask for. For example: `In docs/travel-memo.md, replace [Date] with November 2, 2026 and delete the Travel Summary section I did not ask for.` The agent replies after a few seconds and lists what it changed. Click **Review** under its reply to check the change: red lines were removed, green lines were added.
+2. **Save your prompts.** Ask the agent to save your Task 1 and Task 3 rewrites in a new file. In the same conversation, type: `Create a new file docs/my-prompts.md. Save the two prompts below in it exactly as I wrote them.` Then type or paste your two rewrites under that line, one block per task, in this layout (the sample shows Task 1). If you also ran Task 2, write "three prompts" and add it. Tasks 4 and 5 stay on your handout.
 
    ```markdown
    # My C-R-I-S-P prompts
@@ -181,14 +181,14 @@ Every message you send uses part of your Antigravity usage limit, like load on a
 
    ![The Commit window with a message typed in](../../assets/images/lab-3-2/04-commit-dialog.png)
 
-4. The blue button now reads **Push**. Click it to send your commit to GitHub. If it asks you to sign in, do what you did in Lab 2.2, then click **Push** again.
+4. The blue button now reads **Push**. Click it to send your commit to GitHub. **Push succeeded** means your commit is on GitHub. If it asks you to sign in, do what you did in Lab 2.2, then click **Push** again.
 
    Open your repository on github.com and check that both files are in `docs/`.
 
 
-## Part D: Token budget (in M3.3, 11:15–11:50)
+## Part D: Token budget (11:35–11:50)
 
-After the facilitator's short talk on models and usage limits, you plan a month of AI use on paper with the printed **Token-Budget Worksheet** (no Antigravity needed). **On your own (about 10 minutes),** fill in the table for the 6 tasks, using the figures printed on the worksheet. The worksheet's **effort levels** (Low / Medium / High) are the same setting Antigravity shows in the model picker inside the message box; you do not need to change it today. **With your partner (about 5 minutes),** compare totals and answer the four questions. Then the facilitator goes over the answers; correct your worksheet and keep it.
+After the facilitator's talk on models and usage limits (M3.3, 11:15–11:35), you plan a month of AI use on paper with the printed **Token-Budget Worksheet** (no Antigravity needed). **On your own (10 minutes, 11:35–11:45),** fill in the table for the 6 tasks, using the figures printed on the worksheet. The worksheet's **effort levels** (Low / Medium / High) are the same setting Antigravity shows in the model picker inside the message box; you do not need to change it today. **With your partner (about 5 minutes, 11:45–11:50),** compare totals and answer the four questions while the facilitator goes over the answers; correct your worksheet and keep it.
 
 ## Checkpoint ✅
 
@@ -196,7 +196,7 @@ Show your partner or the coach when every box is ticked:
 
 - [ ] **5 rewritten prompts**, one line for each C-R-I-S-P letter, on this handout
 - [ ] A **comparison table** with at least two rows filled in with your partner
-- [ ] An **agent-made file** in `docs/` that you reviewed and fixed
+- [ ] An **agent-made file** in `docs/` that you reviewed and fixed (by asking the agent)
 - [ ] `docs/my-prompts.md` and the agent's file in your repository on github.com with a clear commit message (click **Commits** to see it)
 - [ ] A **completed Token-Budget Worksheet**
 
@@ -204,7 +204,7 @@ Show your partner or the coach when every box is ticked:
 
 - **Raise your hand** when you have a question or are stuck; a coach will come to you. When you finish a part, help your neighbor or try the Stretch task.
 - **Partner first:** ask your partner; you share the runs in this lab.
-- **Floating coach:** Graeme Xyber N. Pastoril walks the room and comes to raised hands.
+- **Floating coach:** a facilitator walks the room as the floating coach and comes to raised hands.
 - **Catch-up shortcut:** if you are behind at 11:00, rewrite Tasks 1 and 3 only, run Task 1 with your partner, fix the agent's file, and save those prompts. Rewrite the other tasks on paper during the 11:50–12:00 open Q&A or at home.
 
 | What you see | What to do |

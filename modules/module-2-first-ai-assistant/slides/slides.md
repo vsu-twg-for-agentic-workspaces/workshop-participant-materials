@@ -187,7 +187,7 @@ Your handout has every step. These slides are the map.
 - Choose **Request Review** now
 
 <!--
-2:35–2:40. Updated for Antigravity v2.39.0+, where the former Default and Request Review presets were combined into Request Review (the default). The screenshot shows Request Review ticked, which is the state participants should see. Auto may not appear on Google Workspace accounts; only Request Review matters today. Check that everyone has Request Review selected before they type their first request. Read the pop-up if the agent asks to allow a step: allow one step only. (Note: Lab 2.2 handout still refers to this preset as Default until the repo-wide sync.)
+2:35–2:40. Updated for Antigravity v2.39.0+, where the former Default and Request Review presets were combined into Request Review (the default). The screenshot shows Request Review ticked, which is the state participants should see. Auto may not appear on Google Workspace accounts; only Request Review matters today. Check that everyone has Request Review selected before they type their first request. Read the pop-up if the agent asks to allow a step: allow one step only.
 -->
 
 ---
