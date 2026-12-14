@@ -1,7 +1,7 @@
 # Lab 4.2: Create Issues, link a branch, and open a Pull Request
 
 **Workshop:** Capacity Building in Using AI Agents and Workflows in the University  
-**Module:** Module 4 — Project management · **Time:** Day 2, 2:50–3:10 (20 minutes) · **You need:** your laptop, your Lab 1.2 repository on github.com, and your partner
+**Module:** Module 4 — Project management · **Time:** Day 2, 1:00–1:20 (20 minutes) · **You need:** your laptop, your Lab 1.2 repository on github.com, and your partner
 
 Office work often needs a second pair of eyes. GitHub has tools for this, and each one has an office counterpart:
 
@@ -22,7 +22,7 @@ By the end of this lab you will have created **3 Issues** with a label and an as
 
 - [ ] You finished Lab 1.2: you have your own **private** repository on github.com.
 - [ ] You know your partner for today. In this lab you are **Partner A** in your own repository and **Partner B** in your partner's repository, one after the other. Your coach tells you who starts.
-- [ ] Your partner is already a **collaborator** on your repository. A repository is private, so only people you invite can open it. Your coach gives you time for this at the start of Module 4 (2:00), or you can do it earlier: open your repository, click **Settings** → **Collaborators** → **Add people**, type your partner's GitHub username, and click **Add**. GitHub sends your partner an invitation.
+- [ ] Your partner is already a **collaborator** on your repository. A repository is private, so only people you invite can open it. Your coach gives you time for this at the start of Module 4 (11:30), or you can do it earlier: open your repository, click **Settings** → **Collaborators** → **Add people**, type your partner's GitHub username, and click **Add**. GitHub sends your partner an invitation.
 
 > [!NOTE]
 > **GitHub may show a Confirm access screen** when you open **Collaborators** or click **Add people**. It is a safety check, like showing your ID before changing who may enter the office. Approve it with the method on the screen (a passkey, your password, or a code). If you sign in to GitHub with **Google**, you may not have a GitHub password; the screen can then ask for another method and the steps may not work smoothly. Raise your hand, and the coach will add your partner for you.
@@ -100,7 +100,7 @@ Show your partner or the coach when every box is ticked:
 
 - **Raise your hand** when you have a question or are stuck; a coach will come to you. When you finish a part, help your neighbor or try the Stretch task.
 - **Partner first:** ask your partner, then the floating coach, who walks the room and comes to raised hands.
-- **Catch-up shortcut:** if you are behind at 2:55, skip the third Issue and go straight to Part C.
+- **Catch-up shortcut:** if you are behind at 1:05, skip the third Issue and go straight to Part C.
 
 | What you see | What to do |
 |---|---|

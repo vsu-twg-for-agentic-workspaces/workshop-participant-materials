@@ -15,10 +15,10 @@ An **Issue** is a request slip, like a job order on a clipboard with room for di
 | **Assignee** | The person who does it |
 | **Reviewer** | The person who checks it and files it (merges it) |
 | **Deliverable files and folder** | `meetings/2027-01-20-faculty-meeting/notice-of-meeting.md` |
-| **Due date** | The end of the capstone: Day 2, 3:50 PM |
+| **Due date** | The end of the capstone: Day 2, 2:35 PM |
 | **Done criteria** | What the reviewer checks before filing it |
 
-During the capstone (Day 2, 3:25–3:50), each participant opens their Issue, drafts the record with an AI assistant, checks it, and sends it to the reviewer. You watch the list and answer questions.
+During the capstone (Day 2, 1:35–2:35 PM), each participant opens their Issue, drafts the record with an AI assistant, checks it, and sends it to the reviewer. You watch the list and answer questions.
 
 > [!CAUTION]
 > **Data rule.** The repository is private, but **every member of the office can open every file**, and Git keeps old versions even after deletion. So an Issue never asks for home addresses, personal phone numbers, birthdates, civil status, photos of people without their consent, signatures, ID numbers, student records or grades (Data Privacy Act of 2012, RA 10173). **Ask for a CV, never a Personal Data Sheet (PDS).** Tick the form's **Data privacy** box to confirm this on every Issue. See the [data privacy one-pager](../../templates/data-privacy-one-pager.md).
@@ -76,7 +76,7 @@ Copy these and change the details in brackets to your office's real meetings and
 | **Assignee** | `@[assignee-username]` |
 | **Reviewer** | `@[seatmate-username]` |
 | **Deliverable files and folder** | Folder: `meetings/[2027-01-20]-faculty-meeting/` · File: `notice-of-meeting.md` (start from `templates/notice-of-meeting.md`, FM-VSU-05) |
-| **Due date** | [Workshop Day 2 date], 3:50 PM |
+| **Due date** | [Workshop Day 2 date], 2:35 PM |
 | **Done criteria** | Follows the FM-VSU-05 layout with every field filled in · The agenda lists [approval of the previous minutes, the semester calendar, other matters] · Real names, date, time and venue typed in after the 5-point review |
 | **Notes for the assignee** | The meeting is in [the department conference room] at [2:00 PM]; the head of office signs the notice. |
 | **Labels** (sidebar) | `office-task`, `notice` |
@@ -92,7 +92,7 @@ Form: [`notice-of-meeting.md`](https://github.com/vsu-twg-for-agentic-workspaces
 | **Assignee** | `@[assignee-username]` |
 | **Reviewer** | `@[seatmate-username]` |
 | **Deliverable files and folder** | Folder: `meetings/[2026-12-10]-records-management-seminar/` · Files: `activity-report.md` (start from `templates/activity-report.md`, FM-VSU-14) and, if you have consented photos, up to three photos in `documentation/` |
-| **Due date** | [Workshop Day 2 date], 3:50 PM |
+| **Due date** | [Workshop Day 2 date], 2:35 PM |
 | **Done criteria** | Every FM-VSU-14 field is filled in · The narrative has three short paragraphs · The Documentation section lists each photo in the folder · Photos only of people who agreed |
 | **Notes for the assignee** | Describe the seminar to the AI in your own words. Do not ask it to open the photos. |
 | **Labels** (sidebar) | `office-task`, `documentation` |
@@ -108,7 +108,7 @@ Form: [`activity-report.md`](https://github.com/vsu-twg-for-agentic-workspaces/o
 | **Assignee** | `@[assignee-username]` |
 | **Reviewer** | `@[seatmate-username]` |
 | **Deliverable files and folder** | Folder: `personnel/cv/[firstname-lastname]/` · File: `cv-[2027].md` (start from `templates/cv-template.md`) |
-| **Due date** | [Workshop Day 2 date], 3:50 PM |
+| **Due date** | [Workshop Day 2 date], 2:35 PM |
 | **Done criteria** | Uses every heading of the CV template · Trainings from the last three years are listed, newest first · No home address, personal phone number, birthdate, civil status, photo, signature or ID numbers |
 | **Notes for the assignee** | Bring your current CV's list of degrees, positions and trainings. Leave out personal details. |
 | **Labels** (sidebar) | `office-task`, `personnel-records` |
@@ -119,7 +119,7 @@ Form: [`cv-template.md`](https://github.com/vsu-twg-for-agentic-workspaces/offic
 
 When every participant has an Issue (except the one held back for the live demo, if the facilitator asked), tell the facilitator co-owner. They check each Issue before the workshop: one task, one file, a named reviewer who is not the assignee, done criteria the reviewer can check, the right label, **Assignees** set (everyone accepted by T−2), the **Data privacy** box ticked, and nothing that breaks the data rule. Fix what they flag in the Issue itself: click **⋯** → **Edit** at the top of the Issue's description.
 
-## Part 5: During the capstone (Day 2, 3:25–3:50)
+## Part 5: During the capstone (Day 2, 1:35–2:35 PM)
 
 Keep the Issues list and the `Office tasks` board open side by side.
 

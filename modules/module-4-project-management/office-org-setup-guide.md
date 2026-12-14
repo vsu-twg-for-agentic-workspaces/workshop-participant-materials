@@ -104,6 +104,7 @@ GitHub Docs: [Inviting users to join your organization](https://docs.github.com/
 - [ ] A participant (or the facilitator, with a sample member account) **clones** the repository with GitHub CLI (`gh repo clone`) and **pushes** a test branch from Antigravity. If GitHub CLI or Antigravity is refused, approve the app in Part 5. Delete the test branch afterward.
 - [ ] The clerk can open the **Office task** form under **Issues** → **New issue**, and the `office-task` label exists.
 - [ ] The `Office tasks` board opens for members, and a test card moves to **Done** when its Issue closes.
+- [ ] There is no Day 2 clinic, so each participant has accepted the invitation and signed in to GitHub CLI (`gh auth status`) by **T−1**. A coach helps anyone still stuck during the 12:20–1:00 lunch.
 - [ ] The clerk's Issues are on track for the facilitator check at T−1 ([clerk guide](clerk-issue-guide.md)).
 
 **If the organization or the invitations are not ready at T−2,** tell the facilitators. They will run the earlier pair version of the capstone instead, in each participant's own repository.
