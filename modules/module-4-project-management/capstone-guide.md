@@ -1,7 +1,7 @@
 # Mini-capstone guide: Your office's real task list
 
 **Workshop:** Capacity Building in Using AI Agents and Workflows in the University  
-**Module:** Module 4 — Mini-capstone · **Time:** Day 2, 3:25–3:50 (25 minutes) plus a 2-minute show-and-tell · **You need:** your laptop with Antigravity and GitHub Desktop, your office's records repository on the laptop, and your Issue
+**Module:** Module 4 — Mini-capstone · **Time:** Day 2, 3:25–3:50 (25 minutes) plus a 2-minute show-and-tell · **You need:** your laptop with Antigravity and GitHub CLI, your office's records repository on the laptop, and your Issue
 
 In the capstone you run the whole workflow once, on a real task from your own office, from request to filing:
 
@@ -48,14 +48,14 @@ Every Issue names an **assignee** and a **reviewer**. The clerk pairs you, and y
 
 - [ ] You are sitting beside **the reviewer named in your Issue**. If not, move now.
 
-- [ ] **Clone your office's repository** with GitHub Desktop, as in [Lab 2.2, Part A](../module-2-first-ai-assistant/lab-handout.md) (Antigravity cannot clone by itself): on github.com, open your organization, then the records repository, click the green **Code** button → **Open with GitHub Desktop** → **Clone**.
-- [ ] **Open it in Antigravity:** **Create New Project** (the folder icon with a plus) → pick the folder named after the office repository → **Select Folder** → **Create**. The office repository's name shows above the message box, next to **master**.
-- [ ] Antigravity's **approval mode** says **Default**, not **Turbo**.
+- [ ] **Put your office's repository on your laptop**, as in [Lab 2.2, Part A](../module-2-first-ai-assistant/lab-handout.md): on github.com, open your organization, then the records repository, and note its full name (the **organization** name, a slash, and the **repository** name). In **Documents**, make a new, empty folder with the repository's name. In Antigravity, **Create New Project** (the folder icon with a plus) → pick that folder → **Select Folder** → **Create**.
+- [ ] **Ask the agent to clone it:** `Clone the GitHub repository <organization>/<repository> into this folder with GitHub CLI. Put the files directly in this folder, not in a new subfolder.` Check the command before you allow it: `gh repo clone <organization>/<repository> .` The office repository's name then shows above the message box, next to **master**.
+- [ ] Antigravity's **approval mode** says **Request Review**, not **Turbo**.
 - [ ] Antigravity's **Interface Layout** is **Software Engineering** (**Settings** → **General**). The simpler **Knowledge Work** layout hides the **Review** and **Commit** buttons.
 - [ ] The **office board** opens: on github.com, open your organization, click **Projects** → `Office tasks`, then the board tab. Your Issue's card is in **Todo**.
 
 > [!NOTE]
-> **Using a different AI assistant?** If you already use another capable assistant (for example Claude, ChatGPT or Copilot), you may use it instead of Antigravity. Use the same C-R-I-S-P prompt and the same 5-point review. Save the file in the folder your Issue names while your branch is open in GitHub Desktop. Then commit in **GitHub Desktop**: type the message in the **Summary** box, click **Commit to** your branch, then **Push origin**. Tell the coach which assistant you use.
+> **Using a different AI assistant?** If you already use another capable assistant (for example Claude, ChatGPT or Copilot), you may use it instead of Antigravity. Use the same C-R-I-S-P prompt and the same 5-point review. Switch to your branch first (Step 2), then save the file in the folder your Issue names. To commit, ask Antigravity: `Commit <your file> on my branch with the message "<your message>" and push it.` Check that the command names your branch, not `master`, before you allow it. Tell the coach which assistant you use.
 
 ## Step 1: Read your Issue (2 minutes) — Assignee
 
@@ -74,19 +74,19 @@ Every Issue names an **assignee** and a **reviewer**. The clerk pairs you, and y
 
 ## Step 2: Create the branch (2 minutes) — Assignee
 
-1. On your Issue, on the right, under **Development**, click **Create a branch** (1). Keep the suggested name and the source **master** (2). Under **What's next?**, choose **Open branch with GitHub Desktop** (3), and click **Create branch** (4).
+1. On your Issue, on the right, under **Development**, click **Create a branch** (1). Keep the suggested name and the source **master** (2). Under **What's next?**, keep **Checkout locally** (3). Click the copy icon beside the **Branch name** to copy it, then click **Create branch** (4).
 
-   ![Creating the branch from the Issue: 1 Create a branch, 2 source master, 3 Open branch with GitHub Desktop, 4 Create branch](../../assets/images/capstone/08-create-branch.png)
+   ![Creating the branch from the Issue: 1 Create a branch, 2 source master, 3 Checkout locally, 4 Create branch](../../assets/images/capstone/08-create-branch.png)
 
-2. Your browser asks to open **GitHub Desktop**: click **Open**. GitHub Desktop switches to the new branch by itself. Check that **Current repository** is your **office's** repository and **Current branch** shows your branch's name instead of **master**:
+2. In **Antigravity**, in your office repository's project, ask the agent (paste your branch's name):
 
-   ![GitHub Desktop showing the Issue branch as the current branch](../../assets/images/capstone/03-github-desktop-on-issue-branch.png)
+   `Switch this repository to the branch <branch name> from GitHub. Fetch it first. Do not change any files.`
 
-   If nothing opens, switch by hand in GitHub Desktop: check **Current repository**, click **Fetch origin**, then **Current branch**, and under **Other branches** click your branch. It shows as `origin/` followed by the Issue number and title.
+   Check each command before you allow it: first `git fetch origin` (get the new branch from GitHub), then `git switch` or `git checkout` with your branch's name.
 
 ## Step 3: Prompt the assistant (7 minutes) — Assignee
 
-1. In **Antigravity**, look at the branch name next to your project name, above the message box. It must show your branch's name, the same one as **Current branch** in GitHub Desktop. If it still says `master`, stop and raise your hand.
+1. In **Antigravity**, look at the branch name next to your project name, above the message box. It must show your branch's name, the one you copied in Step 2. If it still says `master`, stop and raise your hand.
 2. Start a **new conversation** (one conversation per task keeps the assistant focused).
 3. Write your prompt in the **C-R-I-S-P** parts: **C**ontext, **R**ole, **I**nstruction, **S**pecifics, **P**arameters ([prompt cheat sheet](../../templates/prompt-cheatsheet.md)). Type it as separate lines, using **Shift+Enter** for a new line. Pick the **starter for your task type** below and replace each `<…>` with the details from your Issue. Keep the **Parameters** line as it is. The forms are in your office repository's `templates/` folder; the same files are in the [office-records template](https://github.com/vsu-twg-for-agentic-workspaces/office-records-template/tree/master/templates).
 
@@ -137,7 +137,7 @@ Every Issue names an **assignee** and a **reviewer**. The clerk pairs you, and y
 4. Send it once. When the agent says it is done, it lists the file it created. If it asks to allow a step, read what it will do and allow that one step only.
 5. If something is missing or too long, send **one** follow-up that names the problem, for example: `Add "Approval of the previous minutes" as the first agenda item and keep the notice to one page.` Prompts that you improve once or twice score higher than a one-shot prompt.
 
-## Step 4: Review, then fill in the real details (5 minutes) — Assignee
+## Step 4: Review the draft (4 minutes) — Assignee
 
 An AI draft is like a first draft from a new staff member: useful, but you sign it, so you check it.
 
@@ -149,18 +149,19 @@ An AI draft is like a first draft from a new staff member: useful, but you sign 
    - ✅ **Privacy** — Does it expose or request sensitive data?
    - ✅ **Ownership** — Have I read and edited it as *my* work?
 
-2. Fix at least **one thing**, by editing the file or by asking the assistant.
-3. **Now** replace the `[PLACEHOLDER]`s with the real names, dates and venues. Type them into the file yourself, in the editor, not in the chat. Press **Ctrl+S**.
+2. Fix at least **one thing** by asking the assistant, because the file view is read-only (you cannot type in it). Name the fix in the same conversation, for example: `In <your file>, move the agenda under the meeting details and delete the closing paragraph I did not ask for.` Then click **Review** again to check: red lines were removed, green lines were added. Keep the `[PLACEHOLDER]`s while you talk to the assistant.
+3. Leave the `[PLACEHOLDER]`s in the file for now. You type the real names, dates and venues on github.com in Step 5, so they never go into the chat.
 
-## Step 5: Commit and open the Pull Request (5 minutes) — Assignee
+## Step 5: Commit, fill in the real details, and open the Pull Request (6 minutes) — Assignee
 
 1. In the **Review** panel, click the blue **Commit** button. Keep **Include unstaged changes** ticked. Check that the window says it will commit to **your branch**, not `master`, and that it lists only the file your Issue names.
 2. Type a clear message that says what you did, such as `Add notice of meeting for the January faculty meeting`, and click **Commit**. When the button changes to **Push**, click it.
-3. On github.com, open your office's repository and click **Compare & pull request** on the yellow bar. The description already holds the office's checklist:
+3. **Fill in the real details on github.com**, the same way you edited `README.md` in Lab 4.2, Part C. Open your office's repository on github.com, open the branch menu (it says **master**) and choose your branch. Open your file and click the pencil icon (**Edit this file**). Check that the branch name beside the file path is your branch and not **master**. Replace every `[PLACEHOLDER]` with the real names, dates and venues. Click **Commit changes…**, write `Fill in the real details`, choose **Commit directly to the … branch**, and click **Commit changes**.
+4. Click **Compare & pull request** on the yellow bar. The description already holds the office's checklist:
    - Replace the comment after `Closes #` with your Issue number, for example `Closes #4`.
    - Under **What I did**, say which file you added.
    - Under **What I checked**, tick the five boxes you really checked.
-4. On the right, click **Reviewers** and choose **the reviewer named in your Issue**. Click **Create pull request**.
+5. On the right, click **Reviewers** and choose **the reviewer named in your Issue**. Click **Create pull request**.
 
 ![A Pull Request whose description says Closes #3, linked to the Issue under Development](../../assets/images/capstone/01-pull-request-closes-issue.png)
 
@@ -172,7 +173,7 @@ When your seatmate's Pull Request asks for your review, switch roles.
 2. Click **Files changed** and read the file. Check it against **each line of the done criteria**, and check that it changes only the files the Issue names.
 3. Leave at least one **useful** comment: say which done criterion is met or what is missing, not only "looks good".
 4. Click **Review changes**:
-   - Something missing? Choose **Request changes**, say exactly what to fix, and click **Submit review**. Add the `needs-revision` label to the Pull Request. Your seatmate fixes it, commits and pushes again, and you review again.
+   - Something missing? Choose **Request changes**, say exactly what to fix, and click **Submit review**. Add the `needs-revision` label to the Pull Request. Your seatmate fixes it with the pencil on github.com, on the same branch, and you review again.
    - Everything done? Choose **Approve** and click **Submit review**.
 5. Click **Merge pull request** and **Confirm merge**. Check that the Issue closed by itself and that its card moved to **Done** on the board. If the card did not move, drag it.
 
@@ -219,28 +220,30 @@ Show the coach when every box is ticked:
 ## If you get stuck
 
 - **Raise your hand** when you have a question or are stuck. Ask your seatmate first, then the coach. Questions about the task itself go in an Issue comment for the clerk.
-- **Catch-up shortcut:** if you are behind at 3:40, skip the second prompt and go to Step 5 with the first draft after one fix and the real details.
+- **Catch-up shortcut:** if you are behind at 3:40, skip the second prompt and go to Step 5 with the first draft after one fix, and type the real details there.
 
 **Access and setup:**
 
 | What you see | What to do |
 |---|---|
 | You cannot see the office organization or repository, or the invitation **expired** | Tell the coach. The focal person or the facilitator co-owner re-sends the invitation; accept it at [github.com/settings/organizations](https://github.com/settings/organizations). Meanwhile, follow your seatmate's screen. |
-| GitHub Desktop shows **your own** Lab repository instead of the office's, or the office repository is not on your laptop | Click **Current repository** and choose the office repository. If it is not listed, clone it now (see **Before you start**). |
-| **Current branch** in GitHub Desktop does not list your new branch | Click **Fetch origin** again and wait until it says **Last fetched just now**, then open **Current branch** again. |
-| GitHub Desktop or Antigravity still says `master`, or Antigravity shows an old project with **Missing Folder** | Stop and raise your hand. The coach opens the right folder with you. |
+| Antigravity has **your own** Lab repository open instead of the office's, or the office repository is not on your laptop | Click **Create New Project** and pick the office repository's folder. If it is not on your laptop, clone it now (see **Before you start**). |
+| The agent says your branch **does not exist** (for example `invalid reference`) | Check that you clicked **Create branch** on the Issue and copied the whole name. Ask the agent again: it must run `git fetch origin` before it switches. |
+| The clone or the fetch fails with **not logged in** or **authentication** | GitHub CLI is not signed in. Open PowerShell, type `gh auth login`, and follow Step 4 of the Pre-Workshop Kit. |
+| Antigravity still says `master`, or it shows an old project with **Missing Folder** | Stop and raise your hand. The coach opens the right folder with you. |
 | **Push** is refused with a permission message, or you cannot create a branch | Your account may have **Read** instead of **Write** access. Tell the coach; the focal person or facilitator co-owner fixes the organization's member permission. |
 
 **During the steps:**
 
 | What you see | What to do |
 |---|---|
-| Someone **committed straight to `master`** | Raise your hand. A free private repository cannot block this, so the coach undoes the commit with you (in GitHub Desktop, **History** → right-click the commit → **Revert changes in commit**, then **Push origin**) and you redo the work on your branch. |
+| Someone **committed straight to `master`** | Raise your hand. A free private repository cannot block this, so the coach undoes the commit with you (the agent runs `git revert` on that commit and pushes it, after the coach checks the command) and you redo the work on your branch. |
 | GitHub says your branch **has conflicts** | Someone else changed the same file. Check that you wrote only the file your Issue names. Raise your hand; the coach helps you resolve it. |
 | Your **reviewer is absent** or busy | Comment on the Issue. The clerk names a new reviewer in the Issue; choose that person under **Reviewers** on your Pull Request. |
 | There is no **Review** button under the agent's reply | Antigravity is in the simplified layout. Click **Settings** (bottom left) → **General** → **Interface Layout** → **Software Engineering**, then close Settings. |
 | The agent changed files you did not ask for | Ask: "Undo your change to every file except `<your file>`." |
-| **Commit** says it will commit to `master` | Stop. Switch to your branch in GitHub Desktop first, then commit. |
+| **Commit** says it will commit to `master` | Stop. Ask the agent to switch to your branch first (Step 2), then commit. Your draft comes with you. |
+| The pencil page on github.com shows **master** beside the file path | Stop. Open the branch menu, choose your branch, open the file again, then click the pencil. |
 | **Push** asks you to sign in | Choose **Sign in with your browser**, approve, then click **Push** again. |
 | There is no **Compare & pull request** bar | Click **Pull requests** → **New pull request**, choose your branch next to **compare**, and click **Create pull request**. |
 | **Approve** is greyed out | You cannot approve your own Pull Request. The reviewer named in the Issue approves it. |

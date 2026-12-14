@@ -144,7 +144,7 @@ Ask: "Which tasks in your office would you hand to the one who acts?"
 
 <!-- _header: M3.1 · Tools and permissions -->
 
-![bg right:42% contain The Antigravity Local Permissions menu under the message box, with Request Review selected alongside Auto and Turbo](../../../assets/images/module-2/local-permissions-picker.png)
+![bg right:42% contain The Antigravity Local Permissions menu under the message box, with Request Review selected alongside Auto and Turbo](../../../assets/images/module-3/local-permissions-picker.png)
 
 # An agent works with your permission
 
@@ -624,7 +624,7 @@ Real tools count differently (some reset every few hours); the monthly budget is
 - Rewrote five prompts with **C-R-I-S-P**
 - Planned a month of AI use on a **budget**
 
-> Next, Module 4: the whole workflow, from request to filing, with a partner.
+> Next, Module 4: the whole workflow, from request to filing, in your own office's repository.
 
 <!--
 11:50, under a minute, then straight into the Q&A. Each line matches one of the morning's goals on the "This morning, you will" slide.

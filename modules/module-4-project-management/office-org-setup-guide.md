@@ -66,9 +66,9 @@ Participants need **Write** access to make branches, push their work and merge. 
 
 GitHub Docs: [Setting base permissions for an organization](https://docs.github.com/en/organizations/managing-user-access-to-your-organizations-repositories/managing-repository-roles/setting-base-permissions-for-an-organization)
 
-## Part 5: Let GitHub Desktop and Antigravity reach the repository (5 minutes)
+## Part 5: Let GitHub CLI and Antigravity reach the repository (5 minutes)
 
-Participants copy (clone) the repository to their laptops with **GitHub Desktop** and push their work from **Antigravity**. A new organization **restricts third-party application access by default**, which can block these tools from a private repository.
+Participants ask Antigravity to copy (clone) the repository to their laptops with **GitHub CLI**, and push their work from **Antigravity**, which signs in through GitHub CLI. A new organization **restricts third-party application access by default**, which can block these tools from a private repository.
 
 1. In the organization's **Settings**, find **Third-party access** in the left menu (it may be under **Third-party Access** → **OAuth application policy**).
 2. Either **remove the restrictions**, or keep them and **approve each app** when a member requests it: the request appears on the same page, and you click **Review** → **Grant access**.
@@ -101,7 +101,7 @@ GitHub Docs: [Inviting users to join your organization](https://docs.github.com/
 ## Part 8: Readiness check (T−2)
 
 - [ ] **People** → **Invitations** (or **Pending invitations**) is empty. Re-send any invitation that is still pending or has expired, and remind that person.
-- [ ] A participant (or the facilitator, with a sample member account) **clones** the repository with GitHub Desktop and **pushes** a test branch. If GitHub Desktop or Antigravity is refused, approve the app in Part 5. Delete the test branch afterward.
+- [ ] A participant (or the facilitator, with a sample member account) **clones** the repository with GitHub CLI (`gh repo clone`) and **pushes** a test branch from Antigravity. If GitHub CLI or Antigravity is refused, approve the app in Part 5. Delete the test branch afterward.
 - [ ] The clerk can open the **Office task** form under **Issues** → **New issue**, and the `office-task` label exists.
 - [ ] The `Office tasks` board opens for members, and a test card moves to **Done** when its Issue closes.
 - [ ] The clerk's Issues are on track for the facilitator check at T−1 ([clerk guide](clerk-issue-guide.md)).

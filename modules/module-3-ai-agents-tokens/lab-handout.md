@@ -1,7 +1,7 @@
 # Lab 3.2: Prompt makeover with Antigravity
 
 **Workshop:** Capacity Building in Using AI Agents and Workflows in the University  
-**Module:** Module 3 — AI Agents & Token Management · **Time:** Day 2, 10:30–11:15 (45 minutes), then Part D in M3.3, 11:15–11:50 · **You need:** Antigravity, your partner, and the printed Prompt Cheat Sheet and Token-Budget Worksheet
+**Module:** Module 3 — AI Agents & Token Management · **Time:** Day 2, 10:30–11:15 (45 minutes), then Part D after M3.3, 11:35–11:50 · **You need:** Antigravity, your partner, and the printed Prompt Cheat Sheet and Token-Budget Worksheet
 
 A **prompt** is the request you type to an AI assistant, like the work request slip you hand to a new staff member. A vague slip gets vague work back. In this lab you take five vague slips, rewrite them with **C-R-I-S-P**, and hand one to an **agent**: an assistant that does the work itself, like a staff member who drafts the memo and files it, asking your approval along the way.
 
@@ -186,9 +186,9 @@ Every message you send uses part of your Antigravity usage limit, like load on a
    Open your repository on github.com and check that both files are in `docs/`.
 
 
-## Part D: Token budget (in M3.3, 11:15–11:50)
+## Part D: Token budget (11:35–11:50)
 
-After the facilitator's short talk on models and usage limits, you plan a month of AI use on paper with the printed **Token-Budget Worksheet** (no Antigravity needed). **On your own (about 10 minutes),** fill in the table for the 6 tasks, using the figures printed on the worksheet. The worksheet's **effort levels** (Low / Medium / High) are the same setting Antigravity shows in the model picker inside the message box; you do not need to change it today. **With your partner (about 5 minutes),** compare totals and answer the four questions. Then the facilitator goes over the answers; correct your worksheet and keep it.
+After the facilitator's talk on models and usage limits (M3.3, 11:15–11:35), you plan a month of AI use on paper with the printed **Token-Budget Worksheet** (no Antigravity needed). **On your own (10 minutes, 11:35–11:45),** fill in the table for the 6 tasks, using the figures printed on the worksheet. The worksheet's **effort levels** (Low / Medium / High) are the same setting Antigravity shows in the model picker inside the message box; you do not need to change it today. **With your partner (about 5 minutes, 11:45–11:50),** compare totals and answer the four questions while the facilitator goes over the answers; correct your worksheet and keep it.
 
 ## Checkpoint ✅
 
