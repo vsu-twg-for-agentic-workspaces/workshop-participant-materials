@@ -1,7 +1,7 @@
 # Mini-capstone guide, appendix: Pair capstone (fallback)
 
 **Workshop:** Capacity Building in Using AI Agents and Workflows in the University  
-**Module:** Module 4 — Mini-capstone · **Time:** Day 2, 3:25–3:50 (25 minutes) plus a 2-minute show-and-tell · **You need:** your laptop with Antigravity and GitHub CLI, and your partner
+**Module:** Module 4 — Mini-capstone · **Time:** Day 2, 1:35–2:35 (60 minutes, including a 2-minute show-and-tell) · **You need:** your laptop with Antigravity and GitHub CLI, and your partner
 
 > [!NOTE]
 > **Use this appendix only when your coach says so.** The usual capstone runs in your office's own GitHub organization ([capstone guide](capstone-guide.md)). Coaches switch to this pair version when the cohort comes from several offices, when the office organization or its invitations were not ready two days before the workshop, or when the office prefers not to use an organization. The scoring rubric is the same.
@@ -55,7 +55,7 @@ A project board is like a whiteboard with three columns of sticky notes: **Todo*
 
 5. Open your repository, click the **Projects** tab, then **Link a project**. Tick `Office tasks` and click **Save**.
 
-## Step 1: Create the Issue (3 minutes) — Partner A
+## Step 1: Create the Issue (5 minutes) — Partner A
 
 1. On github.com, open your repository, click **Issues** → **New issue**.
 2. Type the title `Create event announcement template` (1). In the description (2), say what you need, for whom, and what counts as done (for example, "A template with blanks for the event name, date, time, place and contact, plus a one-page guide for staff").
@@ -71,7 +71,7 @@ A project board is like a whiteboard with three columns of sticky notes: **Todo*
 
    ![The Office tasks board: 1 the View 2 board tab, 2 the Issue card in Todo](../../assets/images/capstone/07-board-card-in-todo.png)
 
-## Step 2: Create the branch (2 minutes) — Partner A
+## Step 2: Create the branch (5 minutes) — Partner A
 
 1. Open the Issue. On the right, under **Development**, click **Create a branch** (1). Keep the suggested name and the source **master** (2). Under **What's next?**, keep **Checkout locally** (3). Click the copy icon beside the **Branch name** to copy it, then click **Create branch** (4).
 
@@ -88,7 +88,7 @@ A project board is like a whiteboard with three columns of sticky notes: **Todo*
 > [!NOTE]
 > Partner B does not need the branch on their laptop: they review on github.com. To work on a branch later, ask the agent the same way: "Switch this repository to the branch `<branch name>` from GitHub. Fetch it first."
 
-## Step 3: Prompt the assistant (7 minutes) — Partner A, with Partner B reading along
+## Step 3: Prompt the assistant (15 minutes) — Partner A, with Partner B reading along
 
 1. In **Antigravity**, look at the branch name next to your project name, above the message box. It must show your branch's name, the one you copied in Step 2. If it still says `master`, stop and raise your hand.
 2. Start a **new conversation** (one conversation per task keeps the assistant focused).
@@ -105,7 +105,7 @@ A project board is like a whiteboard with three columns of sticky notes: **Todo*
 4. Send it once. When the agent says it is done, it lists the two files it created. If it asks to allow a step, read what it will do and allow that one step only.
 5. If something is missing or too long, send **one** follow-up that names the problem, for example: `Shorten the guide to five steps and add a line about accessibility support.` Prompts that you improve once or twice score higher than a one-shot prompt.
 
-## Step 4: Review the draft (5 minutes) — Partner B leads, Partner A edits
+## Step 4: Review the draft (8 minutes) — Partner B leads, Partner A edits
 
 An AI draft is like a first draft from a new staff member: useful, but you sign it, so you check it. Click **Review** under the agent's reply to read both files, then go through the **5-point checklist** ([`ai-review-checklist.md`](../../templates/ai-review-checklist.md)):
 
@@ -117,7 +117,7 @@ An AI draft is like a first draft from a new staff member: useful, but you sign 
 
 Partner A fixes at least **one thing** by asking the assistant, because the file view is read-only (you cannot type in it). Name the fix in the same conversation, for example: `In docs/event-announcement-guide.md, replace the sample venue with [PLACEHOLDER].` Then click **Review** again to check: red lines were removed, green lines were added.
 
-## Step 5: Commit and open the Pull Request (5 minutes) — Partner A
+## Step 5: Commit and open the Pull Request (12 minutes) — Partner A
 
 1. In the **Review** panel, click the blue **Commit** button. Keep **Include unstaged changes** ticked. Check that the window says it will commit to **your branch**, not `master`.
 2. Type a clear message such as `Add event announcement template and staff guide` and click **Commit**. When the button changes to **Push**, click it. To check, open your repository on github.com, click the **Code** tab, open the branch menu (it says **master**), and choose your branch. The `docs` folder shows the two new files.
@@ -125,15 +125,15 @@ Partner A fixes at least **one thing** by asking the assistant, because the file
 
 ![A Pull Request whose description says Closes #3, linked to the Issue under Development](../../assets/images/capstone/01-pull-request-closes-issue.png)
 
-## Step 6: Review, merge, and update the board (3 minutes) — Partner B
+## Step 6: Review, merge, and update the board (10 minutes) — Partner B
 
 1. Open the Pull Request and click **Files changed**. Read both files. Leave at least one **useful** comment: say what works or what to change, not only "looks good".
 2. Click **Review changes**, choose **Approve** (or **Request changes** if you found a problem; Partner A fixes it and commits again), and click **Submit review**.
 3. Click **Merge pull request** and **Confirm merge**. Check that the Issue closed by itself and that its card moved to **Done** on the board. If the card did not move, drag it.
 
-## Show-and-tell (2 minutes)
+## Show-and-tell (2 minutes, inside the 60)
 
-Each pair says, in one minute: what was the Issue, what did you improve after the first draft, and what did your partner's review catch?
+The coach calls on two pairs at 2:33. Each pair says, in one minute: what was the Issue, what did you improve after the first draft, and what did your partner's review catch?
 
 ## How the coach scores your work
 
@@ -163,7 +163,7 @@ Show the coach when every box is ticked:
 ## If you get stuck
 
 - **Raise your hand** when you have a question or are stuck. Ask your partner first, then the coach.
-- **Catch-up shortcut:** if you are behind at 3:40, skip the second prompt and the swap round, and go to Step 5 with the first draft after one fix.
+- **Catch-up shortcut:** if you are behind at 2:03, skip the second prompt and the swap round, and go to Step 5 with the first draft after one fix.
 
 | What you see | What to do |
 |---|---|

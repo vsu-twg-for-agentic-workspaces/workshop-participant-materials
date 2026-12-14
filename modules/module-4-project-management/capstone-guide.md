@@ -1,7 +1,7 @@
 # Mini-capstone guide: Your office's real task list
 
 **Workshop:** Capacity Building in Using AI Agents and Workflows in the University  
-**Module:** Module 4 — Mini-capstone · **Time:** Day 2, 3:25–3:50 (25 minutes) plus a 2-minute show-and-tell · **You need:** your laptop with Antigravity and GitHub CLI, your office's records repository on the laptop, and your Issue
+**Module:** Module 4 — Mini-capstone · **Time:** Day 2, 1:35–2:35 (60 minutes, including a 2-minute show-and-tell) · **You need:** your laptop with Antigravity and GitHub CLI, your office's records repository on the laptop, and your Issue
 
 In the capstone you run the whole workflow once, on a real task from your own office, from request to filing:
 
@@ -43,8 +43,9 @@ Every Issue names an **assignee** and a **reviewer**. The clerk pairs you, and y
 **Before Day 2:**
 
 - [ ] You **accepted the invitation** to your office's organization. GitHub emails it, and it also shows at [github.com/settings/organizations](https://github.com/settings/organizations). Invitations **expire after 7 days**; if yours did, tell your office's focal person.
+- [ ] You are **signed in to GitHub CLI**: in PowerShell, `gh auth status` shows your account. If not, type `gh auth login` and follow Step 4 of the Pre-Workshop Kit.
 
-**During the 3:10–3:25 break** (a coach can help):
+**During the 1:20–1:35 break** (a coach can help):
 
 - [ ] You are sitting beside **the reviewer named in your Issue**. If not, move now.
 
@@ -57,7 +58,7 @@ Every Issue names an **assignee** and a **reviewer**. The clerk pairs you, and y
 > [!NOTE]
 > **Using a different AI assistant?** If you already use another capable assistant (for example Claude, ChatGPT or Copilot), you may use it instead of Antigravity. Use the same C-R-I-S-P prompt and the same 5-point review. Switch to your branch first (Step 2), then save the file in the folder your Issue names. To commit, ask Antigravity: `Commit <your file> on my branch with the message "<your message>" and push it.` Check that the command names your branch, not `master`, before you allow it. Tell the coach which assistant you use.
 
-## Step 1: Read your Issue (2 minutes) — Assignee
+## Step 1: Read your Issue (5 minutes) — Assignee
 
 1. On github.com, open your office's repository and click **Issues**. Click your Issue: it is the one with your username under **Assignees**.
 2. Read the four things you need, and find each one in the Issue:
@@ -72,7 +73,7 @@ Every Issue names an **assignee** and a **reviewer**. The clerk pairs you, and y
 3. In the comment box at the bottom of the Issue, type `Starting now` and click **Comment**. If something in the Issue is unclear, ask here: the clerk answers in the comments.
 4. Open the office board and drag your card from **Todo** to **In Progress**.
 
-## Step 2: Create the branch (2 minutes) — Assignee
+## Step 2: Create the branch (5 minutes) — Assignee
 
 1. On your Issue, on the right, under **Development**, click **Create a branch** (1). Keep the suggested name and the source **master** (2). Under **What's next?**, keep **Checkout locally** (3). Click the copy icon beside the **Branch name** to copy it, then click **Create branch** (4).
 
@@ -84,7 +85,7 @@ Every Issue names an **assignee** and a **reviewer**. The clerk pairs you, and y
 
    Check each command before you allow it: first `git fetch origin` (get the new branch from GitHub), then `git switch` or `git checkout` with your branch's name.
 
-## Step 3: Prompt the assistant (7 minutes) — Assignee
+## Step 3: Prompt the assistant (15 minutes) — Assignee
 
 1. In **Antigravity**, look at the branch name next to your project name, above the message box. It must show your branch's name, the one you copied in Step 2. If it still says `master`, stop and raise your hand.
 2. Start a **new conversation** (one conversation per task keeps the assistant focused).
@@ -137,7 +138,7 @@ Every Issue names an **assignee** and a **reviewer**. The clerk pairs you, and y
 4. Send it once. When the agent says it is done, it lists the file it created. If it asks to allow a step, read what it will do and allow that one step only.
 5. If something is missing or too long, send **one** follow-up that names the problem, for example: `Add "Approval of the previous minutes" as the first agenda item and keep the notice to one page.` Prompts that you improve once or twice score higher than a one-shot prompt.
 
-## Step 4: Review the draft (4 minutes) — Assignee
+## Step 4: Review the draft (8 minutes) — Assignee
 
 An AI draft is like a first draft from a new staff member: useful, but you sign it, so you check it.
 
@@ -152,7 +153,7 @@ An AI draft is like a first draft from a new staff member: useful, but you sign 
 2. Fix at least **one thing** by asking the assistant, because the file view is read-only (you cannot type in it). Name the fix in the same conversation, for example: `In <your file>, move the agenda under the meeting details and delete the closing paragraph I did not ask for.` Then click **Review** again to check: red lines were removed, green lines were added. Keep the `[PLACEHOLDER]`s while you talk to the assistant.
 3. Leave the `[PLACEHOLDER]`s in the file for now. You type the real names, dates and venues on github.com in Step 5, so they never go into the chat.
 
-## Step 5: Commit, fill in the real details, and open the Pull Request (6 minutes) — Assignee
+## Step 5: Commit, fill in the real details, and open the Pull Request (12 minutes) — Assignee
 
 1. In the **Review** panel, click the blue **Commit** button. Keep **Include unstaged changes** ticked. Check that the window says it will commit to **your branch**, not `master`, and that it lists only the file your Issue names.
 2. Type a clear message that says what you did, such as `Add notice of meeting for the January faculty meeting`, and click **Commit**. When the button changes to **Push**, click it.
@@ -165,7 +166,7 @@ An AI draft is like a first draft from a new staff member: useful, but you sign 
 
 ![A Pull Request whose description says Closes #3, linked to the Issue under Development](../../assets/images/capstone/01-pull-request-closes-issue.png)
 
-## Step 6: Review and merge your seatmate's work (3 minutes) — Reviewer
+## Step 6: Review and merge your seatmate's work (10 minutes) — Reviewer
 
 When your seatmate's Pull Request asks for your review, switch roles.
 
@@ -177,9 +178,9 @@ When your seatmate's Pull Request asks for your review, switch roles.
    - Everything done? Choose **Approve** and click **Submit review**.
 5. Click **Merge pull request** and **Confirm merge**. Check that the Issue closed by itself and that its card moved to **Done** on the board. If the card did not move, drag it.
 
-## Show-and-tell (2 minutes)
+## Show-and-tell (2 minutes, inside the 60)
 
-The coach calls on two or three people. In one minute: what was your Issue, what did you improve after the first draft, and what did your reviewer catch?
+The coach calls on two people at 2:33, one minute each. Step 6 ends then, even if a merge is still open. In one minute: what was your Issue, what did you improve after the first draft, and what did your reviewer catch?
 
 ## How the coach scores your work
 
@@ -220,7 +221,7 @@ Show the coach when every box is ticked:
 ## If you get stuck
 
 - **Raise your hand** when you have a question or are stuck. Ask your seatmate first, then the coach. Questions about the task itself go in an Issue comment for the clerk.
-- **Catch-up shortcut:** if you are behind at 3:40, skip the second prompt and go to Step 5 with the first draft after one fix, and type the real details there.
+- **Catch-up shortcut:** if you are behind at 2:03, skip the second prompt and go to Step 5 with the first draft after one fix, and type the real details there.
 
 **Access and setup:**
 
