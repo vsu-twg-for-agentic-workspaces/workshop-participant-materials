@@ -7,10 +7,10 @@ title: Module 4 — Project management and mini-capstone
 ---
 
 <!--
-MODULE 4 SLIDE DECK · Day 2, 2:00–4:00
+MODULE 4 SLIDE DECK · Day 2, 11:30–2:45
 
-Covers M4.1 project management (2:00–2:50), M4.2 Lab 4.2 (2:50–3:10), the break (3:10–3:25), the
-mini-capstone with show-and-tell (3:25–3:50), and the closing (3:50–4:00) of training-design.md §7–8.
+Covers M4.1 project management (11:30–12:20), lunch (12:20–1:00), M4.2 Lab 4.2 (1:00–1:20), the break and set-up
+(1:20–1:35), the mini-capstone with show-and-tell (1:35–2:35), and the closing (from 2:35) of training-design.md §7–8.
 Speaker notes sit in comments like this one; they do not appear on the slides.
 
 Sources:
@@ -59,13 +59,13 @@ All examples use sample data only.
 Jomari Joseph A. Barrera · Kyle Anthony F. Nierras · Graeme Xyber N. Pastoril · DCST
 
 <!--
-2:00. Show while participants return from lunch and the optional open clinic. Last module of the workshop: today ends with the capstone, the evaluation form and a group photo.
+11:30. Show while the room settles after the Module 3 Q&A. Last module of the workshop: today ends with the capstone, the evaluation form and a group photo.
 -->
 
 ---
 
 <!-- _class: divider -->
-<!-- _header: M4.1 · 2:00–2:50 -->
+<!-- _header: M4.1 · 11:30–12:20 -->
 
 # Organize the work
 
@@ -75,7 +75,7 @@ Sessions, boards, Issues, branches, and Pull Requests
 
 <!-- _header: M4.1 · Goals -->
 
-# This afternoon, you will
+# Today, you will
 
 - Keep one focused session per task
 - Track work on a board: Todo to Done
@@ -86,21 +86,21 @@ Sessions, boards, Issues, branches, and Pull Requests
 > One small office project, from request to filing.
 
 <!--
-2:00–2:02. Schedule: M4.1 until 2:50, Lab 4.2 2:50–3:10, break 3:10–3:25, capstone 3:25–3:50, closing 3:50–4:00.
+11:30–11:32. Schedule: M4.1 until 12:20, lunch 12:20–1:00, Lab 4.2 1:00–1:20, break and set-up 1:20–1:35, capstone 1:35–2:35, closing from 2:35.
 -->
 
 ---
 
-<!-- _header: M4.1 · The afternoon on one page -->
+<!-- _header: M4.1 · The workflow on one page -->
 
 # From request to filing, in six steps
 
 ![w:1100 Six steps in a row, each with its office counterpart: 1 Issue, the request slip; 2 Branch, a photocopy to mark up; 3 Prompt and draft, instructions to an aide; 4 Review, checking before you sign; 5 Pull Request, routing for approval; 6 Merge, filing the official copy](../../../assets/images/module-4/workflow-strip.svg)
 
-You already know steps 2 to 4. This afternoon adds the **request** and the **approval**.
+You already know steps 2 to 4. Today adds the **request** and the **approval**.
 
 <!--
-2:02–2:04. This is the afternoon's map: the concept slides show this strip with their own step highlighted, and the capstone walks all six. Point at each box and its office counterpart. Branches came from Module 1; prompts and review from Modules 2 and 3. New today: Issues (step 1) and Pull Requests (steps 5 and 6).
+11:32–11:34. This is the map: the concept slides show this strip with their own step highlighted, and the capstone walks all six. Point at each box and its office counterpart. Branches came from Module 1; prompts and review from Modules 2 and 3. New today: Issues (step 1) and Pull Requests (steps 5 and 6).
 -->
 
 ---
@@ -117,7 +117,7 @@ You already know steps 2 to 4. This afternoon adds the **request** and the **app
 - Raise your hand if **Confirm access** blocks you
 
 <!--
-2:04–2:07. Do this before the concepts: Lab 4.2 at 2:50 expects each partner to be a collaborator already (capstone-board-setup.md, "Start of M4.1"). Confirm access is GitHub's safety check, like showing your ID before changing who may enter the office. Participants who sign in with Google may have no GitHub password; add the partner for them. The invitation is accepted in Lab 4.2, Part A.
+11:34–11:37. Do this before the concepts: Lab 4.2 at 1:00 expects each partner to be a collaborator already (capstone-board-setup.md, "Start of M4.1"). Confirm access is GitHub's safety check, like showing your ID before changing who may enter the office. Participants who sign in with Google may have no GitHub password; add the partner for them. The invitation is accepted in Lab 4.2, Part A.
 FACILITATORS: a screenshot of Settings > Collaborators (sample account) would complete this slide; none exists yet in assets/images.
 -->
 
@@ -134,7 +134,7 @@ FACILITATORS: a screenshot of Settings > Collaborators (sample account) would co
 - New task, new conversation: a clear desk
 
 <!--
-2:07–2:11. Links back to Module 3: the context window is the agent's desk; a long, mixed conversation fills the desk with papers for other tasks, costs tokens, and confuses the agent. You do this in the capstone, Step 3. Our own team does the same: AGENTS.md asks for one session per fix or task.
+11:37–11:41. Links back to Module 3: the context window is the agent's desk; a long, mixed conversation fills the desk with papers for other tasks, costs tokens, and confuses the agent. You do this in the capstone, Step 3. Our own team does the same: AGENTS.md asks for one session per fix or task.
 Ask: "What happens in a meeting with five agendas?" Take one answer.
 -->
 
@@ -147,7 +147,7 @@ Ask: "What happens in a meeting with five agendas?" Take one answer.
 ![w:1000 A board named Office tasks with three columns. Todo holds two Issue cards, In Progress holds Add office hours to the README, assigned to Partner A, and Done holds one closed card. An arrow shows a card moving to Done when its Issue closes](../../../assets/images/module-4/project-board.svg)
 
 <!--
-2:11–2:14. Analogy first: labeled folders on a shelf, or a whiteboard of sticky notes. On GitHub, a project can be a board: columns Todo, In Progress, Done; each card is one Issue. You build this board yourself in a few minutes.
+11:41–11:44. Analogy first: labeled folders on a shelf, or a whiteboard of sticky notes. On GitHub, a project can be a board: columns Todo, In Progress, Done; each card is one Issue. You build this board yourself in a few minutes.
 Many AI tools also have "projects" that keep chats and files for one topic together (for example, one per office report). Same idea: label the folder, keep related work inside. Today we use GitHub's project board.
 Office capstone: "Your office already has a board with the same name in its organization. Today you build your own to learn how; in the capstone you use the office's board."
 -->
@@ -165,8 +165,8 @@ Office capstone: "Your office already has a board with the same name in its orga
 - An **assignee** says who does it
 
 <!--
-2:14–2:18. Analogy first: a request slip on a clipboard, with room for discussion underneath. Example title from the lab: "Add office hours to the README". The Issue page itself appears on the Lab 4.2 slides. Never type student names, ID numbers or grades into an Issue (RA 10173).
-Live demo Issue (office capstone): on the facilitator's screen, open the office repository > Issues > New issue > Office task, and fill in the held-back participant's task while the clerk reads out the details. Set Assignees, the label, and Projects > Office tasks. Say: "Your clerk already wrote one of these for each of you. Look for yours at the break." If time is short, do this at the capstone opening (3:25) instead.
+11:44–11:48. Analogy first: a request slip on a clipboard, with room for discussion underneath. Example title from the lab: "Add office hours to the README". The Issue page itself appears on the Lab 4.2 slides. Never type student names, ID numbers or grades into an Issue (RA 10173).
+Live demo Issue (office capstone): on the facilitator's screen, open the office repository > Issues > New issue > Office task, and fill in the held-back participant's task while the clerk reads out the details. Set Assignees, the label, and Projects > Office tasks. Say: "Your clerk already wrote one of these for each of you. Look for yours at the break." If time is short, do this at the capstone opening (1:35) instead.
 -->
 
 ---
@@ -180,7 +180,7 @@ Live demo Issue (office capstone): on the facilitator's screen, open the office 
 New today: make the branch **from the Issue**, and GitHub links the two.
 
 <!--
-2:18–2:22. Recall, do not re-teach: "Who remembers this picture from yesterday morning?" Let a participant explain the three steps. The official copy, master, stays clean.
+11:48–11:52. Recall, do not re-teach: "Who remembers this picture from yesterday morning?" Let a participant explain the three steps. The official copy, master, stays clean.
 Making the branch from the Issue (Development > Create a branch) is what links them; Lab 4.2 Part C does this in the browser; in the capstone the agent then switches the laptop to it.
 -->
 
@@ -193,7 +193,7 @@ Making the branch from the Issue (Development > Create a branch) is what links t
 ![w:1060 Four stations. 1, Partner A opens the Pull Request, with a routing slip that says Closes number 1. 2, Partner B reads Files changed: red lines removed, green lines added. 3, Partner B comments, then approves. 4, merge: the change is filed in master and Issue number 1 closes](../../../assets/images/module-4/pr-routing.svg)
 
 <!--
-2:22–2:27. Plain words: "Please review my changes before they go live." Walk the four stations. Green lines are added, red lines are removed. The words Closes, Fixes or Resolves followed by the Issue number link the PR to the Issue, so merging closes the Issue by itself. You cannot approve your own Pull Request.
+11:52–11:57. Plain words: "Please review my changes before they go live." Walk the four stations. Green lines are added, red lines are removed. The words Closes, Fixes or Resolves followed by the Issue number link the PR to the Issue, so merging closes the Issue by itself. You cannot approve your own Pull Request.
 -->
 
 ---
@@ -205,7 +205,7 @@ Making the branch from the Issue (Development > Create a branch) is what links t
 ![w:1000 Two review comments on the same Pull Request. Left, not useful: "Looks good!", which names nothing checked. Right, useful: it walks the 5-point check, Facts, Sources, Tone, Privacy, and Ownership, and asks to replace a full name and mobile number on line 6 with [Name] and [Contact number] before approving](../../../assets/images/module-4/review-comment.svg)
 
 <!--
-2:27–2:30. Same 5-point checklist as Modules 2 and 3 (templates/ai-review-checklist.md); this slide shows what it looks like inside a Pull Request. The reviewer leaves one useful comment, not only "looks good". In the capstone, you run the 5-point check on your own draft; your reviewer checks the Pull Request against the Issue's done criteria and leaves a comment like the useful one here.
+11:57–12:00. Same 5-point checklist as Modules 2 and 3 (templates/ai-review-checklist.md); this slide shows what it looks like inside a Pull Request. The reviewer leaves one useful comment, not only "looks good". In the capstone, you run the 5-point check on your own draft; your reviewer checks the Pull Request against the Issue's done criteria and leaves a comment like the useful one here.
 -->
 
 ---
@@ -223,7 +223,7 @@ Making the branch from the Issue (Development > Create a branch) is what links t
 > Your board is the **View 2** tab. Open it every time.
 
 <!--
-2:30–2:35. Follow-along from capstone-board-setup.md. New project opens an untitled TABLE (View 1) with no template; remind the room to click View 2. Switching View 1's layout to Board does not stay after a reload. The screenshot shows where you are heading: the View 2 tab and the columns.
+12:00–12:05. Follow-along from capstone-board-setup.md. New project opens an untitled TABLE (View 1) with no template; remind the room to click View 2. Switching View 1's layout to Board does not stay after a reload. The screenshot shows where you are heading: the View 2 tab and the columns.
 -->
 
 ---
@@ -239,7 +239,7 @@ Making the branch from the Issue (Development > Create a branch) is what links t
 - Repository → **Projects** → **Link a project**
 
 <!--
-2:35–2:40. Invite adds the partner at once; there is nothing to accept, and the partner may get an email about it. A board on a personal account is private by default; being a repository collaborator does not give access to it.
+12:05–12:10. Invite adds the partner at once; there is nothing to accept, and the partner may get an email about it. A board on a personal account is private by default; being a repository collaborator does not give access to it.
 Office capstone: "In the capstone you will not need your own board: the office board is ready." (Lab 4.2 still uses the partner as a collaborator.)
 -->
 
@@ -257,7 +257,7 @@ Office capstone: "In the capstone you will not need your own board: the office b
 - Close the Issue: the card goes to **Done**
 
 <!--
-2:40–2:45. Demo on the facilitator board with the sample Issue. Typing only the Issue number in + Add item does nothing: type # first. Before M4.1, check Workflows: Item closed and Pull request merged are On. If the card does not move, check the Item closed workflow, then drag it.
+12:10–12:15. Demo on the facilitator board with the sample Issue. Typing only the Issue number in + Add item does nothing: type # first. Before M4.1, check Workflows: Item closed and Pull request merged are On. If the card does not move, check the Item closed workflow, then drag it.
 Office capstone: "In the capstone the same thing happens on the office board when your reviewer merges."
 -->
 
@@ -272,7 +272,7 @@ Office capstone: "In the capstone the same thing happens on the office board whe
 Lab 4.2: steps 1, 2, 5 and 6 in the browser. Capstone: all six, with the AI.
 
 <!--
-2:45–2:48. The same strip as at 2:02. Ask a pair to say the six steps in their own office words ("request, photocopy, draft, check, route, file"). Lab 4.2 practices Issue, branch, Pull Request and merge without the AI; the capstone adds the C-R-I-S-P prompt and the 5-point review.
+12:15–12:18. The same strip as at 11:32. Ask a pair to say the six steps in their own office words ("request, photocopy, draft, check, route, file"). Lab 4.2 practices Issue, branch, Pull Request and merge without the AI; the capstone adds the C-R-I-S-P prompt and the 5-point review.
 -->
 
 ---
@@ -288,20 +288,20 @@ Lab 4.2: steps 1, 2, 5 and 6 in the browser. Capstone: all six, with the AI.
 > Watch only. You do not need these today.
 
 <!--
-2:48–2:50. Short facilitator demo if time allows; skip if the room is behind. Automation: the built-in "Item closed" workflow they just saw is one example.
+12:18–12:20. Short facilitator demo if time allows; skip if the room is behind. Automation: the built-in "Item closed" workflow they just saw is one example.
 -->
 
 ---
 
 <!-- _class: divider -->
-<!-- _header: M4.2 · Lab 4.2 · 2:50–3:10 -->
+<!-- _header: M4.2 · Lab 4.2 · 1:00–1:20 -->
 
 # Lab 4.2: Issues and a Pull Request
 
 Your handout has every step. These slides are the map.
 
 <!--
-2:50. Hand out the printed Lab 4.2 handout (4 pages). Pairs sit together. Browser only: no Antigravity until the capstone. 20 minutes: A 2, B 4, C 5, D 3, E 6.
+1:00. Hand out the printed Lab 4.2 handout (4 pages). Pairs sit together. Browser only: no Antigravity until the capstone. 20 minutes: A 2, B 4, C 5, D 3, E 6.
 -->
 
 ---
@@ -321,7 +321,7 @@ Your handout has every step. These slides are the map.
 Raise your hand if you have a question or get stuck.
 
 <!--
-Catch-up shortcut: if someone is behind at 2:55, they skip the third Issue and go straight to Part C.
+Catch-up shortcut: if someone is behind at 1:05, they skip the third Issue and go straight to Part C.
 -->
 
 ---
@@ -340,7 +340,7 @@ Catch-up shortcut: if someone is behind at 2:55, they skip the third Issue and g
 - Make two more Issues the same way
 
 <!--
-2:50–2:56. No email? Open github.com/OWNER/REPOSITORY/invitations while signed in, or check Spam. Other two titles in the handout: "Add a contact line to the README" and "Create a sample event announcement template". Check: 3 open Issues, each with a label and an assignee.
+1:00–1:06. No email? Open github.com/OWNER/REPOSITORY/invitations while signed in, or check Spam. Other two titles in the handout: "Add a contact line to the README" and "Create a sample event announcement template". Check: 3 open Issues, each with a label and an assignee.
 -->
 
 ---
@@ -359,7 +359,7 @@ Catch-up shortcut: if someone is behind at 2:55, they skip the third Issue and g
 - **Commit directly to** your branch
 
 <!--
-2:56–3:01. The screenshot shows the result: the branch listed under Development on the Issue page. The line: "Office hours: Monday to Friday, 8:00 AM to 5:00 PM." (sample). Check the branch name beside the file path before editing; if it says master, do not commit. Leave Commit Email as it is.
+1:06–1:11. The screenshot shows the result: the branch listed under Development on the Issue page. The line: "Office hours: Monday to Friday, 8:00 AM to 5:00 PM." (sample). Check the branch name beside the file path before editing; if it says master, do not commit. Leave Commit Email as it is.
 -->
 
 ---
@@ -375,7 +375,7 @@ Catch-up shortcut: if someone is behind at 2:55, they skip the third Issue and g
 - **Create pull request**
 
 <!--
-3:01–3:04. No yellow bar? New pull request, choose your branch next to compare. The Issue now shows under Development on the PR page.
+1:11–1:14. No yellow bar? New pull request, choose your branch next to compare. The Issue now shows under Development on the PR page.
 -->
 
 ---
@@ -393,7 +393,7 @@ Catch-up shortcut: if someone is behind at 2:55, they skip the third Issue and g
 - Check **Issues**: it closed by itself
 
 <!--
-3:04–3:10. Now you are Partner B in your partner's repository. Approve greyed out = you are on your own PR. If the Issue did not close, check that the description says Closes # and the number; close it by hand and raise your hand.
+1:14–1:20. Now you are Partner B in your partner's repository. Approve greyed out = you are on your own PR. If the Issue did not close, check that the description says Closes # and the number; close it by hand and raise your hand.
 -->
 
 ---
@@ -411,34 +411,34 @@ Catch-up shortcut: if someone is behind at 2:55, they skip the third Issue and g
 > Not done yet? Raise your hand. Coaches come to you.
 
 <!--
-3:10. Walk the room and confirm. Anyone not finished completes it at the break. The office capstone does not use this collaborator access (everyone works in the office repository); only the pair fallback needs it, in Partner A's repository.
+1:20. Walk the room and confirm. Anyone not finished completes it at the break. The office capstone does not use this collaborator access (everyone works in the office repository); only the pair fallback needs it, in Partner A's repository.
 -->
 
 ---
 
 <!-- _class: divider -->
-<!-- _header: Break · 3:10–3:25 -->
+<!-- _header: Break and set-up · 1:20–1:35 -->
 
 # 15-minute break
 
 Sit beside the reviewer named in your Issue. Clone your office's repository. Your Issue tells you your role.
 
 <!--
-3:10–3:25. Before people stand up: "You are the assignee on your own Issue and the reviewer on your seatmate's." Seats follow the clerk's list of reviewer pairs. During the break, each participant (capstone guide, "Before you start"): makes an empty folder in Documents named after the office repository, opens it in Antigravity (Create New Project), asks the agent to clone the office repository into it with GitHub CLI (gh repo clone organization/repository .), checks the approval mode says Request Review and the Interface Layout is Software Engineering, and opens the office board (organization > Projects > Office tasks). Coaches help anyone who cannot see the organization or whose invitation expired (the focal person or the facilitator co-owner re-sends it).
+1:20–1:35. Before people stand up: "You are the assignee on your own Issue and the reviewer on your seatmate's." Seats follow the clerk's list of reviewer pairs. During the break, each participant (capstone guide, "Before you start"): makes an empty folder in Documents named after the office repository, opens it in Antigravity (Create New Project), asks the agent to clone the office repository into it with GitHub CLI (gh repo clone organization/repository .), checks the approval mode says Request Review and the Interface Layout is Software Engineering, and opens the office board (organization > Projects > Office tasks). Coaches help anyone who cannot see the organization or whose invitation expired (the focal person or the facilitator co-owner re-sends it).
 Pair fallback: say instead "Choose Partner A now: the capstone uses that person's repository", and present the appendix slides after the closing.
 -->
 
 ---
 
 <!-- _class: divider -->
-<!-- _header: Mini-capstone · 3:25–3:50 -->
+<!-- _header: Mini-capstone · 1:35–2:35 -->
 
 # Mini-capstone
 
 Your office's real tasks, from Issue to merge
 
 <!--
-3:25. Hand out the printed capstone guide (8 pages). Coaches carry the scoring sheet (capstone-scoring-sheet.pdf). If the live demo Issue was not shown in M4.1, show it now (notes on the Issues slide).
+1:35. Hand out the printed capstone guide (8 pages). Coaches carry the scoring sheet (capstone-scoring-sheet.pdf). If the live demo Issue was not shown in M4.1, show it now (notes on the Issues slide).
 -->
 
 ---
@@ -457,10 +457,10 @@ Your office's real tasks, from Issue to merge
 > A plain notice you checked beats a fancy one nobody did.
 
 <!--
-3:25–3:26, quickly: participants read the scenario in their guide. Real tasks: a notice of meeting, a documentation summary, an activity report, an updated CV, and others.
+1:35–1:38, quickly: participants read the scenario, the scoring and the roles in their guide. Real tasks: a notice of meeting, a documentation summary, an activity report, an updated CV, and others.
 Data rule (CAUTION box in the guide): every member of the office can open every file, Git keeps every version, and Antigravity sends the files it reads to Google. So: placeholders in the prompt; real names, dates and venues typed into the file after the 5-point review, never into the prompt; CVs hold professional content only (no home address, personal phone number, birthdate, civil status, photo, signature or ID numbers); photos only with the consent of the people in them, and the assistant never opens them; never student records, grades or other sensitive personal information (RA 10173).
 House rules: write only the files and folder your Issue names; never commit to master.
-Timing for the 25 minutes, following the guide's per-step minutes: scenario, scoring and roles 3:25–3:26; Steps 1–2 3:26–3:30 (2 + 2 minutes); Step 3 3:30–3:37 (7); Step 4 3:37–3:41 (4); Steps 5–6 3:41–3:50 (6 + 3); show-and-tell 3:48–3:50, while slower people finish merging. The kickers show no minutes.
+Timing for the 60 minutes, following the guide's per-step minutes: scenario, scoring and roles 1:35–1:38; Step 1 1:38–1:43 (5 minutes); Step 2 1:43–1:48 (5); Step 3 1:48–2:03 (15); Step 4 2:03–2:11 (8); Step 5 2:11–2:23 (12); Step 6 2:23–2:33 (10); show-and-tell 2:33–2:35, inside the hour. The kickers show no minutes.
 -->
 
 ---
@@ -527,7 +527,7 @@ Using another assistant (Claude, ChatGPT, Copilot) is fine: same prompt, same re
 - Above the message box: not **master**
 
 <!--
-3:26–3:30 (Step 1, 2 minutes; Step 2, 2 minutes). Step 1 is reading the Issue, not creating one: assignee, reviewer, deliverable files and folder, done criteria. Unclear Issue? Ask in an Issue comment; the clerk answers there. The office board: organization > Projects > Office tasks.
+1:38–1:48 (Step 1, 5 minutes; Step 2, 5 minutes). Step 1 is reading the Issue, not creating one: assignee, reviewer, deliverable files and folder, done criteria. Unclear Issue? Ask in an Issue comment; the clerk answers there. The office board: organization > Projects > Office tasks.
 The agent runs git fetch origin, then git switch (or git checkout) with the branch name; participants check both commands before allowing them. Branch not found: they copied part of the name or skipped Create branch, or the agent skipped the fetch. Wrong repository: the open Antigravity project must be the office repository's folder, not their own Lab repository. Not logged in: gh auth login in PowerShell (Kit Step 4). Push refused or no Create a branch: the account may have Read instead of Write access; the focal person or facilitator co-owner fixes it.
 -->
 
@@ -551,7 +551,7 @@ Parameters: Use [PLACEHOLDER] for real names, dates and venues;
 ```
 
 <!--
-3:30–3:37 (7 minutes). This is one starter, shortened to fit the screen: the notice of meeting (FM-VSU-05); the full wording is in the guide. The guide, Step 3, has the others: documentation summary or activity report (FM-VSU-14), updated CV, and "any other task" (attendance sheet, minutes, accomplishment report). Everyone uses the starter for their own task type and replaces each <…> with the details from the Issue. Keep the Parameters line as it is: placeholders for real names, dates and venues; write only in your Issue's folder; do not edit any other file.
+1:48–2:03 (15 minutes). This is one starter, shortened to fit the screen: the notice of meeting (FM-VSU-05); the full wording is in the guide. The guide, Step 3, has the others: documentation summary or activity report (FM-VSU-14), updated CV, and "any other task" (attendance sheet, minutes, accomplishment report). Everyone uses the starter for their own task type and replaces each <…> with the details from the Issue. Keep the Parameters line as it is: placeholders for real names, dates and venues; write only in your Issue's folder; do not edit any other file.
 Before sending: Antigravity shows the branch name (not master) next to the project name; start a NEW conversation (one session per task). Indented lines continue the same part. Copy from the printed guide, not the screen: each part is one line there, with Shift+Enter between parts. Send once; allow one step at a time. Then ONE follow-up that names the problem, e.g. "Add 'Approval of the previous minutes' as the first agenda item and keep the notice to one page." Iterating scores higher on the rubric.
 -->
 
@@ -570,9 +570,9 @@ Before sending: Antigravity shows the branch name (not master) next to the proje
 > An AI draft is a new staff member's first draft. You sign it.
 
 <!--
-3:37–3:41 (4 minutes). The assignee runs the 5-point check (Facts, Sources, Tone, Privacy, Ownership) on their own draft; the reviewer checks the work again in Step 6. The file view in Review is read-only (no typing, no Ctrl+S), so the fix goes to the agent in the same conversation; the [PLACEHOLDER]s stay in. The real details are typed in Step 5 with the pencil on github.com, never into the prompt (#133).
+2:03–2:11 (8 minutes). The assignee runs the 5-point check (Facts, Sources, Tone, Privacy, Ownership) on their own draft; the reviewer checks the work again in Step 6. The file view in Review is read-only (no typing, no Ctrl+S), so the fix goes to the agent in the same conversation; the [PLACEHOLDER]s stay in. The real details are typed in Step 5 with the pencil on github.com, never into the prompt (#133).
 No Review button: Settings > General > Interface Layout > Software Engineering. If the agent changed other files: "Undo your change to every file except <your file>."
-Catch-up shortcut: behind at 3:40? Skip the second prompt; go to Step 5 with the first draft after one fix, and type the real details there.
+Catch-up shortcut: behind at 2:03? Skip the second prompt; go to Step 5 with the first draft after one fix, and type the real details there.
 -->
 
 ---
@@ -591,7 +591,7 @@ Catch-up shortcut: behind at 3:40? Skip the second prompt; go to Step 5 with the
 - **Reviewer:** **Approve** → **Merge**; card to **Done**
 
 <!--
-3:41–3:50 (Step 5, 6 minutes; Step 6, 3 minutes). The figure is drawn with sample data (assets/images/module-4/office-pull-request.svg); point at 1 (description), 2 (reviewer and linked Issue) and 3 (the reviewer's two choices). Replace it with a dated screenshot once the test organization exists (#126). Commit message example: "Add notice of meeting for the January faculty meeting". The Commit window must say your branch, not master, and list only the file your Issue names. If Commit says master: stop and ask the agent to switch to the branch first (the draft comes along). Push asks to sign in: Sign in with your browser. Real details: on github.com choose the branch in the branch menu, open the file, click the pencil (Edit this file), check the branch beside the file path is not master, replace every [PLACEHOLDER], Commit changes with "Fill in the real details" and Commit directly to the branch, as in Lab 4.2 Part C. The PR description already holds the office checklist: fill in Closes # with the Issue number, say what you did, tick what you really checked.
+2:11–2:33 (Step 5, 12 minutes; Step 6, 10 minutes). The figure is drawn with sample data (assets/images/module-4/office-pull-request.svg); point at 1 (description), 2 (reviewer and linked Issue) and 3 (the reviewer's two choices). Replace it with a dated screenshot once the test organization exists (#126). Commit message example: "Add notice of meeting for the January faculty meeting". The Commit window must say your branch, not master, and list only the file your Issue names. If Commit says master: stop and ask the agent to switch to the branch first (the draft comes along). Push asks to sign in: Sign in with your browser. Real details: on github.com choose the branch in the branch menu, open the file, click the pencil (Edit this file), check the branch beside the file path is not master, replace every [PLACEHOLDER], Commit changes with "Fill in the real details" and Commit directly to the branch, as in Lab 4.2 Part C. The PR description already holds the office checklist: fill in Closes # with the Issue number, say what you did, tick what you really checked.
 Reviewer: open the linked Issue in a second tab to see its done criteria; leave a useful comment that says which criterion is met or what is missing. Something missing: Request changes with exactly what to fix, and add the needs-revision label; the assignee fixes it with the pencil on github.com, on the same branch. Then Approve, Merge pull request, Confirm merge; check that the Issue closed and its card is in Done (drag it if not).
 Reviewer absent: the assignee comments on the Issue and the clerk names a new reviewer. A commit straight to master cannot be blocked on a free private repository: the coach reverts it with the participant (the agent runs git revert on that commit and pushes; the coach checks the command first), and the participant redoes the work on the Issue branch.
 -->
@@ -600,21 +600,21 @@ Reviewer absent: the assignee comments on the Issue and the clerk names a new re
 
 <!-- _header: Mini-capstone · Show-and-tell -->
 
-# Show-and-tell: two or three people
+# Show-and-tell: two people
 
 - What was your Issue?
 - What did you improve after the first draft?
 - What did your reviewer catch?
 
 <!--
-3:48–3:50, inside the capstone's 25 minutes (training-design.md §7): call on two or three people only, one minute each, while slower people finish merging. Coaches finish scoring from the Issue, the prompt, the Pull Request and the review each person gave.
+2:33–2:35, inside the capstone's 60 minutes (training-design.md §7): call on two people only, one minute each. The show-and-tell is part of the hour, so Step 6 ends at 2:33. Coaches finish scoring from the Issue, the prompt, the Pull Request and the review each person gave.
 -->
 
 ---
 
 
 <!-- _class: divider -->
-<!-- _header: Closing · 3:50–4:00 -->
+<!-- _header: Closing · 2:35–2:45 -->
 
 # Closing
 
@@ -635,7 +635,7 @@ Evaluation, certificates, next steps, and a group photo
 > Yesterday morning these were promises. Today you did each one.
 
 <!--
-3:50, under a minute. These are the five outcomes from the Day 1 opening slide ("By the end of Day 2, you will be able to"), now ticked. Point at each and name where they did it: Lab 1.2, Lab 2.2, Lab 3.2, Lab 4.2 and the capstone, and the 5-point check in every lab.
+2:35, under a minute. These are the five outcomes from the Day 1 opening slide ("By the end of Day 2, you will be able to"), now ticked. Point at each and name where they did it: Lab 1.2, Lab 2.2, Lab 3.2, Lab 4.2 and the capstone, and the 5-point check in every lab.
 -->
 
 ---
@@ -657,7 +657,7 @@ Evaluation, certificates, next steps, and a group photo
 - Tap **Submit evaluation**
 
 <!--
-3:50–3:54. PLACEHOLDER until the workshop web app (M20, #35) is live: replace the bold line with the QR code image and the blank with the short workshop link (<frontend_url>?event=<event_id>), then rebuild. Only participants marked present can submit; "We could not find an attendance record" means see a facilitator. Fallback if the app fails: printed evaluation forms (training-design.md §11.4).
+2:35–2:39. PLACEHOLDER until the workshop web app (M20, #35) is live: replace the bold line with the QR code image and the blank with the short workshop link (<frontend_url>?event=<event_id>), then rebuild. Only participants marked present can submit; "We could not find an attendance record" means see a facilitator. Fallback if the app fails: printed evaluation forms (training-design.md §11.4).
 -->
 
 ---
@@ -673,7 +673,7 @@ Evaluation, certificates, next steps, and a group photo
 - The website sends **no email**
 
 <!--
-3:54–3:55. Tell the room how signed copies will reach them (pick-up point or office). If "Check my certificate" finds nothing: the email and name must match registration, and the coach may still be entering scores; try again later. Anyone can check a certificate's control number on the Verify page.
+2:39–2:40. Tell the room how signed copies will reach them (pick-up point or office). If "Check my certificate" finds nothing: the email and name must match registration, and the coach may still be entering scores; try again later. Anyone can check a certificate's control number on the Verify page.
 -->
 
 ---
@@ -691,7 +691,7 @@ Evaluation, certificates, next steps, and a group photo
 > Pick one office task this week and try the workflow.
 
 <!--
-3:55–3:57. Source: training-design.md §14. The Day 30 survey is one email sent by hand to everyone in BCC. Share the slides, repository template and follow-up kit today.
+2:40–2:42. Source: training-design.md §14. The Day 30 survey is one email sent by hand to everyone in BCC. Share the slides, repository template and follow-up kit today.
 -->
 
 ---
@@ -707,7 +707,7 @@ Evaluation, certificates, next steps, and a group photo
 Visayas State University · TWG for Agentic Workspaces
 
 <!--
-3:57–4:00. Group photo. Remind everyone to push their work. Collect any printed evaluation forms if the fallback was used.
+2:42–2:45. Group photo. Remind everyone to push their work. Collect any printed evaluation forms if the fallback was used.
 -->
 
 ---
@@ -720,9 +720,9 @@ Visayas State University · TWG for Agentic Workspaces
 Fallback only. An event announcement template, from Issue to merge, in Partner A's repository.
 
 <!--
-Use these slides only for the pair fallback (capstone-pair-fallback.md): when the cohort spans several offices, when the office organization or its invitations were not ready at T−2, or when the office declined. Then skip the office capstone slides and present this appendix from 3:25, and return to "Closing" at 3:50.
-At the 3:10 break, say instead: "Choose Partner A now: the capstone uses that person's repository. Partner A opens it in Antigravity before 3:25." (In Lab 4.2 everyone was both.) During the break, Partner A opens the Lab 1.2 repository in Antigravity and checks the approval mode says Request Review and the Interface Layout is Software Engineering. Coaches help anyone whose board is not set up yet.
-3:25: hand out the printed pair fallback (7 pages). The rubric and the "How we score" slide are the same as for the office capstone: show that slide, then continue here.
+Use these slides only for the pair fallback (capstone-pair-fallback.md): when the cohort spans several offices, when the office organization or its invitations were not ready at T−2, or when the office declined. Then skip the office capstone slides and present this appendix from 1:35, and return to "Closing" at 2:35.
+At the 1:20 break, say instead: "Choose Partner A now: the capstone uses that person's repository. Partner A opens it in Antigravity before 1:35." (In Lab 4.2 everyone was both.) During the break, Partner A opens the Lab 1.2 repository in Antigravity and checks the approval mode says Request Review and the Interface Layout is Software Engineering. Coaches help anyone whose board is not set up yet.
+1:35: hand out the printed pair fallback (7 pages). The rubric and the "How we score" slide are the same as for the office capstone: show that slide, then continue here.
 -->
 
 ---
@@ -740,7 +740,7 @@ At the 3:10 break, say instead: "Choose Partner A now: the capstone uses that pe
 > A plain template you checked beats a fancy one nobody did.
 
 <!--
-Pair fallback only. Timing (the pair guide's own minutes, still inside 3:25–3:50): Steps 1–2 by 3:31, Step 3 by 3:38, Step 4 by 3:42, Steps 5–6 by 3:48, show-and-tell 3:48–3:50. Sample data only (RA 10173): no real names or ID numbers in the prompt or the files.
+Pair fallback only. Timing (the pair guide's own minutes, inside 1:35–2:35): Steps 1–2 by 1:48, Step 3 by 2:03, Step 4 by 2:11, Steps 5–6 by 2:33, show-and-tell 2:33–2:35. Sample data only (RA 10173): no real names or ID numbers in the prompt or the files.
 -->
 
 ---
@@ -784,7 +784,7 @@ Pair fallback only. If there is time at the end, swap roles in Partner B's repos
 - Drag the card to **In Progress**
 
 <!--
-Pair fallback only, 3:27–3:31. Description example: "A template with blanks for the event name, date, time, place and contact, plus a one-page guide for staff." Branch not found: copy the whole name from the Create a branch window, and make sure the agent runs git fetch origin before it switches.
+Pair fallback only, 1:38–1:48. Description example: "A template with blanks for the event name, date, time, place and contact, plus a one-page guide for staff." Branch not found: copy the whole name from the Create a branch window, and make sure the agent runs git fetch origin before it switches.
 -->
 
 ---
@@ -808,7 +808,7 @@ Parameters: Write only these two files. Do not edit any other file.
 ```
 
 <!--
-Pair fallback only, 3:31–3:38. Before sending: Antigravity shows the branch name (not master) next to the project name; start a NEW conversation (one session per task). Indented lines continue the same part. Copy from the printed pair fallback, not the screen. Send once; allow one step at a time. Then ONE follow-up that names the problem, e.g. "Shorten the guide to five steps and add a line about accessibility support." Iterating scores higher on the rubric.
+Pair fallback only, 1:48–2:03. Before sending: Antigravity shows the branch name (not master) next to the project name; start a NEW conversation (one session per task). Indented lines continue the same part. Copy from the printed pair fallback, not the screen. Send once; allow one step at a time. Then ONE follow-up that names the problem, e.g. "Shorten the guide to five steps and add a line about accessibility support." Iterating scores higher on the rubric.
 -->
 
 ---
@@ -827,7 +827,7 @@ Pair fallback only, 3:31–3:38. Before sending: Antigravity shows the branch na
 > An AI draft is a new staff member's first draft. You sign it.
 
 <!--
-Pair fallback only, 3:38–3:42. The file view in Review is read-only (no typing, no Ctrl+S), so Partner A names the fix to the agent in the same conversation, then clicks Review again. No Review button: Settings > General > Interface Layout > Software Engineering. If the agent changed other files: "Undo your change to the other files and keep only the two new ones."
+Pair fallback only, 2:03–2:11. The file view in Review is read-only (no typing, no Ctrl+S), so Partner A names the fix to the agent in the same conversation, then clicks Review again. No Review button: Settings > General > Interface Layout > Software Engineering. If the agent changed other files: "Undo your change to the other files and keep only the two new ones."
 -->
 
 ---
@@ -845,8 +845,8 @@ Pair fallback only, 3:38–3:42. The file view in Review is read-only (no typing
 - **B:** **Merge**; Issue closes, card goes to **Done**
 
 <!--
-Pair fallback only, 3:42–3:48 (tight). Commit message example: "Add event announcement template and staff guide". If Commit says master: stop and ask the agent to switch to the branch first (the draft comes along). Push asks to sign in: Sign in with your browser. Request changes is fine too: Partner A fixes and commits again.
-Catch-up shortcut: behind at 3:40? Skip the second prompt and the swap round; go to Step 5 after one fix.
+Pair fallback only, 2:11–2:33. Commit message example: "Add event announcement template and staff guide". If Commit says master: stop and ask the agent to switch to the branch first (the draft comes along). Push asks to sign in: Sign in with your browser. Request changes is fine too: Partner A fixes and commits again.
+Catch-up shortcut: behind at 2:03? Skip the second prompt and the swap round; go to Step 5 after one fix.
 -->
 
 ---
@@ -860,5 +860,5 @@ Catch-up shortcut: behind at 3:40? Skip the second prompt and the swap round; go
 - What did your partner's review catch?
 
 <!--
-Pair fallback only, 3:48–3:50: call on two or three pairs only, while slower pairs finish merging. Coaches finish scoring from the Issue, the prompt, the Pull Request and its review. Then go back to the "Closing" divider.
+Pair fallback only, 2:33–2:35: call on two pairs only, one minute each. Coaches finish scoring from the Issue, the prompt, the Pull Request and its review. Then go back to the "Closing" divider.
 -->
